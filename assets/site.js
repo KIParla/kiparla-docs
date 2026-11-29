@@ -135,3 +135,25 @@ for (const card of document.querySelectorAll(".donut")) {
   }
   card.append(bar);
 }
+
+// citations: a button that copies the BibTeX entry
+for (const box of document.querySelectorAll(".bibtex")) {
+  const code = box.querySelector("code");
+  const button = document.createElement("button");
+  button.type = "button";
+  button.className = "copy";
+  button.textContent = "Copy";
+  button.setAttribute("aria-live", "polite");
+  button.addEventListener("click", async () => {
+    try {
+      await navigator.clipboard.writeText(code.textContent + "\n");
+      button.textContent = "Copied";
+    } catch {
+      // no clipboard access: leave the entry selected, ready for Cmd/Ctrl+C
+      getSelection().selectAllChildren(code);
+      button.textContent = "Selected: copy it with the keyboard";
+    }
+    setTimeout(() => (button.textContent = "Copy"), 2500);
+  });
+  box.querySelector("pre").before(button);
+}

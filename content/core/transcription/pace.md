@@ -17,7 +17,4 @@ topic: pace
 
 {{ example ParlaTO PTA001 378 }}
 
-## How it is encoded in the TSV {#tsv}
-
-- Each token of the stretch records the characters involved, as `Fast=<start>-<end>(<span number>)` or `Slow=…​`.
-- Positions refer to `form`, count from 0, and the end is excluded.
+{{ tsv_link pace }}

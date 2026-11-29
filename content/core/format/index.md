@@ -6,12 +6,15 @@ order: 0
 The same transcription is distributed in several formats, for different uses.
 [One excerpt in every format](excerpts.md) shows them side by side on real data.
 
+The [automatic normalization](normalization.md) page describes how the transcription is checked
+and normalized when the data are processed.
+
 ## All formats {#formats}
 
 | Format | Files | Where | What it is for |
 |---|---|---|---|
 | [ELAN](eaf.md) | `eaf/<code>.eaf` | module repository | editing and listening: time-aligned tiers |
-| [Vertical TSV](tsv.md) | `tsv/<code>.vert.tsv` | module repository | analysis: one token per row, notation decoded into columns |
+| [Vertical TSV](tsv.md) ([from transcription to TSV](tsv-encoding.md)) | `tsv/<code>.vert.tsv` | module repository | analysis: one token per row, notation decoded into columns |
 | [Linear enriched](linear.md#enriched) | `linear-enriched/<code>.txt` | module repository | reading the transcription with its notation |
 | [Linear orthographic](linear.md#orthographic) | `linear-orthographic/<code>.txt` | module repository | reading or processing plain words |
 | [Metadata tables](metadata-files.md) | `metadata/*.tsv` | module repository | conversations and participants |

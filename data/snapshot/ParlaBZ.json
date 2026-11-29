@@ -39,14 +39,14 @@
    "Semi-structured interview": [
     8,
     14426,
-    40073
+    40081
    ]
   },
   "year": {
    "2020–2022": [
     10,
     18925,
-    51217
+    51225
    ]
   },
   "size": {
@@ -58,36 +58,36 @@
    "2": [
     9,
     16174,
-    43604
+    43612
    ]
   },
   "gender": {
    "M": [
     6,
     8126,
-    25211
+    25213
    ],
    "F": [
     9,
     8929,
-    26006
+    26012
    ]
   },
   "age": {
    "Up to 25": [
     7,
     8022,
-    24103
+    24105
    ],
    "Over 60": [
     1,
     1131,
-    3181
+    3185
    ],
    "26–40": [
     6,
     7463,
-    22583
+    22585
    ],
    "41–60": [
     1,
@@ -104,12 +104,12 @@
    "Students": [
     7,
     8901,
-    26736
+    26740
    ],
    "Retired": [
     1,
     1131,
-    3181
+    3185
    ],
    "Technicians": [
     2,
@@ -126,24 +126,24 @@
    "Degree or PhD": [
     12,
     13898,
-    42075
+    42077
    ],
    "Primary or middle school": [
     2,
     1570,
-    4531
+    4535
    ],
    "University ongoing": [
     1,
     1587,
-    4611
+    4613
    ]
   },
   "school-area": {
    "North": [
     14,
     16059,
-    48517
+    48525
    ],
    "Abroad": [
     1,
@@ -161,7 +161,15 @@
  "sample": "BXA4001",
  "treebank": [],
  "tsv_files": 10,
- "tokens": 51217,
+ "tokens": 51225,
+ "token_types": {
+  "linguistic": 51225,
+  "shortpause": 1089,
+  "nonverbalbehavior": 521,
+  "unknown": 134,
+  "error": 12
+ },
+ "pseudonymised": 8,
  "tsv_columns": [
   "token_id",
   "speaker",

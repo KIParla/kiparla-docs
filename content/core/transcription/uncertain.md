@@ -17,7 +17,4 @@ topic: uncertain
 
 {{ example KIP TOD1015 1647 }}
 
-## How it is encoded in the TSV {#tsv}
-
-- The uncertain characters are listed in `guesses` as `<start>-<end>(<number>)`: positions refer to `form`, count from 0, and the end is excluded.
-- Unintelligible speech has `type` = `unknown`; the number of `x`s is recorded in `Syllables`.
+{{ tsv_link uncertain }}

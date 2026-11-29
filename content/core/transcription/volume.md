@@ -17,6 +17,4 @@ topic: volume
 
 {{ example ParlaTO PTD016 1762 }}
 
-## How it is encoded in the TSV {#tsv}
-
-- `form` is in lowercase: the higher volume is kept in `Volume=High`, the lower one in `Volume=Low`.
+{{ tsv_link volume }}

@@ -22,6 +22,4 @@ A token with no final intonation mark carries level or unmarked intonation.
 
 {{ example ParlaBZ BZA5008 159 }}
 
-## How it is encoded in the TSV {#tsv}
-
-- The mark stays in `span`, is removed from `form`, and is recorded as `Intonation`.
+{{ tsv_link intonation }}

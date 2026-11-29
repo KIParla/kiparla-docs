@@ -6,9 +6,9 @@ topic: overlap
 
 `[` and `]` enclose the stretch of a token or tokens that overlaps with another speaker. The overlapping speakers' bracketed spans are aligned in the transcription so that the start of each `[` marks the same point in time.
 
-Use square brackets when **two speakers speak at the same time** — this is the important case and must always be marked.
+Square brackets are used when **two speakers speak at the same time**: this is the important case, and it is always marked.
 
-Do **not** use square brackets when:
+Square brackets are **not** used when:
 
 - one speaker is talking and another only laughs (or produces other non-verbal behaviour);
 
@@ -24,7 +24,4 @@ Brackets may fall inside a token (`s[cherzavo]`) and may even split a [prolongat
 
 {{ example KIP BOA3021 649-650 }}
 
-## How it is encoded in the TSV {#tsv}
-
-- `overlaps` gives `<start>-<end>(<overlap number>)`: positions refer to `form`, count from 0, and the end is excluded.
-- Spans of different speakers with the same number are simultaneous.
+{{ tsv_link overlap }}

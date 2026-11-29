@@ -14,6 +14,4 @@ A trailing `~` marks a token that is cut off (`vole~`), typically a false start 
 
 {{ example ParlaTO PTD010 1214 }}
 
-## How it is encoded in the TSV {#tsv}
-
-- The `~` remains in `form`, and the token is marked `Interrupted=Yes`.
+{{ tsv_link interrupted }}

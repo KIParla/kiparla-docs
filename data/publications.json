@@ -266,22 +266,6 @@
    ]
   },
   {
-   "id": "W7140112171",
-   "title": "Il modulo ParlaBZ all´interno del corpus KIParla: una collezione di parlato italiano conversazionale in Alto Adige-Südtirol",
-   "year": 2026,
-   "type": "article",
-   "authors": [
-    "Daniela Veronesi",
-    "Alex Piovan"
-   ],
-   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-   "url": "https://doi.org/10.5281/zenodo.19185361",
-   "doi": "10.5281/zenodo.19185361",
-   "relations": [
-    "mention"
-   ]
-  },
-  {
    "id": "W7141202601",
    "title": "Instruments: Semantic characterization and syntactic realization in Italian",
    "year": 2026,
@@ -377,44 +361,6 @@
    "url": "https://hdl.handle.net/2318/2160232",
    "doi": "",
    "relations": [
-    "mention"
-   ]
-  },
-  {
-   "id": "W7203566477",
-   "title": "KIParla Forest: treebank of spoken Italian based on the KIParla Corpus",
-   "year": 2026,
-   "type": "other",
-   "authors": [
-    "Ludovica Pannitto",
-    "Eleonora Zucchini",
-    "Silvia Ballarè",
-    "C Bosco",
-    "Caterina Mauri",
-    "Manuela Sanguinetti"
-   ],
-   "venue": "Archivio istituzionale della ricerca (Alma Mater Studiorum Università di Bologna)",
-   "url": "https://hdl.handle.net/11585/1076851",
-   "doi": "",
-   "relations": [
-    "mention"
-   ]
-  },
-  {
-   "id": "W7239797900",
-   "title": "KIPasti: a corpus of kitchen-table conversations in Italian",
-   "year": 2026,
-   "type": "article",
-   "authors": [
-    "Caterina Mauri",
-    "Silvia Ballarè",
-    "Eleonora Zucchini"
-   ],
-   "venue": "Cuadernos de Filología Italiana",
-   "url": "https://doi.org/10.5209/cfit.103777",
-   "doi": "10.5209/cfit.103777",
-   "relations": [
-    "cites",
     "mention"
    ]
   },
@@ -670,23 +616,6 @@
    "url": "https://doi.org/10.31560/pimentacultural/978-85-7221-745-3.6",
    "doi": "10.31560/pimentacultural/978-85-7221-745-3.6",
    "relations": [
-    "mention"
-   ]
-  },
-  {
-   "id": "W7165736248",
-   "title": "Reuse by Design: A Pivot-Based Architecture for the KIParla Corpus of Spoken Italian",
-   "year": 2026,
-   "type": "article",
-   "authors": [
-    "Ludovica Pannitto",
-    "Caterina Mauri"
-   ],
-   "venue": "Journal of Open Humanities Data",
-   "url": "https://doi.org/10.5334/johd.527",
-   "doi": "10.5334/johd.527",
-   "relations": [
-    "cites",
     "mention"
    ]
   },
@@ -1053,6 +982,7 @@
    "url": "https://ceur-ws.org/Vol-4112/106_main_long.pdf",
    "doi": "",
    "relations": [
+    "cites",
     "mention"
    ]
   },
@@ -2298,23 +2228,6 @@
    ]
   },
   {
-   "id": "W4404391312",
-   "title": "The KIPARLA Forest treebank of spoken Italian: an overview of initial design choices",
-   "year": 2024,
-   "type": "preprint",
-   "authors": [
-    "Ludovica Pannitto",
-    "Caterina Mauri"
-   ],
-   "venue": "arXiv",
-   "url": "https://doi.org/10.48550/arxiv.2411.06554",
-   "doi": "10.48550/arxiv.2411.06554",
-   "relations": [
-    "cites",
-    "mention"
-   ]
-  },
-  {
    "id": "W7217461675",
    "title": "The Lemma Bank of the LiITA Knowledge Base of Interoperable Resources for Italian",
    "year": 2024,
@@ -2364,22 +2277,6 @@
    "doi": "10.15291/9789533314884",
    "relations": [
     "cites"
-   ]
-  },
-  {
-   "id": "W4403964121",
-   "title": "Towards the first UD Treebank of Spoken Italian: the KIParla forest",
-   "year": 2024,
-   "type": "preprint",
-   "authors": [
-    "Ludovica Pannitto"
-   ],
-   "venue": "arXiv",
-   "url": "https://doi.org/10.48550/arxiv.2410.04589",
-   "doi": "10.48550/arxiv.2410.04589",
-   "relations": [
-    "cites",
-    "mention"
    ]
   },
   {

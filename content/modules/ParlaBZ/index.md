@@ -33,4 +33,7 @@ Besides the [core fields](../../core/metadata/index.md), this module uses:
 
 ## How to cite {#cite}
 
-See [`CITATION.cff`](https://github.com/KIParla/ParlaBZ/blob/main/CITATION.cff).
+{{ module_citation }}
+
+In your data statement or appendix, please also reference the version (release tag) of the
+repository you used.

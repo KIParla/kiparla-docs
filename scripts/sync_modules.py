@@ -125,6 +125,7 @@ def snapshot(name, repo, schema, treebank):
     data["types"] = dict(Counter(c.get("type", "") for c in meta["conversations"]).most_common())
 
     tokens, markers, headers, variation = 0, Counter(), Counter(), False
+    types, pseudonymised = Counter(), 0
     names = [k for k in files if k.startswith("tsv/")]
     tsvs = [files[k] for k in names]
     usage = {}  # (conversation, speaker) -> [speaking seconds, linguistic tokens]
@@ -140,7 +141,7 @@ def snapshot(name, repo, schema, treebank):
             if "End" in align:
                 unit[2] = float(align["End"])
             entry = usage.setdefault((code, row.get("speaker")), [0.0, 0])
-            if row.get("type") == "linguistic":
+            if row.get("type") in ("linguistic", "anonymized"):
                 entry[1] += 1
         for speaker, begin, end in units.values():
             if begin is not None and end is not None and end > begin:
@@ -148,7 +149,13 @@ def snapshot(name, repo, schema, treebank):
         if rows:
             headers[tuple(rows[0])] += 1
         for row in rows:
-            if row.get("type") == "linguistic":
+            # pseudonymized items are linguistic tokens; releases may still give them a type
+            # of their own, `anonymized`
+            kind = "linguistic" if row.get("type") == "anonymized" else row.get("type")
+            types[kind] += 1
+            if "Anonymized=Yes" in (row.get("jefferson_feats") or ""):
+                pseudonymised += 1
+            if kind == "linguistic":
                 tokens += 1
             if "Code=" in (row.get("code_variation") or ""):
                 variation = True
@@ -169,6 +176,8 @@ def snapshot(name, repo, schema, treebank):
     translated = any(k.startswith("translations/") and k.endswith(".json") for k in files)
     data["tsv_files"] = len(tsvs)
     data["tokens"] = tokens
+    data["token_types"] = dict(types.most_common())
+    data["pseudonymised"] = pseudonymised
     data["tsv_columns"] = list(headers.most_common(1)[0][0]) if headers else []
     data["markers"] = dict(markers)
     data["level"] = 2 if translated else 1 if variation else 0

@@ -36,7 +36,4 @@ The list is defined by `reduction_words` in the [pipeline configuration](https:/
 
 {{ example Stra-ParlaBO SBIB007 535 }}
 
-## How it is encoded in the TSV {#tsv}
-
-- `b(u)oni` is recognised as a reduction.
-- In `(u)n` the bracket is at the beginning of the word, so it is recorded as uncertain.
+{{ tsv_link reductions }}

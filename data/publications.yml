@@ -3,37 +3,109 @@
 
 # The publications that describe KIParla, as listed on kiparla.it/pubblicazioni/
 # (plus the ParlaTO module paper). They are shown first, as "how to cite" material.
+# `bibtex` is the key of the entry in data/kiparla.bib. The entry with `featured: true`
+# is shown on top, as the citation for the whole corpus; every other entry goes under
+# its `topic`. Topics appear in the order below, entries in the order of the list.
+topics:
+  - {id: overview, title: Presenting the corpus}
+  - {id: design, title: "Design, methodology and linguistic variation"}
+  - {id: data, title: Data architecture and reuse}
+  - {id: modules, title: Single modules}
+  - {id: treebank, title: "Treebank: KIParla Forest"}
+
 reference:
+  - authors: Pannitto, L. & C. Mauri
+    year: 2026
+    title: "Reuse by Design: A Pivot-Based Architecture for the KIParla Corpus of Spoken Italian"
+    venue: Journal of Open Humanities Data 12, 81
+    url: https://doi.org/10.5334/johd.527
+    bibtex: Pannitto_Mauri_Reuse_by_design_2026
+    topic: data
   - authors: Ballarè, S., E. Goria & C. Mauri
     year: 2022
     title: Italiano parlato e variazione linguistica. Teoria e prassi nella costruzione del corpus KIParla
     venue: Bologna, Pàtron Editore
+    bibtex: Ballare_Italiano_parlato_e_variazione_2022
+    topic: design
   - authors: Mauri, C., S. Ballarè, E. Goria & M. Cerruti
     year: 2021
     title: Il corpus KIParla
     venue: Corpora e Studi Linguistici. Atti del LIV Congresso della Società di Linguistica Italiana, 109-118
+    bibtex: Mauri_Il_corpus_KIParla_2021
+    topic: overview
     url: https://doi.org/10.17469/O2106SLI000006
   - authors: Ballarè, S. & C. Mauri
     year: 2020
     title: "La creazione del corpus KIParla: criteri metodologici e prospettive future"
     venue: Rivista Italiana di Dialettologia 44, 53-69
+    bibtex: Ballare_La_creazione_del_corpus_2020
+    topic: design
   - authors: Cerruti, M. & S. Ballarè
     year: 2020
     title: "ParlaTO: corpus del parlato di Torino"
     venue: Bollettino dell'Atlante Linguistico Italiano 44, 171-196
+    bibtex: Cerruti_ParlaTO_corpus_del_2020
+    topic: modules
   - authors: Mauri, C., S. Ballarè, E. Goria, M. Cerruti & F. Suriano
     year: 2019
     title: "KIParla corpus: a new resource for spoken Italian"
     venue: Proceedings of CLiC-it 2019
+    bibtex: Caterina_KIParla_corpus_a_2019
+    featured: true
   - authors: Ballarè, S., C. Mauri, M. Cerruti & E. Goria
     year: 2019
     title: Il corpus KIParla. Tra linguistica dei corpora e sociolinguistica dell'italiano
     venue: Ricognizioni 6(12), 275-278
+    bibtex: Ballare_Il_corpus_KIParla_Tra_2019
+    topic: overview
     url: https://doi.org/10.13135/2384-8987/3989
   - authors: Goria, E. & C. Mauri
     year: 2018
     title: "Il corpus KIParla: una nuova risorsa per lo studio dell'italiano parlato"
     venue: CLUB Working Papers in Linguistics 2, 96-116
+    bibtex: Goria_Il_corpus_KIParla_2018
+    topic: overview
+  - authors: Mauri, C., S. Ballarè & E. Zucchini
+    year: 2026
+    title: "KIPasti: a corpus of kitchen-table conversations in Italian"
+    venue: Cuadernos de Filología Italiana 33, 103-124
+    url: https://doi.org/10.5209/cfit.103777
+    bibtex: Mauri_KIPasti_kitchen_table_2026
+    topic: modules
+  - authors: Veronesi, D. & A. Piovan
+    year: 2026
+    title: "Il modulo ParlaBZ all’interno del corpus KIParla: una collezione di parlato italiano conversazionale in Alto Adige-Südtirol"
+    venue: Zenodo (working paper)
+    url: https://doi.org/10.5281/zenodo.19185361
+    bibtex: Veronesi_ParlaBZ_working_paper_2026
+    topic: modules
+  - authors: Zucchini, E., S. Ballarè & C. Mauri
+    year: 2025
+    title: "Parlare italiano in contesto migratorio: il corpus Stra-ParlaBO"
+    venue: Études romanes de Brno
+    bibtex: Zucchini_Parlare_italiano_in_contesto_2025
+    topic: modules
+  - authors: Pannitto, L., E. Zucchini, S. Ballarè, C. Bosco, C. Mauri & M. Sanguinetti
+    year: 2026
+    title: "KIParla Forest: treebank of spoken Italian based on the KIParla Corpus"
+    venue: Data set, Università di Bologna
+    url: https://hdl.handle.net/11585/1076851
+    bibtex: Pannitto_KIParla_Forest_treebank_2026
+    topic: treebank
+  - authors: Pannitto, L. & C. Mauri
+    year: 2024
+    title: "The KIPARLA Forest treebank of spoken Italian: an overview of initial design choices"
+    venue: arXiv preprint
+    url: https://doi.org/10.48550/arXiv.2411.06554
+    bibtex: Pannitto_Mauri_Forest_design_choices_2024
+    topic: treebank
+  - authors: Pannitto, L.
+    year: 2024
+    title: "Towards the first UD Treebank of Spoken Italian: the KIParla forest"
+    venue: arXiv preprint
+    url: https://doi.org/10.48550/arXiv.2410.04589
+    bibtex: Pannitto_Towards_UD_treebank_2024
+    topic: treebank
 
 # OpenAlex records of the reference publications: every work citing one of these is
 # collected. OpenAlex may hold several records for one publication.
@@ -43,6 +115,12 @@ seeds:
   - W3205615082   # La creazione del corpus KIParla (2020)
   - W3011514689   # Il corpus KIParla. Tra linguistica dei corpora ... (2019)
   - W3171370193   # ParlaTO: corpus del parlato di Torino (2020)
+  - W7165736248   # Reuse by Design: a pivot-based architecture for the KIParla corpus (2026)
+  - W7239797900   # KIPasti: a corpus of kitchen-table conversations in Italian (2026)
+  - W7140112171   # Il modulo ParlaBZ all'interno del corpus KIParla (2026)
+  - W7203566477   # KIParla Forest: treebank of spoken Italian (2026)
+  - W4404391312   # The KIPARLA Forest treebank: initial design choices (2024)
+  - W4403964121   # Towards the first UD Treebank of Spoken Italian (2024)
 
 # Works that also contain this word in their text are collected as "mentions".
 search: KIParla

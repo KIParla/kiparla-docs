@@ -58,7 +58,7 @@
 <script src="{{ root }}pagefind/pagefind-ui.js"></script>
 <script>new PagefindUI({ element: "#search", showSubResults: true, showImages: false });</script>
 {% endif %}
-{% if 'class="tabs"' in content or 'class="balance"' in content %}<script src="{{ root }}assets/site.js"></script>{% endif %}
+{% if 'class="tabs"' in content or 'class="balance"' in content or 'class="bibtex"' in content %}<script src="{{ root }}assets/site.js"></script>{% endif %}
 {% if 'class="filters"' in content %}<script src="{{ root }}assets/publications.js"></script>{% endif %}
 </body>
 </html>

@@ -56,15 +56,7 @@ See [Collection automation](contribute/collection-automation.md) for technical d
 
 To cite the full KIParla collection:
 
-``` highlight
-@article{Caterina_KIParla_corpus_a_2019,
-  author  = {Mauri, Caterina and Ballarè, Silvia and Cerruti, Massimo
-             and Goria, Eugenio and Suriano, Francesco},
-  journal = {Proceedings of the 6th Italian Conference on Computational Linguistics CLiC-it.},
-  title   = {{KIParla corpus: a new resource for spoken Italian}},
-  year    = {2019}
-}
-```
+{{ bibtex Caterina_KIParla_corpus_a_2019 }}
 
 ## License {#_license}
 

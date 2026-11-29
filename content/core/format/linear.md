@@ -8,6 +8,12 @@ tab-separated columns: speaker code and text. There is no header line. Units are
 start time. The files have no unit ids and no times: use the [vertical](tsv.md) or
 [ELAN](eaf.md) files when you need them.
 
+> **Known issue.** In the current releases, both files leave out
+> [pseudonymised items](../transcription/units.md#pseudonymised) and
+> [`warning` tokens](../transcription/units.md#irregular), together with
+> any notation written on them: the script that writes the files does not handle these types. The
+> [vertical](tsv.md) and [ELAN](eaf.md) files keep them.
+
 ## Linear enriched {#enriched}
 
 `linear-enriched/<code>.txt` has the text of each unit with the

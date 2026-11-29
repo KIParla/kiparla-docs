@@ -14,6 +14,4 @@ topic: linking
 
 {{ example ParlaTO PTA017 282 }}
 
-## How it is encoded in the TSV {#tsv}
-
-- The two sides of `=` are two tokens; the link is recorded as `ProsodicLink=Yes` on the first one.
+{{ tsv_link linking }}

@@ -268,6 +268,14 @@
  "treebank": [],
  "tsv_files": 63,
  "tokens": 411548,
+ "token_types": {
+  "linguistic": 411548,
+  "shortpause": 8244,
+  "nonverbalbehavior": 5391,
+  "unknown": 5093,
+  "error": 43
+ },
+ "pseudonymised": 0,
  "tsv_columns": [
   "token_id",
   "speaker",

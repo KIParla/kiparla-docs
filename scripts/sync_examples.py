@@ -92,12 +92,32 @@ def letters(line):
     return speaker + " " + re.sub(r"[^\w]", "", re.sub(r"\(\(.*?\)\)|\(\.\)", "", text)).lower()
 
 
+# tsv2formats.py has no branch for these types: the linear files leave their tokens out
+DROPPED = {"anonymized", "warning"}
+
+
+def as_released(rows, header):
+    """The enriched line the tools write for the rows of one unit (without the dropped
+    tokens, and so without their separator either)."""
+    col = {name: i for i, name in enumerate(header)}
+    parts = []
+    for row in rows:
+        if row[col["type"]] not in DROPPED:
+            parts.append(row[col["span"]])
+        feats = row[col["jefferson_feats"]]
+        if "ProsodicLink=Yes" in feats:
+            parts.append("=")
+        elif "SpaceAfter=No" not in feats:
+            parts.append(" ")
+    return re.sub(r" +", " ", "".join(parts).strip())
+
+
 def linear_lines(enriched, orthographic, units):
     """The linear files have no unit ids: find each unit by speaker and text, then align
     the orthographic file, which leaves out units without words."""
     chosen, last = [], -1
     for unit in units:
-        target = f"{unit['speaker']}\t{unit['values'].get('tx', '')}"
+        target = f"{unit['speaker']}\t{unit.get('linear', unit['values'].get('tx', ''))}"
         hits = [i for i, line in enumerate(enriched) if line == target and i not in chosen]
         if not hits:
             continue
@@ -194,15 +214,24 @@ def extract(module, conversation, span, repo, tag, treebank, nosketch):
     for unit in units:
         unit["position"] = order.index(unit["tu_id"])
 
+    omitted = [r[header.index("span")] for r in rows if r[header.index("type")] in DROPPED]
+    for unit in units:
+        mine = [r for r in rows if r[tu] == unit["tu_id"]]
+        if any(r[header.index("type")] in DROPPED for r in mine):
+            unit["linear"] = as_released(mine, header)
+
     enriched, orthographic = linear_lines(
         (read(f"linear-enriched/{conversation}.txt") or "").splitlines(),
         (read(f"linear-orthographic/{conversation}.txt") or "").splitlines(), units)
     for unit in units:
         del unit["position"]
+        unit.pop("linear", None)
 
     data = {"module": module, "conversation": conversation, "units": span, "tag": tag,
             "eaf": units, "eaf_xml": snippet, "tsv": [header, *rows],
             "enriched": enriched, "orthographic": orthographic}
+    if omitted:
+        data["omitted_in_linear"] = omitted
 
     translations = read(f"translations/{conversation}.translations.json")
     if translations:

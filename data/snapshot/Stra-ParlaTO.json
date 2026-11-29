@@ -40,217 +40,217 @@
    "Semi-structured interview": [
     51,
     99456,
-    244535
+    244984
    ],
    "Free conversation": [
     31,
     75050,
-    193440
+    195652
    ]
   },
   "year": {
    "2023 onwards": [
     82,
     174506,
-    437975
+    440636
    ]
   },
   "size": {
    "4": [
     18,
     46829,
-    118093
+    118746
    ],
    "2": [
     27,
     47127,
-    116711
+    116830
    ],
    "3": [
     15,
     29979,
-    71822
+    71965
    ],
    "5 or more": [
     22,
     50571,
-    131349
+    133095
    ]
   },
   "point": {
    "Turin": [
     82,
     174506,
-    437975
+    440636
    ]
   },
   "languages": {
    "With another language": [
     69,
     155643,
-    389249
+    391818
    ],
    "Italian only": [
     13,
     18863,
-    48726
+    48818
    ]
   },
   "community": {
    "Moroccan": [
     24,
     56947,
-    135706
+    136158
    ],
    "Peruvian": [
     23,
     60750,
-    156732
+    157686
    ],
    "Romanian": [
     35,
     56809,
-    145537
+    146792
    ]
   },
   "gender": {
    "F": [
     97,
     109242,
-    301324
+    303238
    ],
    "M": [
     42,
     48347,
-    130785
+    131489
    ],
    "Not available": [
     0,
     2639,
-    5819
+    5862
    ]
   },
   "age": {
    "26–40": [
     41,
     59976,
-    162180
+    163053
    ],
    "Up to 25": [
     60,
     56646,
-    160894
+    162265
    ],
    "41–60": [
     34,
     37164,
-    98237
+    98560
    ],
    "Over 60": [
     4,
     3803,
-    10798
+    10849
    ],
    "Not available": [
     0,
     2639,
-    5819
+    5862
    ]
   },
   "occupation": {
    "Unemployed": [
     14,
     11651,
-    28634
+    28707
    ],
    "Service workers": [
     23,
     26705,
-    73164
+    73527
    ],
    "Students": [
     64,
     68403,
-    193060
+    194424
    ],
    "Technicians": [
     13,
     10761,
-    28263
+    28401
    ],
    "Other": [
     14,
     12825,
-    33919
+    34091
    ],
    "Professionals": [
     10,
     27181,
-    74907
+    75412
    ],
    "Not available": [
     1,
     2701,
-    5981
+    6027
    ]
   },
   "study": {
    "Foreign diploma": [
     32,
     29441,
-    77452
+    77757
    ],
    "Upper secondary diploma": [
     29,
     29852,
-    85410
+    86319
    ],
    "Degree or PhD": [
     36,
     65344,
-    178346
+    179131
    ],
    "Primary or middle school": [
     13,
     10843,
-    28469
+    28839
    ],
    "University ongoing": [
     29,
     22109,
-    62432
+    62681
    ],
    "Not available": [
     0,
     2639,
-    5819
+    5862
    ]
   },
   "birth-area": {
    "Abroad": [
     86,
     88804,
-    235438
+    236324
    ],
    "North": [
     42,
     62748,
-    180025
+    181647
    ],
    "Centre": [
     3,
     1134,
-    3631
+    3662
    ],
    "South and islands": [
     8,
     4903,
-    13015
+    13094
    ],
    "Not available": [
     0,
     2639,
-    5819
+    5862
    ]
   }
  },
@@ -263,7 +263,16 @@
  "sample": "STCA001",
  "treebank": [],
  "tsv_files": 82,
- "tokens": 437975,
+ "tokens": 440636,
+ "token_types": {
+  "linguistic": 440636,
+  "shortpause": 11316,
+  "nonverbalbehavior": 5652,
+  "unknown": 3496,
+  "error": 175,
+  "warning": 58
+ },
+ "pseudonymised": 2661,
  "tsv_columns": [
   "token_id",
   "speaker",

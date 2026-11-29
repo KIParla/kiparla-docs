@@ -8,25 +8,38 @@ Tokenization is obtained by validating the enriched transcription with the KIPar
 [tools](https://github.com/KIParla/tools) and splitting on token boundaries: whitespaces,
 prosodic links (`=`) and apostrophes used for elision. Each token is one row.
 
+## The pivot format {#pivot}
+
+The vertical files are the **pivot** of KIParla: the representation on which the corpus is maintained.
+Transcription units, spans and tokens, which are implicit in the transcription, are explicit here, and
+the information carried by the notation is kept in separate columns.
+
+* The other formats, such as the [ELAN](eaf.md) and [linear](linear.md) files, are derived from it, in a reproducible way.
+* It works in both directions: a transcription edited in ELAN is read back into the vertical file,
+  keeping unit and token ids and the annotations that only the vertical file holds
+  (see [editing and syncing](eaf.md)).
+* Being plain tab-separated text, it can be opened, corrected and compared between versions with a
+  text editor or a spreadsheet, and new annotation layers can be added to it.
+
+It complements, and does not replace, XML standards meant for archiving and exchange. The design is
+described in [Pannitto & Mauri (2026)](https://doi.org/10.5334/johd.527).
+
+## Columns {#columns}
+
 Each token has 20 columns (see [an example in every format](excerpts.md)):
 
-1. `token_id`: unique token identifier within the conversation (`<tu_id>-<token_index>`)
+1. `token_id`: unique token identifier within the conversation. It is formed as `<tu_id>-<token_index>` when the token is created, and kept after later [edits](eaf.md)
 2. `speaker`: speaker `code` as it can be found in `metadata/participants.tsv`
 3. `tu_id`: progressive identifier assigned to transcription units
 4. `id`: token index within the transcription unit (0-based)
 5. `span`: portion of the original enriched transcription containing the token, including any variation marker that precedes it (`#`, `#*`, `$`, a unit-initial `# ` or `#_ `, or a `#_ ` later in the unit), so the original text can be rebuilt from this column
-6. `form`: orthographic form of the token. This differs from the `span` as special symbols are stripped out and represented as `jefferson_feats`. Moreover, shortpauses (`(.)` in the transcription) are represented as `[PAUSE]` and unintelligible tokens (sequences of `x` in the transcription) are represented as `x`
+6. `form`: orthographic form of the token. It differs from the `span` as the special symbols are removed and recorded as features in other columns. Short pauses keep the form `(.)`, and unintelligible tokens keep their sequence of `x`
 7. `lemma`: reserved for a future lemmatization step; `_` for now
 8. `upos`: reserved for a future POS-tagging step; `_` for now
 9. `xpos`: reserved; `_` for now
 10. `feats`: reserved; `_` for now
 11. `deprel`: reserved for a future dependency-parsing step; `_` for now
-12. `type`: one of
-    - `linguistic`: everything that is considered to be a content linguistic token
-    - `nonverbalbehavior`: used for transcribed non verbal behaviors, such as laughing or sighing
-    - `shortpause`: identifies pauses
-    - `unknown`: identifies unintelligible spans in transcription
-    - `error`: residual class to mark cases where the transcription is not well formed according to enriched format. Therefore, the token is not analyzed and transcription will be corrected in future releases.
+12. `type`: one of `linguistic`, `shortpause`, `nonverbalbehavior`, `unknown`, `error`, `warning`, and, in lemmatized data, `syntactic`: see [token types](../transcription/units.md#token-types). The current releases also have `anonymized`, for [pseudonymised items](../transcription/units.md#pseudonymised), which count as `linguistic`
 13. `meta_label`: reserved; `_` for now
 14. `code-variation`: all variation features of the token (having to do with code switching and nonce formations), as pipe-separated `Key=Value` pairs (never empty, as the first one is always present):
     - `ContainsVariation`: unit-level flag, repeated on every token of the unit. `Yes` if any token of the unit has a `Code`, `No` otherwise
@@ -45,6 +58,7 @@ Each token has 20 columns (see [an example in every format](excerpts.md)):
     - `Truncated=Yes`: truncated forms (e.g., `anda'` for `andare`, common in some Italian varieties)
     - `Volume` can assume values `High` or `Low` and translates uppercase and `°` of the enriched transcription respectively
     - `Syllables=N`: number of syllables for `unknown` tokens (sequences of `x`)
+    - `Anonymized=Yes`: a [pseudonymised item](../transcription/units.md#pseudonymised)
 16. `align`: alignment features for the first and last token of each TU, through `Begin=` and `End=` features expressed as seconds
 17. `prolongations`: positions of sound prolongations (colons `:`) within the word, encoded as a comma-separated list of `<char_id>x<count>` pairs
     - `char_id` is the zero-based index of the character in the token's orthographic form

@@ -33,6 +33,7 @@ Besides the [core fields](../../core/metadata/index.md), this module uses:
 
 ## How to cite {#cite}
 
-> Cerruti, M., & Ballarè, S. (2020). ParlaTO: corpus del parlato di Torino. *Bollettino dell'Atlante Linguistico Italiano (BALI)*, 44, 171–196.
+{{ module_citation }}
 
-Please also reference the repository (release tag) in your data statement. The BibTeX entry is in the repository.
+In your data statement or appendix, please also reference the version (release tag) of the
+repository you used.

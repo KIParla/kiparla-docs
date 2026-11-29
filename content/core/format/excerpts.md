@@ -8,6 +8,9 @@ Each excerpt below is taken from a release. First it is drawn as ELAN shows it, 
 tier on a common time line (`ref@` unit id, `tx@` transcription, `ft@` translation, where present);
 then the same units are shown in each format that contains them.
 
+*Listen to excerpt* opens the audio of the same stretch in the player of the search interface;
+it asks for the KIParla audio credentials.
+
 The pages on [transcription](../transcription/index.md) show their examples in the same way.
 
 ## Overlapping speech {#overlap}

@@ -34,6 +34,7 @@ Besides the [core fields](../../core/metadata/index.md), this module uses:
 
 ## How to cite {#cite}
 
-> Mauri, C., Ballarè, S., & Zucchini, E. (2024). *Modulo KIPasti* [Data set]. <https://doi.org/10.60760/unibo/kipasti>
+{{ module_citation }}
 
-Please also reference the repository (release tag) in your data statement. The BibTeX entry is in the repository.
+In your data statement or appendix, please also reference the version (release tag) of the
+repository you used.

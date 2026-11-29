@@ -6,7 +6,7 @@ topic: pauses
 
 `(.)` marks a short pause **within** a transcription unit.
 
-- Never place `(.)` at the start or end of a unit — a leading or trailing pause is removed automatically (`TRIM_PAUSES` rule). Silence at a unit edge means the [boundary](units.md) should move.
+- `(.)` never appears at the start or end of a unit: a leading or trailing pause is removed automatically (rule [`TRIM_PAUSES`](../format/normalization.md#trim-pauses)). Silence at a unit edge means that the [boundary](units.md) should be moved.
 
 - `(.)` is transcribed literally as a token. Longer, timed pauses follow the conventions of the module’s alignment layer rather than this notation.
 
@@ -18,7 +18,4 @@ topic: pauses
 
 {{ example Stra-ParlaTO STIA022 939 }}
 
-## How it is encoded in the TSV {#tsv}
-
-- A pause has a row of its own (`type` = `shortpause`), and the preceding token is marked `PauseAfter=Yes`.
-- A pause at the beginning or end of a unit is removed during processing.
+{{ tsv_link pauses }}

@@ -35,6 +35,7 @@ Besides the [core fields](../../core/metadata/index.md), this module uses:
 
 ## How to cite {#cite}
 
-> Goria, E., & Mauri, C. (2018). Il corpus KIParla: una nuova risorsa per lo studio dell'italiano parlato. *CLUB Working Papers in Linguistics*, 2, 96–116.
+{{ module_citation }}
 
-Please also reference the repository (release tag) in your data statement. The BibTeX entry is in the repository.
+In your data statement or appendix, please also reference the version (release tag) of the
+repository you used.

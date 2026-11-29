@@ -16,22 +16,22 @@ These markers record speech in a code other than standard Italian, and forms tha
 
 ## Single tokens: `#`, `#*` and `$` {#_single_tokens_and}
 
-**`#word`**  
-The test is the dictionary (e.g. [dizionario.internazionale.it](https://dizionario.internazionale.it/)); because geographic synonyms (*geosinonimi*) are in the dictionary, they count as Italian and are **not** marked. If you are in doubt, for instance about a form close to an Italian word, do **not** mark it with `#`.
+**`#word`**\
+The test is the dictionary (e.g. [dizionario.internazionale.it](https://dizionario.internazionale.it/)); because geographic synonyms (*geosinonimi*) are in the dictionary, they count as Italian and are **not** marked. In case of doubt, for instance about a form close to an Italian word, the token is **not** marked with `#`.
 
-**`#*word`**  
-Use it when the token could belong to Italian or to another language, and there is no basis for choosing.
+**`#*word`**\
+This marker is used when the token could belong to Italian or to another language, and there is no basis for choosing.
 
-**`$word`**  
-Use it for nonce formations and non-standard forms that cannot be assigned to a given language. A nonce is independent of code-switching: on its own it does not make the unit count as containing another code.
+**`$word`**\
+This marker is used for nonce formations and non-standard forms that cannot be assigned to a given language. A nonce is independent of code-switching: on its own it does not make the unit count as containing another code.
 
 ## Unit markers: `#` and `#_` {#_unit_markers_and}
 
-**`#` (followed by a space)**  
+**`#` (followed by a space)**\
 It is written at the very start of the unit. It does not say which words are in another code: all its tokens are labelled as underspecified, except those that carry a marker of their own (for example `#word`), which keep their own label.
 
-**`#_` (followed by a space)**  
-It is a separate item. At the start of the unit it marks the whole unit; later in the unit it marks everything from that point to the end. The words it covers are not marked individually. When an overlap bracket opens at the same point, write `#_ [`, not `[#_`.
+**`#_` (followed by a space)**\
+It is a separate item. At the start of the unit it marks the whole unit; later in the unit it marks everything from that point to the end. The words it covers are not marked individually. When an overlap bracket opens at the same point, the order is `#_ [`, not `[#_`.
 
 Pauses, non-verbal behaviour, anonymized names and `xxx` never carry a code.
 
@@ -83,9 +83,4 @@ Pauses, non-verbal behaviour, anonymized names and `xxx` never carry a code.
 
 {{ example Stra-ParlaBO SBIA013 1235 }}
 
-## How it is encoded in the TSV {#tsv}
-
-- All the variation information of a token is in the `code_variation` column, as `Key=Value` pairs separated by `|`.
-- `ContainsVariation=Yes` is repeated on all tokens of a unit in which at least one token has a `Code`. A `$` form alone does not set it.
-- `Language` is added to tokens with `Code=Other` or `Code=Unsure`. In the released modules its value is currently always `NO_ISO_CODE` (language not identified).
-- The markers stay in `span`: a marker at the start of a unit, or `#_` later in it, is part of the `span` of the first token that follows it. The original notation can therefore be rebuilt from `span`.
+{{ tsv_link language-variation }}

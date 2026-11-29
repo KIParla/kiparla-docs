@@ -1,0 +1,84 @@
+# The cards of core/format/tsv-encoding.md and the one-line summary on each phenomenon page.
+# `summary` is Markdown-free except for `code`. Each card shows one real token:
+#   token      "Module CONVERSATION token_id", from an example on core/transcription/<topic>.md
+#   highlight  what to mark in `span` (and the matching characters of `form`); one of
+#                {mark: "?"}               every occurrence of the symbol
+#                {mark: "~", form: true}   the same, also in `form`
+#                {range: ["[", "]"], column: overlaps}   the stretch between the symbols
+#                {prolongations: true}     the colons and the prolonged characters
+#                {reduced: true}           the bracketed sounds
+#                {prefix: "#"}             a marker at the start of the span
+#                {ghost: "="}              a symbol that follows the token but is not in `span`
+#                {upper: true} / {all: true}
+#   show       the columns to show; "column=part" highlights that part of the value
+# The build checks every card against the data.
+interjections:
+  summary: no column of its own; the canonical spelling is in `span` and `form`
+  cards:
+    - {token: "KIPasti KPN031 395-1", highlight: {}, show: [type=linguistic]}
+interrupted:
+  summary: "`~` stays in `form`; `Interrupted=Yes` in `jefferson_feats`"
+  cards:
+    - {token: "KIPasti KPS005 448-4", highlight: {mark: "~", form: true}, show: [jefferson_feats=Interrupted=Yes]}
+intonation:
+  summary: "`Intonation=…` in `jefferson_feats`"
+  cards:
+    - {token: "ParlaBO PBB032 1336-5", highlight: {mark: ","}, show: [jefferson_feats=Intonation=WeaklyRising]}
+    - {token: "ParlaBO PBB032 1336-0", highlight: {mark: "?"}, show: [jefferson_feats=Intonation=Rising]}
+    - {token: "ParlaBZ BZA5008 159-0", highlight: {mark: "."}, show: [jefferson_feats=Intonation=Falling]}
+linking:
+  summary: "`ProsodicLink=Yes` in `jefferson_feats`, on the first of the two tokens"
+  cards:
+    - {token: "KIPasti KPS005 571-2", highlight: {ghost: "="}, show: [jefferson_feats=ProsodicLink=Yes]}
+pauses:
+  summary: "a row with `type` `shortpause`; `PauseAfter=Yes` on the token before it"
+  cards:
+    - {token: "KIPasti KPS016 1209-0", highlight: {}, show: [type=linguistic, jefferson_feats=PauseAfter=Yes]}
+    - {token: "KIPasti KPS016 1209-1", highlight: {all: true}, show: [type=shortpause]}
+volume:
+  summary: "`Volume=High` or `Volume=Low` in `jefferson_feats`"
+  cards:
+    - {token: "KIPasti KPN013 730-0", highlight: {upper: true}, show: [jefferson_feats=Volume=High]}
+    - {token: "KIPasti KPN013 730-7", highlight: {mark: "°"}, show: [jefferson_feats=Volume=Low]}
+pace:
+  summary: "the characters involved, in the `pace` column"
+  cards:
+    - {token: "KIP TOD1005 332-0", highlight: {range: [">", "<"], column: pace}, show: [pace=Fast=0-3(0)]}
+    - {token: "KIP TOD1005 332-3", highlight: {range: ["<", ">"], column: pace}, show: [pace=Slow=0-6(0)]}
+overlap:
+  summary: "the characters involved, in the `overlaps` column"
+  cards:
+    - {token: "KIPasti KPS017 125-0", highlight: {range: ["[", "]"], column: overlaps}, show: [overlaps=0-1(887)]}
+    - {token: "KIPasti KPS017 125-1", highlight: {range: ["[", "]"], column: overlaps}, show: [overlaps=0-4(887)]}
+    - {token: "KIPasti KPS017 126-0", highlight: {range: ["[", "]"], column: overlaps}, show: [overlaps=0-5(887)]}
+uncertain:
+  summary: "uncertain characters in `guesses`; unintelligible speech has `type` `unknown`"
+  cards:
+    - {token: "ParlaBO PBC008 950-1", highlight: {range: ["(", ")"], column: guesses}, show: [guesses=0-2(0)]}
+    - {token: "ParlaBO PBC008 950-2", highlight: {range: ["(", ")"], column: guesses}, show: [guesses=0-4(0)]}
+    - {token: "KIPasti KPN012 683-2", highlight: {all: true}, show: [type=unknown, jefferson_feats=Syllables=3]}
+reductions:
+  summary: "`Reduced=Yes` in `jefferson_feats`, or `guesses` if not recognised as a reduction"
+  cards:
+    - {token: "KIP BOA3017 1153-0", highlight: {reduced: true}, show: [jefferson_feats=Reduced=Yes]}
+    - {token: "KIP BOA3017 1153-4", highlight: {range: ["(", ")"], column: guesses}, show: [guesses=0-1(0)]}
+non-verbal:
+  summary: "one token with `type` `nonverbalbehavior`"
+  cards:
+    - {token: "ParlaTO PTA001 289-5", highlight: {all: true}, show: [type=nonverbalbehavior]}
+    - {token: "KIPasti KPS007 237-0", highlight: {all: true}, show: [type=nonverbalbehavior, speaker=environment]}
+language-variation:
+  summary: "`Key=Value` pairs in `code_variation`; the markers stay in `span`"
+  cards:
+    - {token: "Stra-ParlaTO STCS003 535-5", highlight: {prefix: "#"}, show: [code_variation=Code=Other]}
+    - {token: "Stra-ParlaTO STIS004 608-2", highlight: {prefix: "#*"}, show: [code_variation=Code=Unsure]}
+    - {token: "Stra-ParlaBO SBCC009 413-3", highlight: {prefix: "$"}, show: [code_variation=Nonce=Yes]}
+    - {token: "KIPasti KPS021 256-0", highlight: {prefix: "# "}, show: [code_variation=Code=Underspecified]}
+    - {token: "Stra-ParlaBO SBCC008 653-0", highlight: {prefix: "#_ "}, show: [code_variation=Code=Other]}
+    - {token: "Stra-ParlaTO STCS003 535-1", highlight: {}, show: [code_variation=ContainsVariation=Yes]}
+prolongation:
+  summary: "`<position>x<number of colons>` in the `prolongations` column"
+  cards:
+    - {token: "KIPasti KPS023 348-3", highlight: {prolongations: true}, show: [prolongations]}
+    - {token: "KIPasti KPS023 348-4", highlight: {prolongations: true}, show: [prolongations]}
+    - {token: "ParlaTO PTB020 334-3", highlight: {prolongations: true}, show: [prolongations]}

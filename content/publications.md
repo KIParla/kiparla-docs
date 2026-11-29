@@ -7,9 +7,19 @@ Research that uses or discusses KIParla. The list below the reference publicatio
 
 ## How to cite KIParla {#reference}
 
-These publications describe the corpus. See also the citation on each [module page](modules/index.md).
+To cite the corpus as a whole, use this publication. Open *BibTeX* under an entry to copy it.
+
+{{ main_publication }}
+
+If you use a single module, see the citation on its [module page](modules/index.md).
+
+## More on KIParla, by topic {#topics}
+
+Publications that describe particular aspects of the corpus: add those relevant to your work.
 
 {{ reference_publications }}
+
+{{ bibtex_download }}
 
 ## Citing and mentioning KIParla {#all}
 
