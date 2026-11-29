@@ -50,6 +50,7 @@ for m in registry:
 modules = {m["name"]: m for m in registry}
 publications_config = yaml.safe_load((SITE / "data/publications.yml").read_text())
 publications = json.loads((SITE / "data/publications.json").read_text())
+known_issues = json.loads((SITE / "data/known-issues.json").read_text()) if (SITE / "data/known-issues.json").is_file() else {}
 
 markdown = MarkdownIt("commonmark", {"html": True}).enable("table")
 errors = []
@@ -77,6 +78,9 @@ def load_pages():
     for name, module in modules.items():
         if f"modules/{name}/index.md" not in pages:
             errors.append(f"modules/{name}/index.md is missing")
+        issues_path = f"modules/{name}/known-issues.md"
+        pages[issues_path] = Page(issues_path, {"title": "Known issues", "order": 85},
+                                  "{{ module_known_issues }}")
         path = f"modules/{name}/changelog.md"
         pages[path] = Page(path, {"title": "Changelog", "order": 90},
                            module["changelog"] or "No changelog in this release.")
@@ -218,6 +222,58 @@ def sc_all_checks(page, pages):
     rows = [(f"[{n}]({link(page.path, f'modules/{n}/index.md')})", m["tag"],
              "<br>".join(m["issues"]) or "✓") for n, m in modules.items()]
     return table(["Module", "Release", "Differences from the core schema"], rows)
+
+
+def _fmt_rule_counts(counts):
+    if not counts:
+        return "—"
+    return ", ".join(f"`{k}` ({v})" for k, v in sorted(counts.items()))
+
+
+def sc_module_known_issues(page, pages):
+    entry = (known_issues.get("modules") or {}).get(page.module)
+    if not entry:
+        return "No processing summary available for this module."
+    convs = entry.get("conversations") or []
+    with_err = sum(1 for c in convs if c.get("errors") or c.get("token_errors"))
+    with_audio = sum(1 for c in convs if c.get("audio"))
+    with_warn = sum(1 for c in convs if c.get("warnings"))
+    figures = "".join(
+        f"<div><b>{n}</b>{label}</div>"
+        for n, label in (
+            (len(convs), "conversations"),
+            (with_err, "with errors"),
+            (with_audio, "with audio warnings"),
+            (with_warn, "with auto-fixed warnings"),
+        )
+    )
+    rows = []
+    for c in convs:
+        tok_err = str(c["token_errors"]) if c.get("token_errors") else "—"
+        audio = c.get("audio")
+        audio_cell = f"`{audio['status']}` ({audio['diff_s']:+d} s)" if audio else "—"
+        rows.append((
+            f"`{c['code']}`",
+            _fmt_rule_counts(c.get("errors")),
+            tok_err,
+            audio_cell,
+            _fmt_rule_counts(c.get("warnings")),
+        ))
+    tag = entry.get("tag") or modules[page.module].get("tag") or ""
+    updated = known_issues.get("updated") or ""
+    meta = f"Source: processing logs (snapshot {updated}, module release {tag})." if updated else ""
+    intro = (
+        "Summary of issues reported by the processing pipeline per conversation. "
+        "**Errors** (`UNBALANCED_*`, `MISMATCHING_OVERLAPS`, `OVERLAPS:MISSING_*`, and unparsed `Token errors`) "
+        "mark malformed notation or alignment gaps that were not auto-fixed; "
+        "**Warnings** record automatic normalizations applied during processing."
+    )
+    return "\n\n".join(part for part in (
+        intro,
+        f'<div class="figures">{figures}</div>',
+        meta,
+        table(["Conversation", "Errors", "Token errors", "Audio", "Warnings"], rows),
+    ) if part)
 
 
 # ---- publications (records come from an external source: escape everything) ----
@@ -385,7 +441,8 @@ SHORTCODES = {f.__name__[3:]: f for f in (
     sc_main_publication, sc_reference_publications, sc_publication_figures, sc_publication_list,
     sc_bibtex, sc_module_citation, sc_bibtex_download, sc_tsv_encoding, sc_tsv_link,
     sc_field_table, sc_module_list, sc_module_summary, sc_module_balance, sc_corpus_balance, sc_example,
-    sc_marker_matrix, sc_token_types, sc_deviation_matrix, sc_module_metadata, sc_module_checks, sc_all_checks)}
+    sc_marker_matrix, sc_token_types, sc_deviation_matrix, sc_module_metadata, sc_module_checks, sc_all_checks,
+    sc_module_known_issues)}
 
 
 def expand(page, pages):
@@ -528,7 +585,7 @@ def build(search=False):
         root = link(page.url, ".") + "/"
         target = OUT / page.url
         target.parent.mkdir(parents=True, exist_ok=True)
-        source = None if page.path.endswith("changelog.md") and page.module else page.path
+        source = None if page.module and page.path.endswith(("changelog.md", "known-issues.md")) else page.path
         target.write_text(template.render(
             site=config, page=page, content=Markup(page.html), root="" if root == "./" else root,
             nav=navigation(page, pages), banner=banner, extensions=extensions, source=source,

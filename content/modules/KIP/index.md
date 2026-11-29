@@ -27,7 +27,7 @@ Besides the [core fields](../../core/metadata/index.md), this module uses:
 {{ module_metadata }}
 
 * All participants with occupation `2-Professionals` are university professors (ISTAT category 2.6.1).
-* The level of education is derived from the occupation: `phd` for `2-Professionals`, `university-degree-ongoing` for `0-Students`.
+* `study-level` is derived from `occupation`: `phd` for `2-Professionals`, `university-degree-ongoing` for `0-Students` (`N/A` when `occupation` is `N/A`).
 
 ## Data checks {#checks}
 
