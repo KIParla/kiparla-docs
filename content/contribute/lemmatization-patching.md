@@ -8,41 +8,41 @@ Durante il lavoro di lemmatizzazione può capitare di individuare errori nella t
 
 ## Concetto generale {#_concetto_generale}
 
-Il file di lavoro (`.csv` nella cartella `wip/`) è l’unico punto in cui si modificano i dati. Le correzioni alla trascrizione non vengono applicate direttamente al repository del corpus: viene invece generato un file `.patch` (diff unificato) che può essere applicato sul branch `dev` del modulo corrispondente con un semplice `git apply`.
+Il file di lavoro (`.csv` nella cartella `wip/`) è l’unico punto in cui si modificano i dati durante la lemmatizzazione.
 
-In questo modo:
+Con lo script `apply_patch.py`, le correzioni e le annotazioni vengono applicate **semanticamente e direttamente** sul file `.vert.tsv` nel branch `dev` del modulo corrispondente, invece di passare da file `.patch` unificati dipendenti dal formato e dalle 22 colonne esatte del TSV:
 
-- il lavoro di lemmatizzazione procede in modo autonomo;
+- i token sono abbinati tramite `token_id` (lavora su qualsiasi schema TSV, v1 o v2);
 
-- le correzioni alla trascrizione vengono proposte in modo tracciabile e revisionabile;
+- vengono aggiornate solo le colonne di competenza (`span`, `form`, `lemma`, `upos`, righe `syntactic`, `NormForm=`) e, sulle sole unità modificate, ricalcolate le feature posizionali (`prolongations`, `pace`, `guesses`, `overlaps`);
 
-- è sempre possibile aggiornare la patch se il file sorgente viene nel frattempo modificato.
+- l’operazione è idempotente: rilanciare `apply_patch.py` sullo stesso TSV aggiornato non produce altre modifiche;
+
+- chi lavora su `wip/` prosegue in autonomia senza bloccarsi su conflitti di contesto o aggiornamenti di formato del corpus.
+
+Se serve comunque generare una vista di revisione o un recap testuale, `apply_patch.py` supporta `--dry-run`, `--recap` e `--review` / `--pull-review` (e resta disponibile `make_patch.py` per ispezionare un diff statico).
 
 ## Struttura delle cartelle {#_struttura_delle_cartelle}
 
 ``` highlight
+tools/
+└── apply_patch.py               ← script principale (applica CSV → .vert.tsv)
 lemmatization-project/
 ├── wip/
 │   └── KIP/
 │       └── BOA1007.csv          ← file di lavoro con lemma/upos + correzioni
-├── patches/
-│   └── KIP/
-│       ├── BOA1007.vert.tsv.patch       ← patch da applicare al corpus
-│       ├── BOA1007.vert.tsv.pos.patch   ← (se serve) patch di lemma/upos, da applicare dopo
-│       └── BOA1007.vert.tsv.recap.md    ← riepilogo delle modifiche
-└── make_patch.py                ← script per generare la patch
+└── patches/                     ← (opzionale) recap/review o diff di ispezione
 ```
 
 ## Cosa si può correggere nel CSV {#_cosa_si_può_correggere_nel_csv}
 
-Nel file di lavoro `.csv` le seguenti colonne vengono propagate nella patch:
+Nel file di lavoro `.csv` le seguenti colonne vengono propagate nel `.vert.tsv`:
 
 | Colonna | Descrizione |
 |----|----|
 | `span` | La forma trascritta in notazione Jefferson (es. `[s:ì].` al posto di `[ssì].`) |
 | `form` | La forma ortografica normalizzata (es. `sostituire` al posto di `sostiuire`) |
-
-Le colonne `lemma` e `upos` non fanno parte della trascrizione, ma `make_patch.py` le aggiunge comunque alla patch (con la stessa logica di `wip2tsv.py`): vedi [Lemma e upos nella patch](#lemma-upos).
+| `lemma`, `upos`, `norm_form` / `jefferson_feats` | Annotazione morfosintattica, forme normalizzate (`NormForm=`) e righe sintattiche (`syntactic`): vedi [Modalità di applicazione](#lemma-upos). |
 
 ### Modifiche strutturali: unire token {#_modifiche_strutturali_unire_token}
 
@@ -50,110 +50,83 @@ Se durante la lemmatizzazione si stabilisce che due token vanno uniti (es. `elle
 
 1.  Nel CSV, eliminare la riga del secondo token e aggiornare `span` e `form` del primo.
 
-2.  Lo script rileva automaticamente l’assenza del secondo token nel CSV e lo elimina dalla patch.
+2.  Lo script rileva automaticamente l’assenza del secondo token nel CSV e lo elimina dal TSV di destinazione.
 
-3.  Il timestamp `End=` del token eliminato viene trasferito automaticamente al token risultante.
+3.  Il timestamp `End=` del token eliminato viene trasferito automaticamente al token risultante, e le colonne posizionali (`prolongations`, `pace`, `guesses`, `overlaps`) dell’unità vengono ricalcolate in automatico (salvo `--no-refresh-positions`).
 
 > **Tip.**
 >
-> In caso di eliminazione, lo script produce un file `.recap.md` con tutte le informazioni del token rimosso. Controlla sempre il recap per verificare se ci sono colonne come `overlaps` o `prolongations` che richiedono un aggiustamento manuale.
+> Passando `--recap <file.recap.md>`, lo script produce un riepilogo dettagliato con eventuali avvisi `⚠️` su `overlaps` o `prolongations` dei token rimossi da verificare manualmente.
 
-## Generare la patch {#_generare_la_patch}
+## Anteprima e controllo (`--dry-run` e `--recap`) {#_generare_la_patch}
 
-Lo script `make_patch.py` si trova nella cartella `tools/` del progetto KIParla.
+Lo script `apply_patch.py` si trova nella cartella `tools/` del progetto KIParla (usa l’ambiente virtuale `tools/.venv`).
 
-Dalla cartella `lemmatization-project/`, eseguire:
-
-``` highlight
-python3 ../tools/make_patch.py wip/KIP/BOA1007.csv ../moduli/KIP/tsv/BOA1007.vert.tsv
-```
-
-Lo script produce:
-
-- `patches/KIP/BOA1007.vert.tsv.patch` — il file di patch
-
-- `patches/KIP/BOA1007.vert.tsv.pos.patch` — la patch di lemma e upos, solo se il TSV non ha ancora le PoS (vedi [Lemma e upos nella patch](#lemma-upos))
-
-- `patches/KIP/BOA1007.vert.tsv.recap.md` — riepilogo delle modifiche strutturali e di lemma/upos (se presenti)
-
-L’output indica quante righe vengono aggiunte/modificate/rimosse:
+Dalla cartella `lemmatization-project/`, per verificare senza modificare il TSV cosa cambierebbe in `BOA1007`:
 
 ``` highlight
-Patch written: patches/KIP/BOA1007.vert.tsv.patch  (+6 / -9 lines)
-Recap written: patches/KIP/BOA1007.vert.tsv.recap.md  (3 items)
+../tools/.venv/bin/python ../tools/apply_patch.py \
+  wip/KIP/BOA1007.csv ../moduli/KIP/tsv/BOA1007.vert.tsv --dry-run
 ```
 
-Per un file di un corpus diverso (es. `KIPasti`), il percorso del TSV cambia di conseguenza:
+Per salvare anche il riepilogo Markdown e il foglio di revisione (`merge` / `note`):
 
 ``` highlight
-python3 ../tools/make_patch.py wip/KIPasti/TOA1001.csv ../moduli/KIPasti/tsv/TOA1001.vert.tsv
+../tools/.venv/bin/python ../tools/apply_patch.py \
+  wip/KIP/BOA1007.csv ../moduli/KIP/tsv/BOA1007.vert.tsv \
+  --dry-run --recap patches/KIP/BOA1007.vert.tsv.recap.md --review patches/KIP/BOA1007.review.csv
 ```
 
-## Lemma e upos nella patch {#lemma-upos}
+Per applicare in blocco un’intera cartella di CSV su un albero di moduli:
 
-Oltre alla trascrizione, la patch porta `lemma`, `upos` e le righe sintattiche dei token composti (`5-7a`, `5-7b`, con `type` `syntactic`). Lo script le calcola applicando `wip2tsv.py` al TSV già corretto dalla trascrizione, e confronta il risultato con il sorgente. Quanti file escono dipende dal TSV sorgente:
+``` highlight
+../tools/.venv/bin/python ../tools/apply_patch.py --batch wip/KIPasti ../moduli --dry-run
+```
 
-| Il TSV sorgente…​ | Cosa produce lo script |
-|----|----|
-| non ha ancora lemma/upos | **Due patch**, da applicare in quest’ordine: `CODICE.vert.tsv.patch` (solo trascrizione) e poi `CODICE.vert.tsv.pos.patch` (lemma, upos e righe sintattiche). |
-| ha già lemma/upos | **Una sola patch**, con trascrizione e annotazione insieme. Se non c’è nulla da cambiare, non scrive niente. |
-| non concorda con il CSV sui token (es. token da aggiungere a mano, vedi il recap) | Solo la patch di trascrizione, e un avviso `Lemma/upos NOT added`. Applicata la patch e aggiunti i token a mano, rilanciare lo script. |
+## Modalità di applicazione: `both`, `transcription`, `pos` {#lemma-upos}
 
-La patch delle PoS è calcolata sul TSV **dopo** la patch di trascrizione: va applicata sempre per seconda. Se il TSV cambia in mezzo, `git apply --check` fallisce per il contesto e bisogna rigenerare entrambe.
+Oltre a `span` e `form`, lo script trasferisce `lemma`, `upos`, `NormForm=` (da `norm_form` o `jefferson_feats`) e le righe sintattiche dei token composti (`5-7a`, `5-7b`, con `type` `syntactic`), usando `--mode`:
 
-Le conversazioni già integrate (con PoS) non hanno più una patch quando `wip/` e TSV coincidono; se invece il CSV è stato corretto dopo l’integrazione (es. parole incomprensibili normalizzate a `x`/`X`), lo script scrive una nuova patch unica, con l’aggiornamento da applicare su `dev`.
+| Modalità | Cosa fa sul TSV di destinazione |
+|---|---|
+| `--mode both` *(predefinito)* | Applica le correzioni alla trascrizione, ricalcola `prolongations`/`pace`/`guesses`/`overlaps` sulle unità toccate e scrive `lemma`, `upos`, `NormForm=` e righe sintattiche in un solo passaggio. |
+| `--mode transcription` | Applica solo le modifiche alla trascrizione e ricalcola le colonne posizionali (utile per fare un primo commit separato su `dev`). |
+| `--mode pos` | Scrive solo `lemma`, `upos`, `NormForm=` e righe sintattiche (equivalente a `wip2tsv.py`, utile per il secondo commit separato su `dev`). |
+
+> **Note.**
+>
+> `apply_patch.py` verifica l’allineamento dei `token_id` e delle unità con il TSV prima di scrivere (per unità diverse si può usare `--allow-unit-mismatch`, per forzare le PoS `--force-pos`; `--no-refresh-positions` salta il ricalcolo posizionale).
 
 ## Leggere il recap {#_leggere_il_recap}
 
-Prima di applicare la patch, leggere il file `.recap.md`. Ogni voce indica cosa è successo ai token eliminati o aggiunti:
+Se viene generato un file `.recap.md` (con `--recap` o con `make_patch.py`), ogni voce indica cosa è successo ai token eliminati o aggiunti:
 
 | Marcatore | Significato |
 |----|----|
 | ✅ auto-transferred | Il timestamp `Begin=` o `End=` del token rimosso è stato trasferito automaticamente al token adiacente. |
-| ⚠️ manual check needed | Una colonna come `overlaps` o `prolongations` del token rimosso conteneva un valore non vuoto. Va verificato manualmente nel file sorgente dopo aver applicato la patch. |
-| ❌ conflict | Si è verificato un conflitto nel trasferimento dei timestamp. Richiede intervento manuale prima di applicare la patch. |
-| **ADD** | Un token presente nel CSV non esiste nel TSV. L’inserimento non può essere automatizzato: va fatto a mano nel sorgente. |
+| ⚠️ manual check needed | Una colonna come `overlaps` o `prolongations` del token rimosso conteneva un valore non vuoto. Va verificato manualmente dopo l’applicazione. |
+| ❌ conflict | Si è verificato un conflitto nel trasferimento dei timestamp. Richiede intervento manuale. |
+| **ADD** | Un token presente nel CSV non esisteva nel TSV. `apply_patch.py` inserisce il token direttamente nel TSV con nuovo `token_id` e allinea `Begin`/`End` se disponibili; con `make_patch.py` invece l’inserimento va fatto a mano. |
 
-In fondo al recap c’è la sezione **Lemma e upos**: dice se le PoS sono nella patch unica o nella `.pos.patch` (da applicare dopo), quanti token vengono annotati per la prima volta, quanti hanno lemma o upos modificati (con l’elenco, se pochi) e quante righe sintattiche si aggiungono o tolgono. Se non ci sono modifiche strutturali ma ci sono differenze di PoS, il recap contiene solo questa sezione.
+## Verificare e applicare su `dev` {#_applicare_la_patch}
 
-## Verificare la patch {#_verificare_la_patch}
-
-Prima di applicarla, verificare che la patch sia valida:
+Controllare prima in `--dry-run`, poi applicare sul branch `dev` del modulo (in un solo passaggio o in due commit separati `transcription` + `pos`):
 
 ``` highlight
-cd /path/to/KIP
-git checkout dev
-git apply --check ../lemmatization-project/patches/KIP/BOA1007.vert.tsv.patch
-# se esiste anche la patch delle PoS, dopo aver applicato la prima:
-git apply --check ../lemmatization-project/patches/KIP/BOA1007.vert.tsv.pos.patch
+git -C ../moduli/KIP checkout dev && git -C ../moduli/KIP pull
+
+# Opzione A: due commit separati (trascrizione, poi lemma/upos)
+../tools/.venv/bin/python ../tools/apply_patch.py \
+  wip/KIP/BOA1007.csv ../moduli/KIP/tsv/BOA1007.vert.tsv --mode transcription
+git -C ../moduli/KIP commit -am "fix(tsv): lemmatization-project review of BOA1007 (transcription, spans and features)"
+
+../tools/.venv/bin/python ../tools/apply_patch.py \
+  wip/KIP/BOA1007.csv ../moduli/KIP/tsv/BOA1007.vert.tsv --mode pos
+git -C ../moduli/KIP commit -am "feat(tsv): lemma, upos and syntactic rows for BOA1007"
+
+# Opzione B: un solo passaggio (--mode both, default)
+../tools/.venv/bin/python ../tools/apply_patch.py \
+  wip/KIP/BOA1007.csv ../moduli/KIP/tsv/BOA1007.vert.tsv
 ```
 
-Se non viene restituito nessun errore, la patch è applicabile.
-
-> **Note.**
->
-> Se il file sorgente è stato modificato dopo la generazione della patch (es. un’altra patch è già stata applicata), il controllo potrebbe fallire con un errore di contesto. In questo caso, rigenerare la patch dallo stesso CSV aggiornato:
->
-> ``` highlight
-> python3 ../tools/make_patch.py wip/KIP/BOA1007.csv ../moduli/KIP/tsv/BOA1007.vert.tsv
-> ```
-
-## Applicare la patch {#_applicare_la_patch}
-
-``` highlight
-cd /path/to/KIP
-git checkout dev
-git apply ../lemmatization-project/patches/KIP/BOA1007.vert.tsv.patch
-git apply ../lemmatization-project/patches/KIP/BOA1007.vert.tsv.pos.patch   # solo se esiste
-```
-
-Dopo l’applicazione, fare il commit sul branch `dev` (un commit per la trascrizione e uno per le PoS, se le patch sono due):
-
-``` highlight
-git add tsv/BOA1007.vert.tsv
-git commit -m "fix(tsv): lemmatization-project review of BOA1007 (transcription, spans and features)"
-# dopo la seconda patch:
-git commit -am "feat(tsv): lemma, upos and syntactic rows for BOA1007"
-```
-
-Se il recap segnalava voci con ⚠️, applicare prima la patch, poi correggere manualmente le colonne interessate, e includere tutto nello stesso commit.
+Se c’erano voci con `⚠️` nel recap o `WARN` sul terminale (es. parentesi `<>` non bilanciate che bloccano il ricalcolo di `pace`), controlla e sistema nel TSV prima del commit. Per l’integrazione completa con `sync.py --from-vert`, vedi [Lemmatization pipeline](lemmatization-pipeline.md).

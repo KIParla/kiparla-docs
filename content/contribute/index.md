@@ -38,7 +38,7 @@ Do not copy data into a page: write the module, the conversation and the unit (`
 * [Action and build dependencies](dependencies.md): schema and action matrix showing what must be regenerated across files and repositories
 * [Release guide](release.md)
 * [Collection automation](collection-automation.md)
-* [Lemmatization patching](lemmatization-patching.md) (in Italian): generating and applying transcription patches (`make_patch.py`)
+* [Lemmatization patching](lemmatization-patching.md) (in Italian): applying transcription fixes and annotations directly from CSV (`apply_patch.py`)
 * [Lemmatization pipeline](lemmatization-pipeline.md) (in Italian): full step-by-step workflow from `wip/*.csv` into a module's `dev` branch
 * [Treebank pipeline (KIParla Forest)](treebank-pipeline.md): morphological post-processing and UD CoNLL-U release workflow
 * [Tools documentation](https://github.com/KIParla/tools/tree/main/docs/modules/ROOT/pages), kept with the code
