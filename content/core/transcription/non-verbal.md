@@ -23,7 +23,9 @@ Everything that is not a participant’s turn is **not** put in the speech tiers
   `environment` is not a participant: it is not listed in the metadata of the conversation.
 
 **Reading and singing**\
-Every unit that is read aloud or sung ends with `((leggndo))` or `((cantando))`.
+Every unit that is read aloud or sung ends with `((legge))` or `((canta))`.
+
+> **Work in progress.** Distinguishing manner-of-speaking descriptions (such as reading or singing) from true non-verbal behaviours is under review.
 
 ## Examples from the corpus {#examples}
 

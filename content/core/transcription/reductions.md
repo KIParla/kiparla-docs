@@ -8,7 +8,7 @@ Round brackets **inside a word** mark sounds that belong to the canonical form o
 
 In the derived data, the form is resolved to its canonical spelling and the token is marked `Reduced=Yes`. This happens only when both conditions are met:
 
-1.  there is a letter immediately before `(` and one immediately after `)`;
+1.  there is a letter immediately before `(` and one immediately after `)` (note that word-initial or word-final reductions can also occur phonetically, such as `(i)nsomma` pronounced *nsomma*; however, the current processing rule requires letters on both sides so that word-boundary brackets are not confused with uncertain speech);
 
 2.  the reconstructed word is on the *reduction whitelist*.
 

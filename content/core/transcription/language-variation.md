@@ -14,6 +14,8 @@ These markers record speech in a code other than standard Italian, and forms tha
 | `#` at the start of a unit | the unit | At least one word of the unit belongs to another code, but the transcription does not say which. | `Code=Underspecified` |
 | `#_` | from the marker to the end of the unit | All the speech after the marker is in a code other than Italian. At the start of a unit it covers the whole unit. | `Code=Other` |
 
+When the specific language or variety of a `#word`, `#*word` or `#_` stretch is identified (for example during lemmatization), it is recorded in `code_variation` with `Language=<ISO code>` in place of `NO_ISO_CODE`.
+
 ## Single tokens: `#`, `#*` and `$` {#_single_tokens_and}
 
 **`#word`**\
