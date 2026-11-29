@@ -1,6 +1,8 @@
-/* Known issues visual charts, tabs, and filterable occurrence lists */
+/* Known issues visual charts, tabs, inline diffs, and filterable occurrence lists */
 .issues .figures .is-err { border-color: #f0b8b8; background: var(--tint); }
 .issues .figures .is-err b { color: var(--brand-dark); }
+.issues .figures .is-ok { border-color: #b7dfc4; background: #eefaf2; }
+.issues .figures .is-ok b { color: #176636; }
 
 .issue-charts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: 1rem; margin: 1.25rem 0 1.5rem; }
 .issue-card { border: 1px solid var(--line); border-radius: 8px; padding: .9rem 1rem; background: var(--bg); }
@@ -26,6 +28,8 @@
 .issue-tab[aria-selected="true"] { background: var(--tint); border-color: var(--brand); color: var(--brand-dark); font-weight: 600; }
 
 .issues .filters { margin: .6rem 0 1rem; }
+.issue-toggle { display: inline-flex; align-items: center; gap: .4rem; font-size: .82rem; color: var(--text); cursor: pointer; }
+.issue-toggle code { font-size: .78em; }
 .issues-table { width: 100%; }
 .conv-cell { white-space: nowrap; width: 1%; }
 .conv-btn { background: none; border: 0; padding: 0; font: inherit; cursor: pointer; }
@@ -36,14 +40,16 @@
 .issues .tag code { background: none; border: 0; padding: 0; font-size: inherit; color: inherit; }
 .issues .tag.err { border-color: #e9a5a5; background: var(--tint); color: var(--brand-dark); }
 .issues .tag.warn-audio { border-color: #e5c98b; background: #fff8e6; color: #7a4f01; }
-.issues .tag.ok { border-color: #b7dfc4; background: #eefaf2; color: #176636; }
+.issues .tag.ok { border-color: #b7dfc4; background: #eefaf2; color: #176636; font-weight: 600; }
 
 .occ-loc { white-space: nowrap; font-size: .82rem; }
 .occ-loc small { display: block; color: var(--muted); font-size: .75rem; }
 .occ-text { font-family: var(--mono); font-size: .8rem; overflow-wrap: anywhere; }
 .occ-text mark { background: #ffd6d6; color: var(--brand-dark); border-radius: 3px; padding: 0 .15em; }
-.occ-diff { display: flex; flex-direction: column; gap: .25rem; font-family: var(--mono); font-size: .8rem; overflow-wrap: anywhere; }
-.occ-orig { color: #8c2d2d; background: #fff5f5; padding: .15rem .35rem; border-radius: 4px; }
-.occ-norm { color: #176636; background: #f2fbf5; padding: .15rem .35rem; border-radius: 4px; }
+
+.occ-inline { font-family: var(--mono); font-size: .82rem; line-height: 1.65; overflow-wrap: anywhere; }
+.occ-inline del { background: #fde2e2; color: #9b1c1c; text-decoration: line-through; border-radius: 3px; padding: .05em .2em; }
+.occ-inline ins { background: #dcfce7; color: #166534; text-decoration: none; font-weight: 600; border-radius: 3px; padding: .05em .2em; }
+.occ-inline .diff-ws { font-style: normal; opacity: .85; }
 .issue-more { margin: .75rem 0; font: inherit; font-size: .85rem; padding: .4rem .85rem; border: 1px solid var(--line); border-radius: 6px; background: var(--soft); color: var(--heading); cursor: pointer; }
 .issue-more:hover { border-color: var(--brand); }

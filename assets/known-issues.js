@@ -1,4 +1,4 @@
-// Filtering, clickable rule bars, and lazy-loaded explicit lists for Known issues pages
+// Filtering, clickable rule bars, inline diffs, and lazy-loaded detail lists for Known issues
 (() => {
   const root = document.querySelector(".issues");
   if (!root) return;
@@ -8,6 +8,8 @@
   const text = document.getElementById("issue-text");
   const status = document.getElementById("issue-status");
   const rule = document.getElementById("issue-rule");
+  const subWrap = document.getElementById("issue-sub-wrap");
+  const subCheck = document.getElementById("issue-substantive");
   const count = document.getElementById("issue-count");
   const rows = [...root.querySelectorAll(".issues-table tbody tr")];
   const bars = [...root.querySelectorAll(".issue-bar[data-filter-rule]")];
@@ -17,6 +19,7 @@
     [...root.querySelectorAll(".issue-panel[data-panel]")].map((p) => [p.dataset.panel, p])
   );
 
+  const ROUTINE_RULES = new Set(["META_TAGS", "HASH_UNIT_SPACE", "MULTIPLE_SPACES"]);
   const TEXT_WARN_RULES = new Set([
     "UNEVEN_SPACES", "NUMBERS", "ACCENTS", "SYMBOL_NOT_ALLOWED", "TRIM_PAUSES",
     "TRIM_PROSODICLINKS", "SWITCHES", "META_TAGS", "HASH_UNIT_SPACE",
@@ -35,6 +38,75 @@
     .replaceAll("<", "&lt;")
     .replaceAll(">", "&gt;")
     .replaceAll('"', "&quot;");
+
+  const showWs = (s) => esc(s).replace(/ /g, '<i class="diff-ws">␣</i>').replace(/\t/g, '<i class="diff-ws">⇥</i>');
+
+  const inlineDiff = (a, b) => {
+    // Tokenize into words vs punctuation/whitespace for fast readable inline LCS,
+    // then refine single replaced token pairs down to exact character diffs.
+    const tok = (s) => s.match(/[^\s=\[\]()<>°:.,?]+|\s+|./gu) || [];
+    const ta = tok(a);
+    const tb = tok(b);
+    let p = 0;
+    while (p < ta.length && p < tb.length && ta[p] === tb[p]) p++;
+    let sa = ta.length, sb = tb.length;
+    while (sa > p && sb > p && ta[sa - 1] === tb[sb - 1]) { sa--; sb--; }
+
+    const ma = ta.slice(p, sa), mb = tb.slice(p, sb);
+    const m = ma.length, n = mb.length;
+    const ops = [];
+    if (m * n <= 4000) {
+      const dp = Array.from({ length: m + 1 }, () => new Uint16Array(n + 1));
+      for (let i = m - 1; i >= 0; i--) {
+        for (let j = n - 1; j >= 0; j--) {
+          dp[i][j] = ma[i] === mb[j] ? 1 + dp[i + 1][j + 1] : Math.max(dp[i + 1][j], dp[i][j + 1]);
+        }
+      }
+      let i = 0, j = 0;
+      while (i < m && j < n) {
+        if (ma[i] === mb[j]) { ops.push(["eq", ma[i++]]); j++; }
+        else if (dp[i + 1][j] >= dp[i][j + 1]) ops.push(["del", ma[i++]]);
+        else ops.push(["ins", mb[j++]]);
+      }
+      while (i < m) ops.push(["del", ma[i++]]);
+      while (j < n) ops.push(["ins", mb[j++]]);
+    } else {
+      if (m) ops.push(["del", ma.join("")]);
+      if (n) ops.push(["ins", mb.join("")]);
+    }
+
+    // Coalesce adjacent ops of same type and refine 1-to-1 replacements by character
+    const out = [esc(ta.slice(0, p).join(""))];
+    for (let k = 0; k < ops.length; k++) {
+      let [kind, txt] = ops[k];
+      while (k + 1 < ops.length && ops[k + 1][0] === kind) txt += ops[++k][1];
+      if (kind === "eq") {
+        out.push(esc(txt));
+        continue;
+      }
+      if (kind === "del" && k + 1 < ops.length && ops[k + 1][0] === "ins") {
+        let insTxt = ops[++k][1];
+        while (k + 1 < ops.length && ops[k + 1][0] === "ins") insTxt += ops[++k][1];
+        const ca = [...txt], cb = [...insTxt];
+        let cp = 0;
+        while (cp < ca.length && cp < cb.length && ca[cp] === cb[cp]) cp++;
+        let csa = ca.length, csb = cb.length;
+        while (csa > cp && csb > cp && ca[csa - 1] === cb[csb - 1]) { csa--; csb--; }
+        const dMid = ca.slice(cp, csa).join("");
+        const iMid = cb.slice(cp, csb).join("");
+        out.push(esc(ca.slice(0, cp).join("")));
+        if (dMid) out.push(`<del>${showWs(dMid)}</del>`);
+        if (iMid) out.push(`<ins>${showWs(iMid)}</ins>`);
+        out.push(esc(ca.slice(csa).join("")));
+      } else if (kind === "del") {
+        out.push(`<del>${showWs(txt)}</del>`);
+      } else {
+        out.push(`<ins>${showWs(txt)}</ins>`);
+      }
+    }
+    out.push(esc(ta.slice(sa).join("")));
+    return out.join("");
+  };
 
   const highlightSpan = (txt, span) => {
     const safe = esc(txt);
@@ -83,6 +155,7 @@
 
     const q = text.value.trim().toLowerCase();
     const rl = rule.value;
+    const hideRoutine = kind === "norms" && subCheck?.checked && !ROUTINE_RULES.has(rl) && !q;
     const items = kind === "errors" ? (detailData.errors || []) : (detailData.normalizations || []);
 
     const matched = items.filter((item) => {
@@ -100,6 +173,7 @@
         );
       } else {
         const [tr, tu, spk, rList, orig, norm] = item;
+        if (hideRoutine && rList.every((r) => ROUTINE_RULES.has(r))) return false;
         if (rl && !rList.includes(rl)) return false;
         if (!q) return true;
         return (
@@ -115,7 +189,7 @@
 
     count.textContent = `${matched.length.toLocaleString()} of ${items.length.toLocaleString()}`;
     if (!matched.length) {
-      panel.innerHTML = '<p class="crumb">No matching occurrences.</p>';
+      panel.innerHTML = '<p class="crumb">No matching occurrences (try unchecking routine formatting if hidden).</p>';
       return;
     }
 
@@ -132,12 +206,12 @@
       }
       const rList = item[3], orig = item[4], norm = item[5];
       const badges = rList.map((r) => `<span class="tag mention"><code>${esc(r)}</code></span>`).join(" ");
-      return `<tr>${loc}<td><div class="issue-badges">${badges}</div></td><td><div class="occ-diff"><div class="occ-orig">− ${esc(orig)}</div><div class="occ-norm">+ ${esc(norm)}</div></div></td></tr>`;
+      return `<tr>${loc}<td><div class="issue-badges">${badges}</div></td><td><div class="occ-inline">${inlineDiff(orig, norm)}</div></td></tr>`;
     }).join("");
 
     const head = kind === "errors"
       ? "<tr><th>Location</th><th>Rule</th><th>Text</th></tr>"
-      : "<tr><th>Location</th><th>Rules</th><th>Original → Normalized</th></tr>";
+      : "<tr><th>Location</th><th>Rules</th><th>Change (inline diff)</th></tr>";
     const more = matched.length > limit
       ? `<button type="button" class="issue-more">Show all ${matched.length.toLocaleString()} rows (showing ${limit})</button>`
       : "";
@@ -157,6 +231,7 @@
     tabs.forEach((t) => t.setAttribute("aria-selected", t.dataset.tab === name ? "true" : "false"));
     Object.entries(panels).forEach(([k, p]) => { p.hidden = k !== name; });
     status.hidden = name !== "summary";
+    if (subWrap) subWrap.hidden = name !== "norms";
   };
 
   const update = () => {
@@ -229,6 +304,7 @@
   if (detailUrl) loadDetails().catch(() => {});
   text.addEventListener("input", () => { limit = 200; update(); });
   status.addEventListener("change", update);
+  subCheck?.addEventListener("change", () => { limit = 200; update(); });
   rule.addEventListener("change", () => {
     activeBarKind = "";
     limit = 200;

@@ -68,17 +68,17 @@ def render(module_name, entry, fallback_tag, updated, doc_url, detail_url=""):
 
     n_total = len(convs)
     n_err = sum(1 for c in convs if c.get("errors") or c.get("token_errors"))
+    n_passed = n_total - n_err
     n_err_occ = sum(n for _, n, _ in errs)
     n_audio = sum(1 for c in convs if c.get("audio"))
     n_warn = sum(1 for c in convs if c.get("warnings"))
-    n_clean = sum(1 for c in convs if not (c.get("errors") or c.get("token_errors") or c.get("audio") or c.get("warnings")))
 
     figs = (
         (n_total, "conversations", ""),
+        (n_passed, f"passed validation ({100 * n_passed / n_total:.0f}%)" if n_total else "passed validation", " is-ok"),
         (n_err, f"with errors ({100 * n_err / n_total:.0f}%)" if n_total else "with errors", " is-err" if n_err else ""),
         (n_audio, "audio warnings", ""),
-        (n_warn, "with warnings", ""),
-        (n_clean, "clean (0 issues)", ""),
+        (n_warn, "with auto-normalizations", ""),
     )
     figures = "".join(f'<div class="{cls.strip()}"><b>{n}</b>{label}</div>' for n, label, cls in figs)
 
@@ -90,9 +90,7 @@ def render(module_name, entry, fallback_tag, updated, doc_url, detail_url=""):
             return (0, c["code"])
         if c.get("audio"):
             return (1, c["code"])
-        if c.get("warnings"):
-            return (2, c["code"])
-        return (3, c["code"])
+        return (2, c["code"])
 
     repo = f"https://github.com/KIParla/{module_name}/blob/{tag}" if tag else f"https://github.com/KIParla/{module_name}/blob/main"
     rows = []
@@ -109,18 +107,21 @@ def render(module_name, entry, fallback_tag, updated, doc_url, detail_url=""):
         statuses = []
         if c_errs:
             statuses.append("error")
+        else:
+            statuses.append("passed")
         if audio:
             statuses.append("audio")
         if c_warns:
             statuses.append("warning")
-        if not statuses:
-            statuses.append("clean")
 
-        badges = [_tags(c_errs, "err")]
+        badges = []
+        if not c_errs:
+            badges.append('<span class="tag ok">✓ passed</span>')
+        badges.append(_tags(c_errs, "err"))
         if audio:
             badges.append(f'<span class="tag warn-audio"><code>AUDIO_{escape(audio["status"].upper())}</code> {audio["diff_s"]:+d}s</span>')
         badges.append(_tags(c_warns, "mention"))
-        badge_html = " ".join(b for b in badges if b) or '<span class="tag ok">✓ clean</span>'
+        badge_html = " ".join(b for b in badges if b)
 
         links = (f'<a href="{escape(repo)}/eaf/{escape(code)}.eaf" title="Open EAF on GitHub">EAF</a> · '
                  f'<a href="{escape(repo)}/tsv/{escape(code)}.vert.tsv" title="Open TSV on GitHub">TSV</a>')
@@ -139,37 +140,42 @@ def render(module_name, entry, fallback_tag, updated, doc_url, detail_url=""):
         '<div class="issue-tabs" hidden>'
         '<button type="button" class="issue-tab" data-tab="summary" aria-selected="true">By conversation</button>'
         f'<button type="button" class="issue-tab" data-tab="errors" aria-selected="false">Errors list ({n_err_occ:,})</button>'
-        '<button type="button" class="issue-tab" data-tab="norms" aria-selected="false">Normalizations</button>'
+        '<button type="button" class="issue-tab" data-tab="norms" aria-selected="false">Normalizations (audit)</button>'
         '</div>'
     ) if detail_url else ""
 
     parts = [
         f'<div class="issues" data-detail-url="{escape(detail_url)}" data-repo-url="{escape(repo)}">',
-        f'<p>Processing errors and automatic normalizations recorded per conversation. '
-        f'Click any bar below or switch tabs to inspect the explicit list of errors and text normalizations. '
+        f'<p>Conversations with zero errors <strong>pass validation</strong> even when automatic normalizations '
+        f'(warnings) were applied during processing; warnings are kept as an audit trail for optional review. '
+        f'Click any bar below or switch tabs to inspect individual occurrences. '
         f'See <a href="{escape(doc_url)}">Processing warnings and errors</a> for what each rule means.</p>',
         f'<div class="figures">{figures}</div>',
         f'<p class="crumb">Source: processing summary ({escape(updated)}, release {escape(tag)}).</p>',
         '<div class="issue-charts">',
         _bar_chart("Errors (not auto-fixed)", "err", errs, f"{doc_url}#errors"),
-        _bar_chart("Warnings (normalizations and audio)", "warn", warns, f"{doc_url}#warnings"),
+        _bar_chart("Warnings (audit of normalizations & audio)", "warn", warns, f"{doc_url}#warnings"),
         '</div>',
         '<h2 id="inspect">Inspect issues</h2>',
         tab_bar,
         '<div class="filters" hidden>',
         '<input type="search" id="issue-text" placeholder="Filter by conversation, speaker, rule or text" aria-label="Filter issues">',
-        '<select id="issue-status" aria-label="Issue status">'
+        '<select id="issue-status" aria-label="Validation status">'
         '<option value="">All conversations</option>'
         '<option value="error">With errors</option>'
+        '<option value="passed">Passed validation (0 errors)</option>'
         '<option value="audio">With audio warnings</option>'
-        '<option value="warning">With warnings</option>'
-        '<option value="clean">Clean (0 issues)</option>'
+        '<option value="warning">With auto-normalizations</option>'
         '</select>',
         f'<select id="issue-rule" aria-label="Filter by rule"><option value="">All rules</option>{rule_opts}</select>',
+        '<label class="issue-toggle" id="issue-sub-wrap" hidden>'
+        '<input type="checkbox" id="issue-substantive" checked> '
+        'Hide routine formatting (<code>META_TAGS</code>, <code>HASH_UNIT_SPACE</code>, <code>MULTIPLE_SPACES</code>)'
+        '</label>',
         '<span id="issue-count" aria-live="polite"></span>',
         '</div>',
         '<div class="issue-panel" data-panel="summary">',
-        '<div class="table"><table class="issues-table"><thead><tr><th>Conversation</th><th>Issues</th></tr></thead><tbody>',
+        '<div class="table"><table class="issues-table"><thead><tr><th>Conversation</th><th>Validation status &amp; counts</th></tr></thead><tbody>',
         *rows,
         '</tbody></table></div>',
         '</div>',
