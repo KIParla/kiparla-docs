@@ -22,7 +22,8 @@ the information carried by the notation is kept in separate columns.
   text editor or a spreadsheet, and new annotation layers can be added to it.
 
 It complements, and does not replace, XML standards meant for archiving and exchange. The design is
-described in [Pannitto & Mauri (2026)](https://doi.org/10.5334/johd.527).
+described in [Pannitto & Mauri (2026)](https://doi.org/10.5334/johd.527). For what must be regenerated whenever
+a vertical file changes, see [Action and build dependencies](../../contribute/dependencies.md).
 
 ## Table schema (CSVW) {#csvw}
 

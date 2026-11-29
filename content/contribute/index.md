@@ -35,6 +35,7 @@ Do not copy data into a page: write the module, the conversation and the unit (`
 
 ## Maintainer guides {#guides}
 
+* [Action and build dependencies](dependencies.md): schema and action matrix showing what must be regenerated across files and repositories
 * [Release guide](release.md)
 * [Collection automation](collection-automation.md)
 * [Lemmatization patching](lemmatization-patching.md) (in Italian): generating and applying transcription patches (`make_patch.py`)
