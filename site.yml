@@ -4,7 +4,7 @@ core_version: "1.0"
 draft: true
 repository: https://github.com/KIParla/kiparla-docs
 # folders of content/core/, in sidebar order
-core_sections: [".", metadata, transcription, annotation, format]
+core_sections: [".", metadata, transcription, annotation, extensions, format]
 menu:
   - {title: Core guidelines, url: core/index.html, section: core/}
   - {title: Practical guides, url: guides/index.html, section: guides/}

@@ -11,6 +11,7 @@ files, `metadata/conversations.tsv` and `metadata/participants.tsv`.
 * [Occupation labels](occupation.md)
 * [Regions](regions.md)
 * [English and Italian terms](translations.md)
+* [Metadata files and schema (CSVW)](files.md)
 
 The schema has three kinds of fields: the **core** fields, present in every module with
 the same names and values; the **derived** fields, computed from the data and therefore

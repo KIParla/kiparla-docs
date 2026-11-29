@@ -3,7 +3,9 @@ title: "Variation labels"
 order: 2
 ---
 
-The variation markers of the enriched transcription (`#word`, `#*word`, `$word`, `#_`, and a unit-initial `+# +`) are exported in a single feature-list column of the `.vert.tsv`, `code_variation`, and to NoSketch Engine as the attributes `variety`, `nonce` and `contains_variation`. This page describes the format and how it differs from the one used before; it is a **breaking change** of the vert.tsv schema.
+The variation markers of the enriched transcription (`#word`, `#*word`, `$word`, `#_`, and a unit-initial `# `) are
+exported in a single feature-list column of the [`.vert.tsv`](../format/tsv.md) file, `code_variation`, and to NoSketch
+Engine as the attributes `variety`, `nonce`, and `contains_code_variation`.
 
 ## The `code_variation` column {#_the_code_variation_column}
 
@@ -14,7 +16,7 @@ The variation markers of the enriched transcription (`#word`, `#*word`, `$word`,
 | `ContainsVariation=Yes` | Unit level, repeated on every token row of a unit in which any token has a `Code`. Written only when `Yes`: an ordinary token has `_`. A `$` form alone does not make it `Yes`. |
 | `Code=Other` | `#word`, or any token covered by a `#_` marker: from the marker to the end of the unit (the whole unit when the marker is unit-initial). |
 | `Code=Unsure` | `#*word`: the code of the token can be assigned to more than one language (e.g. Italian and Spanish). |
-| `Code=Underspecified` | A token of a unit that starts with `` # +`: at least one word of the unit belongs to another language, but the transcriber did not say which. An explicit `#word+ `` / `#*word` in such a unit keeps its own label. |
+| `Code=Underspecified` | A token of a unit that starts with `# `: at least one word of the unit belongs to another language, but the transcriber did not say which. An explicit `#word` / `#*word` in such a unit keeps its own label. |
 | `Language=<ISO code>` | On tokens marked `Other` or `Unsure`; `NO_ISO_CODE` when the language was not identified. Not set on `Underspecified` tokens (the language is unknown). |
 | `Nonce=Yes` | `$word`: a nonce or non-standard form. It is a property of the form, not a code change, and is independent of `Code`. |
 
@@ -30,49 +32,12 @@ Pauses, non-verbal behaviour, anonymized names and `xxx` never carry a code.
 
 ## Everything is recoverable from `span` {#_everything_is_recoverable_from_span}
 
-The unit-initial marker is part of the `span` of the unit’s first token (`# hola`, `#_ hola`), and a mid-unit `#_` is part of the span of the first token it covers (`#_ l-ʕars`). The enriched text, the EAF rebuilt by `vert2eaf` and the linear files are therefore rebuilt from `span` alone and match the transcription exactly; the unit-level `ContainsVariation` flag is not needed for that.
+The unit-initial marker is part of the `span` of the unit’s first token (`# hola`, `#_ hola`), and a mid-unit `#_` is
+part of the span of the first token it covers (`#_ l-ʕars`). The enriched text, the EAF rebuilt by `vert2eaf` and the
+linear files are therefore rebuilt from `span` alone and match the transcription exactly; the unit-level
+`ContainsVariation` flag is not needed for that.
 
-In the NoSketch vertical only the labels are available. `other`, `unsure` and `nonce` words map back to `#`, `#*` and `$`, and `underspecified` words to a unit-initial `` # +`. What a vertical cannot tell is the notation used for `other`: a `#_+ `` stretch and the same words each marked with `#` are the same data.
-
-## Differences from the previous format {#_differences_from_the_previous_format}
-
-| Before | Now |
-|----|----|
-| Column `variation`: one label per unit — `none`, `yes`, `unspecified` (a `` # +` unit), `all` (a `#_+ `` unit); older files have `some` | Column `code_variation`: the feature list above. How a unit was written (`` # +`, `#_ + ``) is read from the spans |
-| `jefferson_feats`: `Variation=Token` | `code_variation`: `Code=Other` |
-| `jefferson_feats`: `Variation=Doubtful` | `code_variation`: `Code=Unsure` |
-| `jefferson_feats`: `Variation=Emerging` and `Orthography=Yes` (`$word`) | `code_variation`: `Nonce=Yes` |
-| `jefferson_feats`: `Language=<code>` | `code_variation`: `Language=<code>` |
-| Tokens of a `+# +` unit: no token-level information | `code_variation`: `Code=Underspecified` |
-| `span`: a unit-initial `` # +` / `#_ + `` was not in any span (it was rebuilt from the unit label) | `span` of the first token starts with the marker |
-| NoSketch positional `variation`, `non_standard_form`; unit attribute `language_variation` | NoSketch positional `variety`, `nonce`; unit attribute `contains_variation` |
-| `csv-metadata.json`: describes the old column | Regenerated from the updated `csvw/vert-schema.json` |
-
-The number of columns is unchanged.
-
-## Migrating {#_migrating}
-
-The tools refuse to read an old-format file (`variety.iter_vert_rows` raises `old-format vert.tsv`): its unit-initial markers are not in the spans, so reading it would silently lose them. There is no in-place converter, because the EAF is the source of truth:
-
-1.  Regenerate each module from its `.eaf` files: `python sync.py --from-eaf <module>/eaf/X.eaf` (this rewrites `tsv/`, `translations/`, `linear-enriched/` and `linear-orthographic/`).
-
-2.  Regenerate each module’s `csv-metadata.json`: `python csvw/generate_csvw.py <module_dir>`.
-
-3.  Regenerate the validation pages (`generate_validation_report.py`).
-
-4.  Rebuild the NoSketch corpora together with their registries (`KIParla-NoSketch-Data`).
-
-5.  Release each already-released module with a **major** version: the schema, the `csv-metadata.json` and the NoSketch attributes change. A module that has not been released yet ships the new format as its first release.
-
-## Renaming to `code_variation` {#_renaming_to_code_variation}
-
-The column was first released as `variation` with the feature `Variety=Other|Unassignable|Unsure`. It is now `code_variation` with `Code=Other|Unsure|Underspecified`, because the features describe code switching and nonce formations rather than varieties:
-
-| Before                                     | Now                     |
-|--------------------------------------------|-------------------------|
-| Column `variation`                         | Column `code_variation` |
-| `Variety=Other`                            | `Code=Other`            |
-| `Variety=Unassignable` (`#*word`)          | `Code=Unsure`           |
-| `Variety=Unsure` (tokens of a `+# +` unit) | `Code=Underspecified`   |
-
-`ContainsVariation`, `Language` and `Nonce` keep their names.
+In the NoSketch vertical format, module corpora expose `variety` (`altro`, `incerto`, `non specificato`), `nonce`
+(`sì`), and unit-level `contains_code_variation` (`sì`/`no`) while keeping `#`, `#*`, and `$` on `word`; the aggregated
+`KIParla` corpus omits those labels and strips the prefixes on `word`. Across all corpora, the `span` positional
+attribute preserves the exact notation from the source transcription (`#`, `#*`, `$`, `#_ `, and unit-initial `# `).

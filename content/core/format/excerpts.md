@@ -27,6 +27,6 @@ This one is also in KIParla Forest, so it has a [CoNLL-U](conllu.md) version.
 
 ## Another language, with translation {#translation}
 
-See [language variation](../transcription/language-variation.md) and [translations](translations.md).
+See [language variation](../transcription/language-variation.md) and [translations](../extensions/translations.md).
 
 {{ example Stra-ParlaTO STIA020 1490 }}

@@ -6,8 +6,8 @@ order: 8
 The input of the [search interface](../../search/index.md): one vertical file per conversation
 (`<corpus>/vertical/conversations/<CODE>.vert`) concatenated into `<corpus>/vertical/source` in
 [KIParla-NoSketch-Data](https://github.com/KIParla/KIParla-NoSketch-Data), together with a registry schema under
-`registry/<corpus>`. It is generated from the [vertical TSV](tsv.md), [metadata](metadata-files.md), and
-[translations](translations.md) by `tsv2vert.py` in [KIParla/tools](https://github.com/KIParla/tools). It is meant for the
+`registry/<corpus>`. It is generated from the [vertical TSV](tsv.md), [metadata](../metadata/files.md), and
+[translations](../extensions/translations.md) by `tsv2vert.py` in [KIParla/tools](https://github.com/KIParla/tools). It is meant for the
 NoSketch Engine / Manatee indexer and is not part of the module releases.
 
 Each corpus exists either for a single module (`KIP`, `KIPasti`, `ParlaBO`, `ParlaTO`, `ParlaBZ`, `StraParlaBO`,

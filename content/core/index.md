@@ -7,9 +7,11 @@ The core is what **every** module follows. A module cannot silently differ from 
 a difference is either written down on a module page that points to the core page
 it modifies, or it is a defect to be fixed.
 
+* [Licence and terms of use](license.md)
 * [Metadata](metadata/index.md)
 * [Transcription](transcription/index.md)
 * [Annotation](annotation/index.md)
+* [Extended modules](extensions/index.md)
 * [Data format](format/index.md)
 
 A module page can do three things:

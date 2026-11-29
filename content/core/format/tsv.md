@@ -24,6 +24,12 @@ the information carried by the notation is kept in separate columns.
 It complements, and does not replace, XML standards meant for archiving and exchange. The design is
 described in [Pannitto & Mauri (2026)](https://doi.org/10.5334/johd.527).
 
+## Table schema (CSVW) {#csvw}
+
+Every `.vert.tsv` file (alongside `metadata/*.tsv`) is formally described in the module’s root `csv-metadata.json`
+file following [CSV on the Web](https://www.w3.org/ns/csvw): column names, datatypes, delimiters, and field descriptions.
+See [Metadata files and schema (CSVW)](../metadata/files.md#csvw).
+
 ## Columns {#columns}
 
 Each token has 20 columns (see [an example in every format](excerpts.md)):
