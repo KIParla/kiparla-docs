@@ -2,7 +2,7 @@
  "module": "KIP",
  "conversation": "BOA3021",
  "units": "649-650",
- "tag": "v3.0.2",
+ "tag": "v3.0.3",
  "eaf": [
   {
    "tu_id": "649",
@@ -212,5 +212,5 @@
   "BO156\tmi ricordo",
   "BO157\tsì di solito per insultarli"
  ],
- "nosketch": "<conversation code=\"BOA3021\" full_conversation=\"https://kiparla.github.io/KIParla-arti…\" type=\"conversazione-libera\" duration=\"01:11:38\" duration_range=\"60-90 min\" participants_number=\"4\" participants=\"BO155,BO156,BO157,BO158\" year=\"2019\" collection_point=\"BO\" unknown_participant=\"no\" linguistic_annotation=\"no\">\n<transcription_unit begin=\"1364700\" end=\"1365483\" audio_file=\"https://search.corpuskiparla.it/corpus…\" participant_code=\"BO156\" participant_occupation=\"stud\" participant_gender=\"M\" participant_school_region=\"emilia-romagna\" participant_age_range=\"21-25\" report_url=\"https://github.com/KIParla/KIP/issues/…\">\nmi\t649-0\nricordo\t649-1\n</transcription_unit>\n<transcription_unit begin=\"1364716\" end=\"1366620\" audio_file=\"https://search.corpuskiparla.it/corpus…\" participant_code=\"BO157\" participant_occupation=\"stud\" participant_gender=\"M\" participant_school_region=\"emilia-romagna\" participant_age_range=\"21-25\" report_url=\"https://github.com/KIParla/KIP/issues/…\">\nsì\t650-0\ndi\t650-1\nsolito\t650-2\nper\t650-3\ninsultarli\t650-4\n</transcription_unit>\n</conversation>"
+ "nosketch": "<conversation code=\"BOA3021\" full_conversation=\"https://kiparla.github.io/KIParla-arti…\" type=\"conversazione-libera\" duration=\"01:11:38\" duration_range=\"60-90 min\" participants_number=\"4\" participants=\"BO155,BO156,BO157,BO158\" year=\"2019\" collection_point=\"BO\" linguistic_annotation=\"no\">\n<transcription_unit begin=\"1364700\" end=\"1365483\" audio_file=\"https://search.corpuskiparla.it/corpus…\" participant_code=\"BO156\" participant_occupation=\"studenti\" participant_gender=\"M\" participant_school_region=\"emilia-romagna\" participant_age_range=\"21-25\" report_url=\"https://github.com/KIParla/KIP/issues/…\">\nmi\t649-0\nricordo\t649-1\n</transcription_unit>\n<transcription_unit begin=\"1364716\" end=\"1366620\" audio_file=\"https://search.corpuskiparla.it/corpus…\" participant_code=\"BO157\" participant_occupation=\"studenti\" participant_gender=\"M\" participant_school_region=\"emilia-romagna\" participant_age_range=\"21-25\" report_url=\"https://github.com/KIParla/KIP/issues/…\">\nsì\t650-0\ndi\t650-1\nsolito\t650-2\nper\t650-3\ninsultarli\t650-4\n</transcription_unit>\n</conversation>"
 }

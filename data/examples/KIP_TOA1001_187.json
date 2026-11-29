@@ -2,7 +2,7 @@
  "module": "KIP",
  "conversation": "TOA1001",
  "units": "187",
- "tag": "v3.0.2",
+ "tag": "v3.0.3",
  "eaf": [
   {
    "tu_id": "187",
@@ -112,5 +112,5 @@
  "orthographic": [
   "TO026\tcome già dicevo"
  ],
- "nosketch": "<conversation code=\"TOA1001\" full_conversation=\"https://kiparla.github.io/KIParla-arti…\" type=\"ricevimento\" duration=\"00:36:22\" duration_range=\"30-60 min\" participants_number=\"2\" participants=\"TO026,TO027\" year=\"2018\" collection_point=\"TO\" unknown_participant=\"sì\" linguistic_annotation=\"no\">\n<transcription_unit begin=\"764855\" end=\"766434\" audio_file=\"https://search.corpuskiparla.it/corpus…\" participant_code=\"TO026\" participant_occupation=\"intell\" participant_gender=\"M\" participant_school_region=\"piemonte\" participant_age_range=\"41-45\" report_url=\"https://github.com/KIParla/KIP/issues/…\">\ncome\t187-0\ngià\t187-1\ndicevo\t187-2\n</transcription_unit>\n</conversation>"
+ "nosketch": "<conversation code=\"TOA1001\" full_conversation=\"https://kiparla.github.io/KIParla-arti…\" type=\"ricevimento\" duration=\"00:36:22\" duration_range=\"30-60 min\" participants_number=\"2\" participants=\"TO026,TO027\" year=\"2018\" collection_point=\"TO\" linguistic_annotation=\"no\">\n<transcription_unit begin=\"764855\" end=\"766434\" audio_file=\"https://search.corpuskiparla.it/corpus…\" participant_code=\"TO026\" participant_occupation=\"professioni-intellettuali\" participant_gender=\"M\" participant_school_region=\"piemonte\" participant_age_range=\"41-45\" report_url=\"https://github.com/KIParla/KIP/issues/…\">\ncome\t187-0\ngià\t187-1\ndicevo\t187-2\n</transcription_unit>\n</conversation>"
 }

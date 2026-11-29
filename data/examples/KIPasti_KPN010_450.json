@@ -2,7 +2,7 @@
  "module": "KIPasti",
  "conversation": "KPN010",
  "units": "450",
- "tag": "v3.0.2",
+ "tag": "v3.0.3",
  "eaf": [
   {
    "tu_id": "450",
@@ -178,5 +178,5 @@
  "orthographic": [
   "PKP092\tuna scena simile quand'ero piccola"
  ],
- "nosketch": "<conversation code=\"KPN010\" full_conversation=\"https://kiparla.github.io/KIParla-arti…\" type=\"conversazione-libera:pasto\" duration=\"00:28:10\" duration_range=\"15-30 min\" participants_number=\"4\" participants=\"PKP029,PKP024,PKP092,PKP091\" year=\"2020\" collection_point=\"BO\" collection_region=\"emilia-romagna\" macro_region=\"nord\" languages=\"italiano,dialetto\" unknown_participant=\"no\" linguistic_annotation=\"no\">\n<transcription_unit begin=\"1076680\" end=\"1078689\" audio_file=\"https://search.corpuskiparla.it/corpus…\" participant_code=\"PKP092\" participant_occupation=\"stud\" participant_gender=\"F\" participant_birth_region=\"toscana\" participant_age_range=\"21-25\" participant_study_level=\"laurea-in-corso\" participant_L1=\"italian\" report_url=\"https://github.com/KIParla/KIPasti/iss…\" contains_code_variation=\"no\">\nuna\t450-0\nscena\t450-1\nsimile\t450-2\nquand'\t450-3\n<g/>\nero\t450-4\npiccola\t450-5\n</transcription_unit>\n</conversation>"
+ "nosketch": "<conversation code=\"KPN010\" full_conversation=\"https://kiparla.github.io/KIParla-arti…\" type=\"conversazione-libera:pasto\" duration=\"00:28:10\" duration_range=\"15-30 min\" participants_number=\"4\" participants=\"PKP029,PKP024,PKP092,PKP091\" year=\"2020\" collection_point=\"BO\" collection_region=\"emilia-romagna\" macro_region=\"nord\" languages=\"italiano,dialetto\" linguistic_annotation=\"no\">\n<transcription_unit begin=\"1076680\" end=\"1078689\" audio_file=\"https://search.corpuskiparla.it/corpus…\" participant_code=\"PKP092\" participant_occupation=\"studenti\" participant_gender=\"F\" participant_birth_region=\"toscana\" participant_age_range=\"21-25\" participant_study_level=\"laurea-in-corso\" participant_L1=\"italiano\" report_url=\"https://github.com/KIParla/KIPasti/iss…\" contains_code_variation=\"no\">\nuna\t450-0\nscena\t450-1\nsimile\t450-2\nquand'\t450-3\n<g/>\nero\t450-4\npiccola\t450-5\n</transcription_unit>\n</conversation>"
 }

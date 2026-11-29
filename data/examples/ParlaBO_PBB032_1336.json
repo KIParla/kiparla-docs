@@ -2,7 +2,7 @@
  "module": "ParlaBO",
  "conversation": "PBB032",
  "units": "1336",
- "tag": "v3.0.2",
+ "tag": "v3.0.3",
  "eaf": [
   {
    "tu_id": "1336",
@@ -178,5 +178,5 @@
  "orthographic": [
   "BOI117\tmh quindi c'erano tantissimi stand"
  ],
- "nosketch": "<conversation code=\"PBB032\" full_conversation=\"https://kiparla.github.io/KIParla-arti…\" type=\"intervista-semistrutturata\" duration=\"00:47:12\" duration_range=\"30-60 min\" participants_number=\"3\" participants=\"BOR031,BOI117,BOI118\" languages=\"italiano,dialetto\" collection_point=\"BO\" year=\"2024\" unknown_participant=\"sì\" linguistic_annotation=\"no\">\n<transcription_unit begin=\"2568910\" end=\"2571440\" audio_file=\"https://search.corpuskiparla.it/corpus…\" participant_code=\"BOI117\" participant_occupation=\"uff\" participant_gender=\"F\" participant_birth_region=\"calabria\" participant_age_range=\"46-50\" participant_study_level=\"laurea\" participant_L1=\"italian\" report_url=\"https://github.com/KIParla/ParlaBO/iss…\" contains_code_variation=\"no\">\nmh\t1336-0\nquindi\t1336-1\nc'\t1336-2\n<g/>\nerano\t1336-3\ntantissimi\t1336-4\nstand\t1336-5\n</transcription_unit>\n</conversation>"
+ "nosketch": "<conversation code=\"PBB032\" full_conversation=\"https://kiparla.github.io/KIParla-arti…\" type=\"intervista-semistrutturata\" duration=\"00:47:12\" duration_range=\"30-60 min\" participants_number=\"3\" participants=\"BOR031,BOI117,BOI118\" languages=\"italiano,dialetto\" collection_point=\"BO\" year=\"2024\" linguistic_annotation=\"no\">\n<transcription_unit begin=\"2568910\" end=\"2571440\" audio_file=\"https://search.corpuskiparla.it/corpus…\" participant_code=\"BOI117\" participant_occupation=\"professioni-esecutive\" participant_gender=\"F\" participant_birth_region=\"calabria\" participant_age_range=\"46-50\" participant_study_level=\"laurea\" participant_L1=\"italiano\" report_url=\"https://github.com/KIParla/ParlaBO/iss…\" contains_code_variation=\"no\">\nmh\t1336-0\nquindi\t1336-1\nc'\t1336-2\n<g/>\nerano\t1336-3\ntantissimi\t1336-4\nstand\t1336-5\n</transcription_unit>\n</conversation>"
 }

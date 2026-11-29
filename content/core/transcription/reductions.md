@@ -18,7 +18,7 @@ Any other bracketed span is treated as an ordinary [uncertain span](uncertain.md
 
 | Canonical form | Written, for example |
 |----|----|
-| *cioè* (also spelled *cioé*) | `c(io)è`, `ci(o)è` |
+| *cioè* | `c(io)è`, `ci(o)è` |
 | *buono*, *buona*, *buoni*, *buone* | `b(u)ono`, `b(u)ona`, `b(u)oni`, `b(u)one` |
 | *può*, *puoi* | `p(u)ò`, `p(u)oi` |
 | *vuole*, *vuoi*, *vuol* | `v(u)ole`, `v(u)oi`, `v(u)ol` |

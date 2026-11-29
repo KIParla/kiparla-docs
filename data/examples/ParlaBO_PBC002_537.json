@@ -2,7 +2,7 @@
  "module": "ParlaBO",
  "conversation": "PBC002",
  "units": "537",
- "tag": "v3.0.2",
+ "tag": "v3.0.3",
  "eaf": [
   {
    "tu_id": "537",
@@ -134,5 +134,5 @@
  "orthographic": [
   "BOR003\tmhmh quindi proprio tifoso"
  ],
- "nosketch": "<conversation code=\"PBC002\" full_conversation=\"https://kiparla.github.io/KIParla-arti…\" type=\"intervista-semistrutturata\" duration=\"00:32:19\" duration_range=\"30-60 min\" participants_number=\"3\" participants=\"BOR003,BOI007,BOI008\" languages=\"italiano,dialetto\" collection_point=\"BO\" year=\"2021\" unknown_participant=\"no\" linguistic_annotation=\"no\">\n<transcription_unit begin=\"1106690\" end=\"1108320\" audio_file=\"https://search.corpuskiparla.it/corpus…\" participant_code=\"BOR003\" participant_occupation=\"stud\" participant_gender=\"F\" participant_birth_region=\"emilia-romagna\" participant_age_range=\"21-25\" participant_study_level=\"laurea-in-corso\" participant_L1=\"italian\" report_url=\"https://github.com/KIParla/ParlaBO/iss…\" contains_code_variation=\"no\">\nmhmh\t537-0\nquindi\t537-1\nproprio\t537-2\ntifoso\t537-3\n</transcription_unit>\n</conversation>"
+ "nosketch": "<conversation code=\"PBC002\" full_conversation=\"https://kiparla.github.io/KIParla-arti…\" type=\"intervista-semistrutturata\" duration=\"00:32:19\" duration_range=\"30-60 min\" participants_number=\"3\" participants=\"BOR003,BOI007,BOI008\" languages=\"italiano,dialetto\" collection_point=\"BO\" year=\"2021\" linguistic_annotation=\"no\">\n<transcription_unit begin=\"1106690\" end=\"1108320\" audio_file=\"https://search.corpuskiparla.it/corpus…\" participant_code=\"BOR003\" participant_occupation=\"studenti\" participant_gender=\"F\" participant_birth_region=\"emilia-romagna\" participant_age_range=\"21-25\" participant_study_level=\"laurea-in-corso\" participant_L1=\"italiano\" report_url=\"https://github.com/KIParla/ParlaBO/iss…\" contains_code_variation=\"no\">\nmhmh\t537-0\nquindi\t537-1\nproprio\t537-2\ntifoso\t537-3\n</transcription_unit>\n</conversation>"
 }

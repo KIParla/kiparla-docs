@@ -2,7 +2,7 @@
  "module": "KIPasti",
  "conversation": "KPN023",
  "units": "617",
- "tag": "v3.0.2",
+ "tag": "v3.0.3",
  "eaf": [
   {
    "tu_id": "617",
@@ -90,5 +90,5 @@
  "orthographic": [
   "PKP071\ttanti"
  ],
- "nosketch": "<conversation code=\"KPN023\" full_conversation=\"https://kiparla.github.io/KIParla-arti…\" type=\"conversazione-libera:pasto\" duration=\"00:38:55\" duration_range=\"30-60 min\" participants_number=\"4\" participants=\"PKP070,PKP078,PKP079,PKP071\" year=\"2020\" collection_point=\"TV\" collection_region=\"veneto\" macro_region=\"nord\" languages=\"italiano,dialetto\" unknown_participant=\"sì\" linguistic_annotation=\"no\">\n<transcription_unit begin=\"957810\" end=\"958835\" audio_file=\"https://search.corpuskiparla.it/corpus…\" participant_code=\"PKP071\" participant_occupation=\"stud\" participant_gender=\"F\" participant_birth_region=\"veneto\" participant_age_range=\"21-25\" participant_study_level=\"laurea-in-corso\" participant_L1=\"italian\" report_url=\"https://github.com/KIParla/KIPasti/iss…\" contains_code_variation=\"no\">\ntanti\t617-0\n</transcription_unit>\n</conversation>"
+ "nosketch": "<conversation code=\"KPN023\" full_conversation=\"https://kiparla.github.io/KIParla-arti…\" type=\"conversazione-libera:pasto\" duration=\"00:38:55\" duration_range=\"30-60 min\" participants_number=\"4\" participants=\"PKP070,PKP078,PKP079,PKP071\" year=\"2020\" collection_point=\"TV\" collection_region=\"veneto\" macro_region=\"nord\" languages=\"italiano,dialetto\" linguistic_annotation=\"no\">\n<transcription_unit begin=\"957810\" end=\"958835\" audio_file=\"https://search.corpuskiparla.it/corpus…\" participant_code=\"PKP071\" participant_occupation=\"studenti\" participant_gender=\"F\" participant_birth_region=\"veneto\" participant_age_range=\"21-25\" participant_study_level=\"laurea-in-corso\" participant_L1=\"italiano\" report_url=\"https://github.com/KIParla/KIPasti/iss…\" contains_code_variation=\"no\">\ntanti\t617-0\n</transcription_unit>\n</conversation>"
 }

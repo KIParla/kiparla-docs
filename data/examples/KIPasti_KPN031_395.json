@@ -2,7 +2,7 @@
  "module": "KIPasti",
  "conversation": "KPN031",
  "units": "395",
- "tag": "v3.0.2",
+ "tag": "v3.0.3",
  "eaf": [
   {
    "tu_id": "395",
@@ -156,5 +156,5 @@
  "orthographic": [
   "PKP037\tvabbè mh non so"
  ],
- "nosketch": "<conversation code=\"KPN031\" full_conversation=\"https://kiparla.github.io/KIParla-arti…\" type=\"conversazione-libera:pasto\" duration=\"00:52:03\" duration_range=\"30-60 min\" participants_number=\"3\" participants=\"PKP033,PKP036,PKP037\" year=\"2024\" collection_point=\"BO\" collection_region=\"emilia-romagna\" macro_region=\"nord\" languages=\"italiano,dialetto\" unknown_participant=\"no\" linguistic_annotation=\"no\">\n<transcription_unit begin=\"634390\" end=\"636570\" audio_file=\"https://search.corpuskiparla.it/corpus…\" participant_code=\"PKP037\" participant_occupation=\"intell\" participant_gender=\"M\" participant_birth_region=\"lazio\" participant_age_range=\"26-30\" participant_study_level=\"laurea\" participant_L1=\"italian\" report_url=\"https://github.com/KIParla/KIPasti/iss…\" contains_code_variation=\"no\">\nvabbè\t395-0\nmh\t395-1\n<pause/>\nnon\t395-3\nso\t395-4\n</transcription_unit>\n</conversation>"
+ "nosketch": "<conversation code=\"KPN031\" full_conversation=\"https://kiparla.github.io/KIParla-arti…\" type=\"conversazione-libera:pasto\" duration=\"00:52:03\" duration_range=\"30-60 min\" participants_number=\"3\" participants=\"PKP033,PKP036,PKP037\" year=\"2024\" collection_point=\"BO\" collection_region=\"emilia-romagna\" macro_region=\"nord\" languages=\"italiano,dialetto\" linguistic_annotation=\"no\">\n<transcription_unit begin=\"634390\" end=\"636570\" audio_file=\"https://search.corpuskiparla.it/corpus…\" participant_code=\"PKP037\" participant_occupation=\"professioni-intellettuali\" participant_gender=\"M\" participant_birth_region=\"lazio\" participant_age_range=\"26-30\" participant_study_level=\"laurea\" participant_L1=\"italiano\" report_url=\"https://github.com/KIParla/KIPasti/iss…\" contains_code_variation=\"no\">\nvabbè\t395-0\nmh\t395-1\n<pause/>\nnon\t395-3\nso\t395-4\n</transcription_unit>\n</conversation>"
 }

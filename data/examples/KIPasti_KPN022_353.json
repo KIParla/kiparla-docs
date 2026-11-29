@@ -2,7 +2,7 @@
  "module": "KIPasti",
  "conversation": "KPN022",
  "units": "353",
- "tag": "v3.0.2",
+ "tag": "v3.0.3",
  "eaf": [
   {
    "tu_id": "353",
@@ -112,5 +112,5 @@
  "orthographic": [
   "PKP077\tsinistra #par qua"
  ],
- "nosketch": "<conversation code=\"KPN022\" full_conversation=\"https://kiparla.github.io/KIParla-arti…\" type=\"conversazione-libera:pasto\" duration=\"00:31:25\" duration_range=\"30-60 min\" participants_number=\"4\" participants=\"PKP070,PKP075,PKP076,PKP077\" year=\"2020\" collection_point=\"TV\" collection_region=\"veneto\" macro_region=\"nord\" languages=\"italiano,dialetto\" unknown_participant=\"no\" linguistic_annotation=\"no\">\n<transcription_unit begin=\"680750\" end=\"681670\" audio_file=\"https://search.corpuskiparla.it/corpus…\" participant_code=\"PKP077\" participant_occupation=\"artig\" participant_gender=\"M\" participant_birth_region=\"veneto\" participant_age_range=\"56-60\" participant_study_level=\"med\" participant_L1=\"italian\" report_url=\"https://github.com/KIParla/KIPasti/iss…\" contains_code_variation=\"sì\">\nsinistra\t353-0\n#par\t353-1\t\t\taltro\nqua\t353-2\n</transcription_unit>\n</conversation>"
+ "nosketch": "<conversation code=\"KPN022\" full_conversation=\"https://kiparla.github.io/KIParla-arti…\" type=\"conversazione-libera:pasto\" duration=\"00:31:25\" duration_range=\"30-60 min\" participants_number=\"4\" participants=\"PKP070,PKP075,PKP076,PKP077\" year=\"2020\" collection_point=\"TV\" collection_region=\"veneto\" macro_region=\"nord\" languages=\"italiano,dialetto\" linguistic_annotation=\"no\">\n<transcription_unit begin=\"680750\" end=\"681670\" audio_file=\"https://search.corpuskiparla.it/corpus…\" participant_code=\"PKP077\" participant_occupation=\"artigianato-agricoltura\" participant_gender=\"M\" participant_birth_region=\"veneto\" participant_age_range=\"56-60\" participant_study_level=\"licenza-media\" participant_L1=\"italiano\" report_url=\"https://github.com/KIParla/KIPasti/iss…\" contains_code_variation=\"sì\">\nsinistra\t353-0\n#par\t353-1\t\t\taltro\nqua\t353-2\n</transcription_unit>\n</conversation>"
 }

@@ -2,7 +2,7 @@
  "module": "ParlaTO",
  "conversation": "PTD015",
  "units": "1396",
- "tag": "v3.1.1",
+ "tag": "v3.1.2",
  "eaf": [
   {
    "tu_id": "1396",
@@ -11,11 +11,11 @@
    "end": 2809896,
    "values": {
     "ref": "1396",
-    "tx": "c(io)é in un'altra città?"
+    "tx": "c(io)è in un'altra città?"
    }
   }
  ],
- "eaf_xml": "<TIME_ORDER>\n    <TIME_SLOT TIME_SLOT_ID=\"ts2663\" TIME_VALUE=\"2808896\"/>\n    <TIME_SLOT TIME_SLOT_ID=\"ts2664\" TIME_VALUE=\"2809896\"/>\n</TIME_ORDER>\n<TIER LINGUISTIC_TYPE_REF=\"ref-lt\" TIER_ID=\"ref@TOR001\">\n    <ANNOTATION>\n        <ALIGNABLE_ANNOTATION ANNOTATION_ID=\"a2793\" TIME_SLOT_REF1=\"ts2663\" TIME_SLOT_REF2=\"ts2664\">\n        <ANNOTATION_VALUE>1396</ANNOTATION_VALUE>\n        </ALIGNABLE_ANNOTATION>\n    </ANNOTATION>\n</TIER>\n<TIER LINGUISTIC_TYPE_REF=\"tx-sa\" TIER_ID=\"tx@TOR001\" PARENT_REF=\"ref@TOR001\">\n    <ANNOTATION>\n        <REF_ANNOTATION ANNOTATION_ID=\"a2794\" ANNOTATION_REF=\"a2793\">\n        <ANNOTATION_VALUE>c(io)é in un'altra città?</ANNOTATION_VALUE>\n        </REF_ANNOTATION>\n    </ANNOTATION>\n</TIER>",
+ "eaf_xml": "<TIME_ORDER>\n    <TIME_SLOT TIME_SLOT_ID=\"ts2663\" TIME_VALUE=\"2808896\"/>\n    <TIME_SLOT TIME_SLOT_ID=\"ts2664\" TIME_VALUE=\"2809896\"/>\n</TIME_ORDER>\n<TIER LINGUISTIC_TYPE_REF=\"ref-lt\" TIER_ID=\"ref@TOR001\">\n    <ANNOTATION>\n        <ALIGNABLE_ANNOTATION ANNOTATION_ID=\"a2793\" TIME_SLOT_REF1=\"ts2663\" TIME_SLOT_REF2=\"ts2664\">\n        <ANNOTATION_VALUE>1396</ANNOTATION_VALUE>\n        </ALIGNABLE_ANNOTATION>\n    </ANNOTATION>\n</TIER>\n<TIER LINGUISTIC_TYPE_REF=\"tx-sa\" TIER_ID=\"tx@TOR001\" PARENT_REF=\"ref@TOR001\">\n    <ANNOTATION>\n        <REF_ANNOTATION ANNOTATION_ID=\"a2794\" ANNOTATION_REF=\"a2793\">\n        <ANNOTATION_VALUE>c(io)è in un'altra città?</ANNOTATION_VALUE>\n        </REF_ANNOTATION>\n    </ANNOTATION>\n</TIER>",
  "tsv": [
   [
    "token_id",
@@ -44,8 +44,8 @@
    "TOR001",
    "1396",
    "0",
-   "c(io)é",
-   "cioé",
+   "c(io)è",
+   "cioè",
    "_",
    "_",
    "_",
@@ -151,10 +151,10 @@
   ]
  ],
  "enriched": [
-  "TOR001\tc(io)é in un'altra città?"
+  "TOR001\tc(io)è in un'altra città?"
  ],
  "orthographic": [
-  "TOR001\tcioé in un'altra città"
+  "TOR001\tcioè in un'altra città"
  ],
- "nosketch": "<conversation code=\"PTD015\" full_conversation=\"https://kiparla.github.io/KIParla-arti…\" type=\"intervista-semistrutturata\" duration=\"00:48:55\" duration_range=\"30-60 min\" participants_number=\"4\" participants=\"TOR001,TOI072,TOI073,TOI074\" languages=\"italiano,dialetto\" collection_point=\"TO\" year=\"2019\" linguistic_annotation=\"no\">\n<transcription_unit begin=\"2808896\" end=\"2809896\" audio_file=\"https://search.corpuskiparla.it/corpus…\" participant_code=\"TOR001\" participant_occupation=\"professioni-intellettuali\" participant_gender=\"F\" participant_birth_region=\"lombardia\" participant_age_range=\"26-30\" participant_study_level=\"dottorato-di-ricerca\" report_url=\"https://github.com/KIParla/ParlaTO/iss…\" contains_code_variation=\"no\">\ncioé\t1396-0\nin\t1396-1\nun'\t1396-2\n<g/>\naltra\t1396-3\ncittà\t1396-4\n</transcription_unit>\n</conversation>"
+ "nosketch": "<conversation code=\"PTD015\" full_conversation=\"https://kiparla.github.io/KIParla-arti…\" type=\"intervista-semistrutturata\" duration=\"00:48:55\" duration_range=\"30-60 min\" participants_number=\"4\" participants=\"TOR001,TOI072,TOI073,TOI074\" languages=\"italiano,dialetto\" collection_point=\"TO\" year=\"2019\" linguistic_annotation=\"no\">\n<transcription_unit begin=\"2808896\" end=\"2809896\" audio_file=\"https://search.corpuskiparla.it/corpus…\" participant_code=\"TOR001\" participant_occupation=\"professioni-intellettuali\" participant_gender=\"F\" participant_birth_region=\"lombardia\" participant_age_range=\"26-30\" participant_study_level=\"dottorato-di-ricerca\" report_url=\"https://github.com/KIParla/ParlaTO/iss…\" contains_code_variation=\"no\">\ncioè\t1396-0\nin\t1396-1\nun'\t1396-2\n<g/>\naltra\t1396-3\ncittà\t1396-4\n</transcription_unit>\n</conversation>"
 }

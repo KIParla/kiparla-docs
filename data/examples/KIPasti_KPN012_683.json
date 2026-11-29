@@ -2,7 +2,7 @@
  "module": "KIPasti",
  "conversation": "KPN012",
  "units": "683",
- "tag": "v3.0.2",
+ "tag": "v3.0.3",
  "eaf": [
   {
    "tu_id": "683",
@@ -112,5 +112,5 @@
  "orthographic": [
   "PKP046\t'mazza che xxx"
  ],
- "nosketch": "<conversation code=\"KPN012\" full_conversation=\"https://kiparla.github.io/KIParla-arti…\" type=\"conversazione-libera:pasto\" duration=\"00:43:43\" duration_range=\"30-60 min\" participants_number=\"4\" participants=\"PKP043,PKP044,PKP045,PKP046\" year=\"2020\" collection_point=\"MI\" collection_region=\"lombardia\" macro_region=\"nord\" languages=\"italiano,dialetto\" unknown_participant=\"no\" linguistic_annotation=\"no\">\n<transcription_unit begin=\"1274970\" end=\"1276196\" audio_file=\"https://search.corpuskiparla.it/corpus…\" participant_code=\"PKP046\" participant_occupation=\"intell\" participant_gender=\"F\" participant_birth_region=\"puglia\" participant_age_range=\"16-20\" participant_study_level=\"dip-lic\" participant_L1=\"italian\" report_url=\"https://github.com/KIParla/KIPasti/iss…\" contains_code_variation=\"no\">\n'mazza\t683-0\nche\t683-1\nxxx\t683-2\n</transcription_unit>\n</conversation>"
+ "nosketch": "<conversation code=\"KPN012\" full_conversation=\"https://kiparla.github.io/KIParla-arti…\" type=\"conversazione-libera:pasto\" duration=\"00:43:43\" duration_range=\"30-60 min\" participants_number=\"4\" participants=\"PKP043,PKP044,PKP045,PKP046\" year=\"2020\" collection_point=\"MI\" collection_region=\"lombardia\" macro_region=\"nord\" languages=\"italiano,dialetto\" linguistic_annotation=\"no\">\n<transcription_unit begin=\"1274970\" end=\"1276196\" audio_file=\"https://search.corpuskiparla.it/corpus…\" participant_code=\"PKP046\" participant_occupation=\"professioni-intellettuali\" participant_gender=\"F\" participant_birth_region=\"puglia\" participant_age_range=\"16-20\" participant_study_level=\"diploma-liceale\" participant_L1=\"italiano\" report_url=\"https://github.com/KIParla/KIPasti/iss…\" contains_code_variation=\"no\">\n'mazza\t683-0\nche\t683-1\nxxx\t683-2\n</transcription_unit>\n</conversation>"
 }

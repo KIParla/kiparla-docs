@@ -2,7 +2,7 @@
  "module": "KIPasti",
  "conversation": "KPS016",
  "units": "1209",
- "tag": "v3.0.2",
+ "tag": "v3.0.3",
  "eaf": [
   {
    "tu_id": "1209",
@@ -112,5 +112,5 @@
  "orthographic": [
   "PKP084\tcerto ovvio"
  ],
- "nosketch": "<conversation code=\"KPS016\" full_conversation=\"https://kiparla.github.io/KIParla-arti…\" type=\"conversazione-libera:pasto\" duration=\"00:35:06\" duration_range=\"30-60 min\" participants_number=\"3\" participants=\"PKP084,PKP085,PKP083\" year=\"2022\" collection_point=\"CA\" collection_region=\"sardegna\" macro_region=\"south\" languages=\"italiano,dialetto\" unknown_participant=\"no\" linguistic_annotation=\"no\">\n<transcription_unit begin=\"1952933\" end=\"1953550\" audio_file=\"https://search.corpuskiparla.it/corpus…\" participant_code=\"PKP084\" participant_occupation=\"tec\" participant_gender=\"M\" participant_birth_region=\"sardegna\" participant_age_range=\"51-55\" participant_study_level=\"phd\" participant_L1=\"italian\" report_url=\"https://github.com/KIParla/KIPasti/iss…\" contains_code_variation=\"no\">\ncerto\t1209-0\n<pause/>\novvio\t1209-2\n</transcription_unit>\n</conversation>"
+ "nosketch": "<conversation code=\"KPS016\" full_conversation=\"https://kiparla.github.io/KIParla-arti…\" type=\"conversazione-libera:pasto\" duration=\"00:35:06\" duration_range=\"30-60 min\" participants_number=\"3\" participants=\"PKP084,PKP085,PKP083\" year=\"2022\" collection_point=\"CA\" collection_region=\"sardegna\" macro_region=\"sud\" languages=\"italiano,dialetto\" linguistic_annotation=\"no\">\n<transcription_unit begin=\"1952933\" end=\"1953550\" audio_file=\"https://search.corpuskiparla.it/corpus…\" participant_code=\"PKP084\" participant_occupation=\"professioni-tecniche\" participant_gender=\"M\" participant_birth_region=\"sardegna\" participant_age_range=\"51-55\" participant_study_level=\"dottorato-di-ricerca\" participant_L1=\"italiano\" report_url=\"https://github.com/KIParla/KIPasti/iss…\" contains_code_variation=\"no\">\ncerto\t1209-0\n<pause/>\novvio\t1209-2\n</transcription_unit>\n</conversation>"
 }

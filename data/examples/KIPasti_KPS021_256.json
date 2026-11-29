@@ -2,7 +2,7 @@
  "module": "KIPasti",
  "conversation": "KPS021",
  "units": "256",
- "tag": "v3.0.2",
+ "tag": "v3.0.3",
  "eaf": [
   {
    "tu_id": "256",
@@ -134,5 +134,5 @@
  "orthographic": [
   "PKP125\t# si mette a chiagne"
  ],
- "nosketch": "<conversation code=\"KPS021\" full_conversation=\"https://kiparla.github.io/KIParla-arti…\" type=\"conversazione-libera:pasto\" duration=\"00:54:20\" duration_range=\"30-60 min\" participants_number=\"3\" participants=\"PKP125,PKP126,PKP127\" year=\"2020\" collection_point=\"CE\" collection_region=\"campania\" macro_region=\"south\" languages=\"italiano,dialetto\" unknown_participant=\"no\" linguistic_annotation=\"no\">\n<transcription_unit begin=\"489599\" end=\"490461\" audio_file=\"https://search.corpuskiparla.it/corpus…\" participant_code=\"PKP125\" participant_occupation=\"stud\" participant_gender=\"M\" participant_birth_region=\"campania\" participant_age_range=\"26-30\" participant_study_level=\"laurea-in-corso\" participant_L1=\"italian\" report_url=\"https://github.com/KIParla/KIPasti/iss…\" contains_code_variation=\"sì\">\nsi\t256-0\t\t\tnon specificato\nmette\t256-1\t\t\tnon specificato\na\t256-2\t\t\tnon specificato\nchiagne\t256-3\t\t\tnon specificato\n</transcription_unit>\n</conversation>"
+ "nosketch": "<conversation code=\"KPS021\" full_conversation=\"https://kiparla.github.io/KIParla-arti…\" type=\"conversazione-libera:pasto\" duration=\"00:54:20\" duration_range=\"30-60 min\" participants_number=\"3\" participants=\"PKP125,PKP126,PKP127\" year=\"2020\" collection_point=\"CE\" collection_region=\"campania\" macro_region=\"sud\" languages=\"italiano,dialetto\" linguistic_annotation=\"no\">\n<transcription_unit begin=\"489599\" end=\"490461\" audio_file=\"https://search.corpuskiparla.it/corpus…\" participant_code=\"PKP125\" participant_occupation=\"studenti\" participant_gender=\"M\" participant_birth_region=\"campania\" participant_age_range=\"26-30\" participant_study_level=\"laurea-in-corso\" participant_L1=\"italiano\" report_url=\"https://github.com/KIParla/KIPasti/iss…\" contains_code_variation=\"sì\">\nsi\t256-0\t\t\tnon specificato\nmette\t256-1\t\t\tnon specificato\na\t256-2\t\t\tnon specificato\nchiagne\t256-3\t\t\tnon specificato\n</transcription_unit>\n</conversation>"
 }

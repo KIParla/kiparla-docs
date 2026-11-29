@@ -2,7 +2,7 @@
  "module": "KIPasti",
  "conversation": "KPN013",
  "units": "730",
- "tag": "v3.0.2",
+ "tag": "v3.0.3",
  "eaf": [
   {
    "tu_id": "730",
@@ -222,5 +222,5 @@
  "orthographic": [
   "PKP057\tbeh alla fine ha portato tutto insieme quindi"
  ],
- "nosketch": "<conversation code=\"KPN013\" full_conversation=\"https://kiparla.github.io/KIParla-arti…\" type=\"conversazione-libera:pasto\" duration=\"00:54:45\" duration_range=\"30-60 min\" participants_number=\"3\" participants=\"PKP057,PKP058,PKP059\" year=\"2020\" collection_point=\"RE\" collection_region=\"emilia-romagna\" macro_region=\"nord\" languages=\"italiano,dialetto\" unknown_participant=\"sì\" linguistic_annotation=\"no\">\n<transcription_unit begin=\"1360876\" end=\"1362753\" audio_file=\"https://search.corpuskiparla.it/corpus…\" participant_code=\"PKP057\" participant_occupation=\"stud\" participant_gender=\"F\" participant_birth_region=\"emilia-romagna\" participant_age_range=\"21-25\" participant_study_level=\"laurea-in-corso\" participant_L1=\"italian\" report_url=\"https://github.com/KIParla/KIPasti/iss…\" contains_code_variation=\"no\">\nbeh\t730-0\nalla\t730-1\nfine\t730-2\nha\t730-3\nportato\t730-4\ntutto\t730-5\ninsieme\t730-6\nquindi\t730-7\n</transcription_unit>\n</conversation>"
+ "nosketch": "<conversation code=\"KPN013\" full_conversation=\"https://kiparla.github.io/KIParla-arti…\" type=\"conversazione-libera:pasto\" duration=\"00:54:45\" duration_range=\"30-60 min\" participants_number=\"3\" participants=\"PKP057,PKP058,PKP059\" year=\"2020\" collection_point=\"RE\" collection_region=\"emilia-romagna\" macro_region=\"nord\" languages=\"italiano,dialetto\" linguistic_annotation=\"no\">\n<transcription_unit begin=\"1360876\" end=\"1362753\" audio_file=\"https://search.corpuskiparla.it/corpus…\" participant_code=\"PKP057\" participant_occupation=\"studenti\" participant_gender=\"F\" participant_birth_region=\"emilia-romagna\" participant_age_range=\"21-25\" participant_study_level=\"laurea-in-corso\" participant_L1=\"italiano\" report_url=\"https://github.com/KIParla/KIPasti/iss…\" contains_code_variation=\"no\">\nbeh\t730-0\nalla\t730-1\nfine\t730-2\nha\t730-3\nportato\t730-4\ntutto\t730-5\ninsieme\t730-6\nquindi\t730-7\n</transcription_unit>\n</conversation>"
 }

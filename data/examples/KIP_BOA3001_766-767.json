@@ -2,7 +2,7 @@
  "module": "KIP",
  "conversation": "BOA3001",
  "units": "766-767",
- "tag": "v3.0.2",
+ "tag": "v3.0.3",
  "eaf": [
   {
    "tu_id": "766",
@@ -322,5 +322,5 @@
   "BO002\tcioè se non ti va stai da sola e festa finita",
   "BO003\tsì"
  ],
- "nosketch": "<conversation code=\"BOA3001\" full_conversation=\"https://kiparla.github.io/KIParla-arti…\" type=\"conversazione-libera\" duration=\"01:08:22\" duration_range=\"60-90 min\" participants_number=\"2\" participants=\"BO002,BO003\" year=\"2018\" collection_point=\"BO\" unknown_participant=\"sì\" linguistic_annotation=\"no\">\n<transcription_unit begin=\"1683766\" end=\"1687609\" audio_file=\"https://search.corpuskiparla.it/corpus…\" participant_code=\"BO002\" participant_occupation=\"stud\" participant_gender=\"F\" participant_school_region=\"toscana\" participant_age_range=\"21-25\" report_url=\"https://github.com/KIParla/KIP/issues/…\">\ncioè\t766-0\nse\t766-1\nnon\t766-2\nti\t766-3\nva\t766-4\nstai\t766-5\nda\t766-6\nsola\t766-7\ne\t766-8\nfesta\t766-9\nfinita\t766-10\n</transcription_unit>\n<transcription_unit begin=\"1686011\" end=\"1686268\" audio_file=\"https://search.corpuskiparla.it/corpus…\" participant_code=\"BO003\" participant_occupation=\"stud\" participant_gender=\"F\" participant_school_region=\"emilia-romagna\" participant_age_range=\"21-25\" report_url=\"https://github.com/KIParla/KIP/issues/…\">\nsì\t767-0\n</transcription_unit>\n</conversation>"
+ "nosketch": "<conversation code=\"BOA3001\" full_conversation=\"https://kiparla.github.io/KIParla-arti…\" type=\"conversazione-libera\" duration=\"01:08:22\" duration_range=\"60-90 min\" participants_number=\"2\" participants=\"BO002,BO003\" year=\"2018\" collection_point=\"BO\" linguistic_annotation=\"no\">\n<transcription_unit begin=\"1683766\" end=\"1687609\" audio_file=\"https://search.corpuskiparla.it/corpus…\" participant_code=\"BO002\" participant_occupation=\"studenti\" participant_gender=\"F\" participant_school_region=\"toscana\" participant_age_range=\"21-25\" report_url=\"https://github.com/KIParla/KIP/issues/…\">\ncioè\t766-0\nse\t766-1\nnon\t766-2\nti\t766-3\nva\t766-4\nstai\t766-5\nda\t766-6\nsola\t766-7\ne\t766-8\nfesta\t766-9\nfinita\t766-10\n</transcription_unit>\n<transcription_unit begin=\"1686011\" end=\"1686268\" audio_file=\"https://search.corpuskiparla.it/corpus…\" participant_code=\"BO003\" participant_occupation=\"studenti\" participant_gender=\"F\" participant_school_region=\"emilia-romagna\" participant_age_range=\"21-25\" report_url=\"https://github.com/KIParla/KIP/issues/…\">\nsì\t767-0\n</transcription_unit>\n</conversation>"
 }

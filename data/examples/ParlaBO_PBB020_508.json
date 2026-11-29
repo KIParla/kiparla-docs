@@ -2,7 +2,7 @@
  "module": "ParlaBO",
  "conversation": "PBB020",
  "units": "508",
- "tag": "v3.0.2",
+ "tag": "v3.0.3",
  "eaf": [
   {
    "tu_id": "508",
@@ -156,5 +156,5 @@
  "orthographic": [
   "BOI059\t# appunto perché cinno è automatico"
  ],
- "nosketch": "<conversation code=\"PBB020\" full_conversation=\"https://kiparla.github.io/KIParla-arti…\" type=\"intervista-semistrutturata\" duration=\"00:33:08\" duration_range=\"30-60 min\" participants_number=\"2\" participants=\"BOR017,BOI059\" languages=\"italiano,dialetto\" collection_point=\"BO\" year=\"2022\" unknown_participant=\"no\" linguistic_annotation=\"no\">\n<transcription_unit begin=\"1130306\" end=\"1131715\" audio_file=\"https://search.corpuskiparla.it/corpus…\" participant_code=\"BOI059\" participant_occupation=\"intell\" participant_gender=\"F\" participant_birth_region=\"emilia-romagna\" participant_age_range=\"36-40\" participant_study_level=\"laurea\" participant_L1=\"italian\" report_url=\"https://github.com/KIParla/ParlaBO/iss…\" contains_code_variation=\"sì\">\nappunto\t508-0\t\t\tnon specificato\nperché\t508-1\t\t\tnon specificato\ncinno\t508-2\t\t\tnon specificato\nè\t508-3\t\t\tnon specificato\nautomatico\t508-4\t\t\tnon specificato\n</transcription_unit>\n</conversation>"
+ "nosketch": "<conversation code=\"PBB020\" full_conversation=\"https://kiparla.github.io/KIParla-arti…\" type=\"intervista-semistrutturata\" duration=\"00:33:08\" duration_range=\"30-60 min\" participants_number=\"2\" participants=\"BOR017,BOI059\" languages=\"italiano,dialetto\" collection_point=\"BO\" year=\"2022\" linguistic_annotation=\"no\">\n<transcription_unit begin=\"1130306\" end=\"1131715\" audio_file=\"https://search.corpuskiparla.it/corpus…\" participant_code=\"BOI059\" participant_occupation=\"professioni-intellettuali\" participant_gender=\"F\" participant_birth_region=\"emilia-romagna\" participant_age_range=\"36-40\" participant_study_level=\"laurea\" participant_L1=\"italiano\" report_url=\"https://github.com/KIParla/ParlaBO/iss…\" contains_code_variation=\"sì\">\nappunto\t508-0\t\t\tnon specificato\nperché\t508-1\t\t\tnon specificato\ncinno\t508-2\t\t\tnon specificato\nè\t508-3\t\t\tnon specificato\nautomatico\t508-4\t\t\tnon specificato\n</transcription_unit>\n</conversation>"
 }

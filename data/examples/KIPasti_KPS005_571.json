@@ -2,7 +2,7 @@
  "module": "KIPasti",
  "conversation": "KPS005",
  "units": "571",
- "tag": "v3.0.2",
+ "tag": "v3.0.3",
  "eaf": [
   {
    "tu_id": "571",
@@ -156,5 +156,5 @@
  "orthographic": [
   "PKP001\teh sì weekend non lavora"
  ],
- "nosketch": "<conversation code=\"KPS005\" full_conversation=\"https://kiparla.github.io/KIParla-arti…\" type=\"conversazione-libera:pasto\" duration=\"00:34:42\" duration_range=\"30-60 min\" participants_number=\"4\" participants=\"PKP001,PKP003,PKP004,PKP005\" year=\"2020\" collection_point=\"MT\" collection_region=\"basilicata\" macro_region=\"south\" languages=\"italiano\" unknown_participant=\"no\" linguistic_annotation=\"no\">\n<transcription_unit begin=\"1519855\" end=\"1521889\" audio_file=\"https://search.corpuskiparla.it/corpus…\" participant_code=\"PKP001\" participant_occupation=\"stud\" participant_gender=\"F\" participant_birth_region=\"basilicata\" participant_age_range=\"21-25\" participant_study_level=\"laurea-in-corso\" participant_L1=\"italian\" report_url=\"https://github.com/KIParla/KIPasti/iss…\" contains_code_variation=\"no\">\neh\t571-0\nsì\t571-1\nweekend\t571-2\nnon\t571-3\nlavora\t571-4\n</transcription_unit>\n</conversation>"
+ "nosketch": "<conversation code=\"KPS005\" full_conversation=\"https://kiparla.github.io/KIParla-arti…\" type=\"conversazione-libera:pasto\" duration=\"00:34:42\" duration_range=\"30-60 min\" participants_number=\"4\" participants=\"PKP001,PKP003,PKP004,PKP005\" year=\"2020\" collection_point=\"MT\" collection_region=\"basilicata\" macro_region=\"sud\" languages=\"italiano\" linguistic_annotation=\"no\">\n<transcription_unit begin=\"1519855\" end=\"1521889\" audio_file=\"https://search.corpuskiparla.it/corpus…\" participant_code=\"PKP001\" participant_occupation=\"studenti\" participant_gender=\"F\" participant_birth_region=\"basilicata\" participant_age_range=\"21-25\" participant_study_level=\"laurea-in-corso\" participant_L1=\"italiano\" report_url=\"https://github.com/KIParla/KIPasti/iss…\" contains_code_variation=\"no\">\neh\t571-0\nsì\t571-1\nweekend\t571-2\nnon\t571-3\nlavora\t571-4\n</transcription_unit>\n</conversation>"
 }

@@ -2,7 +2,7 @@
  "module": "KIP",
  "conversation": "TOD1002",
  "units": "993",
- "tag": "v3.0.2",
+ "tag": "v3.0.3",
  "eaf": [
   {
    "tu_id": "993",
@@ -244,5 +244,5 @@
  "orthographic": [
   "TO004\tma sostanzialmente è un rito a cui partecipate"
  ],
- "nosketch": "<conversation code=\"TOD1002\" full_conversation=\"https://kiparla.github.io/KIParla-arti…\" type=\"lezione\" duration=\"01:29:28\" duration_range=\"60-90 min\" participants_number=\"1\" participants=\"TO004\" year=\"2018\" collection_point=\"TO\" unknown_participant=\"sì\" linguistic_annotation=\"no\">\n<transcription_unit begin=\"2979544\" end=\"2982353\" audio_file=\"https://search.corpuskiparla.it/corpus…\" participant_code=\"TO004\" participant_occupation=\"intell\" participant_gender=\"M\" participant_school_region=\"N/A\" participant_age_range=\"N/A\" report_url=\"https://github.com/KIParla/KIP/issues/…\">\nma\t993-0\n<pause/>\nsostanzialmente\t993-2\nè\t993-3\nun\t993-4\nrito\t993-5\na\t993-6\ncui\t993-7\npartecipate\t993-8\n</transcription_unit>\n</conversation>"
+ "nosketch": "<conversation code=\"TOD1002\" full_conversation=\"https://kiparla.github.io/KIParla-arti…\" type=\"lezione\" duration=\"01:29:28\" duration_range=\"60-90 min\" participants_number=\"1\" participants=\"TO004\" year=\"2018\" collection_point=\"TO\" linguistic_annotation=\"no\">\n<transcription_unit begin=\"2979544\" end=\"2982353\" audio_file=\"https://search.corpuskiparla.it/corpus…\" participant_code=\"TO004\" participant_occupation=\"professioni-intellettuali\" participant_gender=\"M\" participant_school_region=\"N/A\" participant_age_range=\"N/A\" report_url=\"https://github.com/KIParla/KIP/issues/…\">\nma\t993-0\n<pause/>\nsostanzialmente\t993-2\nè\t993-3\nun\t993-4\nrito\t993-5\na\t993-6\ncui\t993-7\npartecipate\t993-8\n</transcription_unit>\n</conversation>"
 }
