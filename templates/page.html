@@ -8,6 +8,7 @@
 <link rel="icon" href="{{ root }}assets/logo.svg" type="image/svg+xml">
 {% if search %}<link href="{{ root }}pagefind/pagefind-ui.css" rel="stylesheet">{% endif %}
 <link rel="stylesheet" href="{{ root }}assets/style.css">
+{% if 'class="issues"' in content %}<link rel="stylesheet" href="{{ root }}assets/known-issues.css">{% endif %}
 </head>
 <body>
 <header class="topbar">
@@ -59,6 +60,7 @@
 <script>new PagefindUI({ element: "#search", showSubResults: true, showImages: false });</script>
 {% endif %}
 {% if 'class="tabs"' in content or 'class="balance"' in content or 'class="bibtex"' in content %}<script src="{{ root }}assets/site.js"></script>{% endif %}
-{% if 'class="filters"' in content %}<script src="{{ root }}assets/publications.js"></script>{% endif %}
+{% if 'class="pubs"' in content %}<script src="{{ root }}assets/publications.js"></script>{% endif %}
+{% if 'class="issues"' in content %}<script src="{{ root }}assets/known-issues.js"></script>{% endif %}
 </body>
 </html>

@@ -1,0 +1,32 @@
+/* Known issues visual charts and filterable conversation audit table */
+.issues .figures .is-err { border-color: #f0b8b8; background: var(--tint); }
+.issues .figures .is-err b { color: var(--brand-dark); }
+
+.issue-charts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: 1rem; margin: 1.25rem 0 1.5rem; }
+.issue-card { border: 1px solid var(--line); border-radius: 8px; padding: .9rem 1rem; background: var(--bg); }
+.issue-card-head { display: flex; justify-content: space-between; align-items: baseline; gap: .75rem; margin-bottom: .75rem; }
+.issue-card h2 { margin: 0; padding: 0; border: 0; font-size: 1.05rem; }
+.issue-card-head a { font-size: .8rem; white-space: nowrap; }
+
+.issue-bar { display: block; width: 100%; text-align: left; background: none; border: 1px solid transparent; border-radius: 6px; padding: .35rem .45rem; margin: .15rem 0; cursor: pointer; font: inherit; color: inherit; }
+.issue-bar:hover { background: var(--soft); border-color: var(--line); }
+.issue-bar[aria-pressed="true"] { background: var(--tint); border-color: var(--brand); }
+.issue-bar-head { display: flex; justify-content: space-between; align-items: baseline; gap: .5rem; font-size: .82rem; margin-bottom: .22rem; }
+.issue-bar-head code { font-size: .78rem; }
+.issue-bar-num { color: var(--heading); font-weight: 600; white-space: nowrap; }
+.issue-bar-num small { color: var(--muted); font-weight: 400; }
+.issue-track { display: block; height: 7px; background: var(--soft); border-radius: 4px; overflow: hidden; }
+.issue-track i { display: block; height: 100%; border-radius: 4px; min-width: 3px; }
+.issue-bar.err .issue-track i { background: var(--brand); }
+.issue-bar.warn .issue-track i { background: #64748b; }
+
+.issues .filters { margin: 1rem 0; }
+.issues-table { width: 100%; }
+.conv-cell { white-space: nowrap; width: 1%; }
+.conv-links { display: block; font-size: .75rem; color: var(--muted); margin-top: .15rem; }
+.issue-badges { display: flex; flex-wrap: wrap; gap: .3rem; }
+.issues .tag { display: inline-flex; align-items: center; gap: .25rem; font-size: .74rem; padding: .1rem .4rem; }
+.issues .tag code { background: none; border: 0; padding: 0; font-size: inherit; color: inherit; }
+.issues .tag.err { border-color: #e9a5a5; background: var(--tint); color: var(--brand-dark); }
+.issues .tag.warn-audio { border-color: #e5c98b; background: #fff8e6; color: #7a4f01; }
+.issues .tag.ok { border-color: #b7dfc4; background: #eefaf2; color: #176636; }

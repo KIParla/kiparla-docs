@@ -37,6 +37,7 @@ from markupsafe import Markup
 
 sys.path.insert(0, str(Path(__file__).resolve().parent / "scripts"))
 import components  # noqa: E402  (needs scripts/ on the path for balance.py)
+import issues      # noqa: E402
 
 SITE = Path(__file__).resolve().parent
 CONTENT, OUT = SITE / "content", SITE / "_site"
@@ -224,56 +225,15 @@ def sc_all_checks(page, pages):
     return table(["Module", "Release", "Differences from the core schema"], rows)
 
 
-def _fmt_rule_counts(counts):
-    if not counts:
-        return "—"
-    return ", ".join(f"`{k}` ({v})" for k, v in sorted(counts.items()))
-
-
 def sc_module_known_issues(page, pages):
     entry = (known_issues.get("modules") or {}).get(page.module)
-    if not entry:
-        return "No processing summary available for this module."
-    convs = entry.get("conversations") or []
-    with_err = sum(1 for c in convs if c.get("errors") or c.get("token_errors"))
-    with_audio = sum(1 for c in convs if c.get("audio"))
-    with_warn = sum(1 for c in convs if c.get("warnings"))
-    figures = "".join(
-        f"<div><b>{n}</b>{label}</div>"
-        for n, label in (
-            (len(convs), "conversations"),
-            (with_err, "with errors"),
-            (with_audio, "with audio warnings"),
-            (with_warn, "with auto-fixed warnings"),
-        )
+    return issues.render(
+        page.module,
+        entry,
+        modules[page.module].get("tag"),
+        known_issues.get("updated") or "",
+        link(page.url, "core/format/validation.md"),
     )
-    rows = []
-    for c in convs:
-        tok_err = str(c["token_errors"]) if c.get("token_errors") else "—"
-        audio = c.get("audio")
-        audio_cell = f"`{audio['status']}` ({audio['diff_s']:+d} s)" if audio else "—"
-        rows.append((
-            f"`{c['code']}`",
-            _fmt_rule_counts(c.get("errors")),
-            tok_err,
-            audio_cell,
-            _fmt_rule_counts(c.get("warnings")),
-        ))
-    tag = entry.get("tag") or modules[page.module].get("tag") or ""
-    updated = known_issues.get("updated") or ""
-    meta = f"Source: processing logs (snapshot {updated}, module release {tag})." if updated else ""
-    intro = (
-        "Summary of issues reported by the processing pipeline per conversation. "
-        "**Errors** (`UNBALANCED_*`, `MISMATCHING_OVERLAPS`, `OVERLAPS:MISSING_*`, and unparsed `Token errors`) "
-        "mark malformed notation or alignment gaps that were not auto-fixed; "
-        "**Warnings** record automatic normalizations applied during processing."
-    )
-    return "\n\n".join(part for part in (
-        intro,
-        f'<div class="figures">{figures}</div>',
-        meta,
-        table(["Conversation", "Errors", "Token errors", "Audio", "Warnings"], rows),
-    ) if part)
 
 
 # ---- publications (records come from an external source: escape everything) ----

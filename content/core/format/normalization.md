@@ -9,9 +9,10 @@ When the data are processed, a script checks and normalizes the text of every tr
 be switched on or off for a module in the pipeline
 [configuration](https://github.com/KIParla/tools/blob/main/configs/defaults.yml).
 
-This page describes the rules that the guidelines refer to. The script has others: see its
-[documentation](https://github.com/KIParla/tools/blob/main/docs/modules/ROOT/pages/normalize.adoc)
-and, as the reference, the code. The *code* links below point to a fixed version of the script.
+This page describes the rules that the guidelines refer to. For the full reference of all
+processing **warnings and errors** (including overlap checks, audio checks, and structural bracket
+errors), see [processing warnings and errors](validation.md). The *code* links below point to a fixed
+version of the script.
 
 ## `NUMBERS` {#numbers}
 

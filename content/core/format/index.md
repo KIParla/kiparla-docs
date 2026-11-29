@@ -6,8 +6,8 @@ order: 0
 The same transcription is distributed in several formats, for different uses.
 [One excerpt in every format](excerpts.md) shows them side by side on real data.
 
-The [automatic normalization](normalization.md) page describes how the transcription is checked
-and normalized when the data are processed.
+The [automatic normalization](normalization.md) and [processing warnings and errors](validation.md) pages
+describe how the transcription is checked and normalized when the data are processed.
 
 ## All formats {#formats}
 
