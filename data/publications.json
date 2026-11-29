@@ -2,24 +2,6 @@
  "updated": "2026-11-29",
  "works": [
   {
-   "id": "W7169756398",
-   "title": "185Hatte ich eben auch schon mal gesagt: Gebrauchsmuster des Plusquamperfekts in verschiedenen Formen der computervermittelten Kommunikation",
-   "year": 2026,
-   "type": "book-chapter",
-   "authors": [
-    "Sonja Zeman"
-   ],
-   "venue": "De Gruyter eBooks",
-   "url": "https://doi.org/10.1515/9783112237007-007",
-   "doi": "10.1515/9783112237007-007",
-   "cites": [
-    "Cerruti_ParlaTO_corpus_del_2020"
-   ],
-   "relations": [
-    "cites"
-   ]
-  },
-  {
    "id": "W7141749618",
    "title": "Accounting for Instrument syntactic optionality in Italian",
    "year": 2026,
@@ -64,8 +46,11 @@
    "venue": "arXiv",
    "url": "https://doi.org/10.48550/arxiv.2607.21498",
    "doi": "10.48550/arxiv.2607.21498",
-   "cites": [],
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
+    "cites",
     "mention"
    ]
   },
@@ -80,8 +65,11 @@
    "venue": "International Journal of Bilingualism",
    "url": "https://doi.org/10.1177/13670069261453018",
    "doi": "10.1177/13670069261453018",
-   "cites": [],
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
+    "cites",
     "mention"
    ]
   },
@@ -279,6 +267,42 @@
    ]
   },
   {
+   "id": "W7166307226",
+   "title": "From dialect to Italian and from adverb to discourse marker: the case of mo in Neapolitan Italian",
+   "year": 2026,
+   "type": "preprint",
+   "authors": [
+    "Margherita Di Salvo"
+   ],
+   "venue": "SSRN Electronic Journal",
+   "url": "https://doi.org/10.2139/ssrn.7008749",
+   "doi": "10.2139/ssrn.7008749",
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
+   "relations": [
+    "cites"
+   ]
+  },
+  {
+   "id": "W7152996644",
+   "title": "From temporal adverb to discourse marker: Contact-driven pragmaticalization of mo in Neapolitan Italian",
+   "year": 2026,
+   "type": "preprint",
+   "authors": [
+    "Margherita Di Salvo"
+   ],
+   "venue": "SSRN Electronic Journal",
+   "url": "https://doi.org/10.2139/ssrn.6556960",
+   "doi": "10.2139/ssrn.6556960",
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
+   "relations": [
+    "cites"
+   ]
+  },
+  {
    "id": "W7224088275",
    "title": "Habilidades narrativas com enfoque em Teoria da Mente no TEA (Transtorno do Espectro Autista)",
    "year": 2026,
@@ -293,6 +317,27 @@
    "cites": [],
    "relations": [
     "mention"
+   ]
+  },
+  {
+   "id": "W7169756398",
+   "title": "Hatte ich eben auch schon mal gesagt: Gebrauchsmuster des Plusquamperfekts in verschiedenen Formen der computervermittelten Kommunikation",
+   "year": 2026,
+   "type": "book-chapter",
+   "authors": [
+    "Sonja Zeman"
+   ],
+   "venue": "De Gruyter eBooks",
+   "url": "https://doi.org/10.1515/9783112237007-007",
+   "doi": "10.1515/9783112237007-007",
+   "cites": [
+    "Cerruti_ParlaTO_corpus_del_2020"
+   ],
+   "relations": [
+    "cites"
+   ],
+   "curated": [
+    "title"
    ]
   },
   {
@@ -325,8 +370,11 @@
    "venue": "Journal of Open Humanities Data",
    "url": "https://doi.org/10.5334/johd.529",
    "doi": "10.5334/johd.529",
-   "cites": [],
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
+    "cites",
     "mention"
    ]
   },
@@ -435,8 +483,11 @@
    "venue": "SSRN Electronic Journal",
    "url": "https://doi.org/10.2139/ssrn.7370056",
    "doi": "10.2139/ssrn.7370056",
-   "cites": [],
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
+    "cites",
     "mention"
    ]
   },
@@ -452,8 +503,11 @@
    "venue": "Languages",
    "url": "https://doi.org/10.3390/languages11070132",
    "doi": "10.3390/languages11070132",
-   "cites": [],
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
+    "cites",
     "mention"
    ]
   },
@@ -793,6 +847,25 @@
    ]
   },
   {
+   "id": "W7204081748",
+   "title": "The basic variety in learners of closely related languages: A case study of young Spanish-speaking migrants learning Italian",
+   "year": 2026,
+   "type": "article",
+   "authors": [
+    "Cecilia Andorno",
+    "Paolo Antonio Della Putta"
+   ],
+   "venue": "Language Interaction and Acquisition",
+   "url": "https://doi.org/10.1075/lia.25020.and",
+   "doi": "10.1075/lia.25020.and",
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
+   "relations": [
+    "cites"
+   ]
+  },
+  {
    "id": "W7136939080",
    "title": "The Pathway from Taste to Epistemic Flavors: Modal Semantics of Italian mi sa",
    "year": 2026,
@@ -820,8 +893,11 @@
    "venue": "Archivio istituzionale della ricerca (Alma Mater Studiorum Università di Bologna)",
    "url": "https://doi.org/10.1418/121395",
    "doi": "10.1418/121395",
-   "cites": [],
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
+    "cites",
     "mention"
    ]
   },
@@ -838,8 +914,11 @@
    "venue": "Archivio Istituzionale della Ricerca - Università degli Studi dell Aquila",
    "url": "https://doi.org/10.1418/121391",
    "doi": "10.1418/121391",
-   "cites": [],
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
+    "cites",
     "mention"
    ]
   },
@@ -1021,8 +1100,11 @@
    "venue": "Verbum",
    "url": "https://doi.org/10.59533/verb.2025.26.1.2",
    "doi": "10.59533/verb.2025.26.1.2",
-   "cites": [],
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
+    "cites",
     "mention"
    ]
   },
@@ -1114,6 +1196,24 @@
    ]
   },
   {
+   "id": "W7124431772",
+   "title": "Codifica, inferenze ed aspetti (non?) vero-funzionali nei periodi ipotetici",
+   "year": 2025,
+   "type": "article",
+   "authors": [
+    "Marco Mazzoleni"
+   ],
+   "venue": "Verbum",
+   "url": "https://doi.org/10.59533/verb.2025.26.1.8",
+   "doi": "10.59533/verb.2025.26.1.8",
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
+   "relations": [
+    "cites"
+   ]
+  },
+  {
    "id": "W4412807159",
    "title": "Conflicting mechanisms in cycles of similative demonstrative reinforcement",
    "year": 2025,
@@ -1124,6 +1224,27 @@
    "venue": "Oxford University Press eBooks",
    "url": "https://doi.org/10.1093/9780198940661.003.0004",
    "doi": "10.1093/9780198940661.003.0004",
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
+   "relations": [
+    "cites"
+   ]
+  },
+  {
+   "id": "W4416265285",
+   "title": "Contemporary Italian Youth Television",
+   "year": 2025,
+   "type": "book",
+   "authors": [
+    "L Barra",
+    "Danielle E. Hipkins",
+    "Catherine O’Rawe",
+    "Dana Renga"
+   ],
+   "venue": "Springer eBooks",
+   "url": "https://doi.org/10.1007/978-3-031-98064-0",
+   "doi": "10.1007/978-3-031-98064-0",
    "cites": [
     "Caterina_KIParla_corpus_a_2019"
    ],
@@ -1183,6 +1304,24 @@
    "cites": [],
    "relations": [
     "mention"
+   ]
+  },
+  {
+   "id": "W4413004879",
+   "title": "De l’argumentativité à l’argumentation / From Argumentativity to Argumentation",
+   "year": 2025,
+   "type": "book",
+   "authors": [
+    "Herman, Thierry"
+   ],
+   "venue": "Peter Lang eBooks",
+   "url": "https://doi.org/10.3726/b22764",
+   "doi": "10.3726/b22764",
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
+   "relations": [
+    "cites"
    ]
   },
   {
@@ -1319,8 +1458,11 @@
    "venue": "Roczniki Humanistyczne",
    "url": "https://doi.org/10.18290/rh257311.5s",
    "doi": "10.18290/rh257311.5s",
-   "cites": [],
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
+    "cites",
     "mention"
    ]
   },
@@ -1356,6 +1498,7 @@
    "url": "https://doi.org/10.54103/2037-3597/29101",
    "doi": "10.54103/2037-3597/29101",
    "cites": [
+    "Caterina_KIParla_corpus_a_2019",
     "Cerruti_ParlaTO_corpus_del_2020",
     "Goria_Il_corpus_KIParla_2018"
    ],
@@ -1396,8 +1539,11 @@
    "venue": "EL LE",
    "url": "https://doi.org/10.30687/elle/2280-6792/2025/02/004",
    "doi": "10.30687/elle/2280-6792/2025/02/004",
-   "cites": [],
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
+    "cites",
     "mention"
    ]
   },
@@ -1431,8 +1577,11 @@
    "venue": "Italiano LinguaDue",
    "url": "https://doi.org/10.54103/2037-3597/29076",
    "doi": "10.54103/2037-3597/29076",
-   "cites": [],
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
+    "cites",
     "mention"
    ]
   },
@@ -1450,6 +1599,26 @@
    "cites": [],
    "relations": [
     "mention"
+   ]
+  },
+  {
+   "id": "W7117087668",
+   "title": "ITALIANO ACCADEMICO E DINTORNI. STUDI A MARGINE DEL PROGETTO DIA",
+   "year": 2025,
+   "type": "other",
+   "authors": [
+    "M Dota",
+    "Davide Mastrantonio",
+    "E. Salvatore"
+   ],
+   "venue": "ARCA (Università Ca' Foscari Venezia)",
+   "url": "https://hdl.handle.net/10278/5108590",
+   "doi": "",
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
+   "relations": [
+    "cites"
    ]
   },
   {
@@ -1480,6 +1649,7 @@
    "url": "https://doi.org/10.35662/unine-thesis-3200",
    "doi": "10.35662/unine-thesis-3200",
    "cites": [
+    "Caterina_KIParla_corpus_a_2019",
     "Goria_Il_corpus_KIParla_2018"
    ],
    "relations": [
@@ -1568,8 +1738,11 @@
    "venue": "Springer eBooks",
    "url": "https://doi.org/10.1007/978-3-031-98064-0_8",
    "doi": "10.1007/978-3-031-98064-0_8",
-   "cites": [],
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
+    "cites",
     "mention"
    ]
   },
@@ -1691,6 +1864,7 @@
    "url": "https://doi.org/10.54103/2037-3597/27859",
    "doi": "10.54103/2037-3597/27859",
    "cites": [
+    "Caterina_KIParla_corpus_a_2019",
     "Goria_Il_corpus_KIParla_2018"
    ],
    "relations": [
@@ -1741,8 +1915,11 @@
    "venue": "Italiano LinguaDue",
    "url": "https://doi.org/10.54103/2037-3597/27860",
    "doi": "10.54103/2037-3597/27860",
-   "cites": [],
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
+    "cites",
     "mention"
    ]
   },
@@ -1812,8 +1989,11 @@
    "venue": "Kwartalnik Neofilologiczny",
    "url": "https://doi.org/10.24425/kn.2025.157203",
    "doi": "10.24425/kn.2025.157203",
-   "cites": [],
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
+    "cites",
     "mention"
    ]
   },
@@ -1915,8 +2095,11 @@
    "venue": "Italiano LinguaDue",
    "url": "https://doi.org/10.54103/2037-3597/30541",
    "doi": "10.54103/2037-3597/30541",
-   "cites": [],
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
+    "cites",
     "mention"
    ]
   },
@@ -2027,8 +2210,11 @@
    "venue": "ANNALES UNIVERSITATIS PAEDAGOGICAE CRACOVIENSIS STUDIA LINGUISTICA",
    "url": "https://doi.org/10.24917/20831765.20.18",
    "doi": "10.24917/20831765.20.18",
-   "cites": [],
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
+    "cites",
     "mention"
    ]
   },
@@ -2159,8 +2345,11 @@
    "venue": "Italiano LinguaDue",
    "url": "https://doi.org/10.54103/2037-3597/29108",
    "doi": "10.54103/2037-3597/29108",
-   "cites": [],
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
+    "cites",
     "mention"
    ]
   },
@@ -2318,6 +2507,7 @@
    "url": "https://doi.org/10.1016/j.lingua.2024.103672",
    "doi": "10.1016/j.lingua.2024.103672",
    "cites": [
+    "Caterina_KIParla_corpus_a_2019",
     "Cerruti_ParlaTO_corpus_del_2020"
    ],
    "relations": [
@@ -2478,6 +2668,7 @@
    "url": "https://doi.org/10.15291/9789533314884.10",
    "doi": "10.15291/9789533314884.10",
    "cites": [
+    "Caterina_KIParla_corpus_a_2019",
     "Cerruti_ParlaTO_corpus_del_2020"
    ],
    "relations": [
@@ -2554,6 +2745,7 @@
    "url": "https://doi.org/10.15291/9789533314884",
    "doi": "10.15291/9789533314884",
    "cites": [
+    "Caterina_KIParla_corpus_a_2019",
     "Cerruti_ParlaTO_corpus_del_2020"
    ],
    "relations": [
@@ -2679,8 +2871,11 @@
    "venue": "Italiano LinguaDue",
    "url": "https://doi.org/10.54103/2037-3597/22025",
    "doi": "10.54103/2037-3597/22025",
-   "cites": [],
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
+    "cites",
     "mention"
    ]
   },

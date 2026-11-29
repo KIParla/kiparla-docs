@@ -107,6 +107,7 @@ reference:
 # (Pannitto_Introducing_KIParla_Forest_2025 is not yet indexed individually in OpenAlex.)
 seeds:
   W2989925528: Caterina_KIParla_corpus_a_2019             # KIParla corpus: a new resource for spoken Italian (2019)
+  W7066975964: Caterina_KIParla_corpus_a_2019             # KIParla corpus: A new resource for spoken Italian (2019, duplicate record)
   W2916970931: Goria_Il_corpus_KIParla_2018                # Il corpus KIParla. Una nuova risorsa ... (2018)
   W3205615082: Ballare_La_creazione_del_corpus_2020        # La creazione del corpus KIParla (2020)
   W3011514689: Ballare_Il_corpus_KIParla_Tra_2019          # Il corpus KIParla. Tra linguistica dei corpora ... (2019)
