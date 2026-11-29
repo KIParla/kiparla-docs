@@ -37,7 +37,6 @@ Search needs a web server; everything else also works opening `_site/index.html`
 | `data/snapshot/` | **generated** from the module releases, committed |
 | `build.py`, `templates/`, `assets/`, `site.yml` | the generator |
 | `scripts/sync_modules.py` | releases -> snapshot |
-| `scripts/migrate_from_antora.py` | one-off import of the old pages |
 
 ## Writing
 

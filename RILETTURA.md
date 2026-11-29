@@ -14,11 +14,11 @@ In locale: `.venv/bin/python build.py --search --serve` (vedi il [README](README
 
 I file in `data/snapshot/`, `data/examples/` e `data/publications.json` sono generati: non vanno corretti a mano.
 
-| Sigla | Origine del testo | Cosa controllare |
-|---|---|---|
-| `R` | **Riscritto o condensato da me**, in tutto o in parte | contenuto: confrontalo con l'originale; possono esserci omissioni o affermazioni sbagliate |
-| `A` | **Convertito automaticamente** dal vecchio sito | impaginazione, rimandi, parti superate |
-| `G` | **Generato dai dati** | numeri e categorie; si corregge la fonte, non la pagina |
+| Sigla | Origine del testo                                     | Cosa controllare                                                                           |
+| ----- | ----------------------------------------------------- | ------------------------------------------------------------------------------------------ |
+| `R`   | **Riscritto o condensato da me**, in tutto o in parte | contenuto: confrontalo con l'originale; possono esserci omissioni o affermazioni sbagliate |
+| `A`   | **Convertito automaticamente** dal vecchio sito       | impaginazione, rimandi, parti superate                                                     |
+| `G`   | **Generato dai dati**                                 | numeri e categorie; si corregge la fonte, non la pagina                                    |
 
 Una pagina può avere più sigle. Il testo `A` viene dalle copie locali dei repository, non
 necessariamente da `main`. Le pagine dei moduli le ho condensate a partire dai file locali

@@ -148,22 +148,48 @@ convenzioni attuali.
 
 ## Passaggio
 
-1. Pubblicare il nuovo sito a un URL di prova e confrontarlo con quello attuale.
-2. Spostare le modifiche di contenuto su `content/` (da qui in poi **non** rilanciare
-   `migrate_from_antora.py`, che sovrascrive le pagine).
-3. Passare l'URL pubblico e inserire rimandi dalle vecchie pagine.
-4. Rimuovere dai repository `docs/` e `notify-docs-site.yml`, **tranne** il changelog, che il
-   workflow di release scrive in `docs/` e che la sincronizzazione legge. In seguito si può
-   spostare in `CHANGELOG.md`, aggiornando workflow e script.
-5. Archiviare `docs-site` e `antora-ui`.
+Le fasi vanno eseguite in quest'ordine.
+
+### 1. Subito
+
+- [x] Pubblicare il nuovo sito a un URL di prova, per confrontarlo con quello attuale.
+- [x] Eliminare lo script di migrazione da Antora (resta nella storia di git). Da qui in poi le
+  modifiche ai contenuti si fanno in `content/`.
+
+### 2. Dopo la rilettura: il nuovo sito diventa ufficiale
+
+- [ ] Mettere `draft: false` in `site.yml`: spariscono l'avviso di bozza e il blocco
+  all'indicizzazione. L'indirizzo resta `https://kiparla.github.io/kiparla-docs/`.
+- [ ] Aggiornare i link al vecchio sito. Nell'organizzazione ne risulta uno, nel README di
+  `KIParla-collection` (la ricerca può non essere completa; vanno controllati anche i siti
+  esterni, come kiparla.it).
+- [ ] Reindirizzare le vecchie pagine: chi apre un indirizzo
+  `kiparla.github.io/docs-site/…` da un segnalibro o da un articolo deve arrivare alla pagina
+  corrispondente. GitHub Pages non ha reindirizzamenti lato server, quindi in `docs-site` si
+  pubblicano piccole pagine HTML che rimandano a quelle nuove.
+
+### 3. Pulizia dei repository
+
+- [ ] Spostare i changelog dei moduli in `CHANGELOG.md`, aggiornando prima il workflow di
+  release (oggi scrive in `docs/`), `sync_modules.py` e il modello `KIParla-module`.
+- [ ] Rimuovere `docs/` e `notify-docs-site.yml` dai repository, dopo aver controllato che ciò
+  che serve sia stato migrato. La documentazione tecnica di `tools` **non** è stata migrata e
+  resta dov'è. Le modifiche ai moduli si fanno partendo da `main` (i branch `dev` servono alla
+  lemmatizzazione).
+
+### 4. Alla fine
+
+- [ ] Archiviare `docs-site` e `antora-ui`, dopo aver verificato i reindirizzamenti. Un
+  repository archiviato è in sola lettura, e finché esistono le notifiche verso `docs-site` ci si
+  aspetta che falliscano: per questo viene per ultimo.
 
 ## Decisioni da prendere
 
-| Domanda | Proposta nel prototipo |
-|---|---|
-| Documentazione dei moduli nel sito o nei loro repository? | Nel sito |
-| Lingua | Inglese; la guida di lemmatizzazione resta in italiano |
-| Guide per i manutentori nel sito pubblico? | Solo release e collection, sotto *Contribute* |
-| Nome del repository | `KIParla/kiparla-docs` (deciso) |
-| Discrepanze nei metadati | Correggere i dati o lo schema, caso per caso |
-| Differenze nei dati bloccano il build? | No: sono solo mostrate. I link rotti invece lo bloccano |
+| Domanda                                                   | Proposta nel prototipo                                  |
+| --------------------------------------------------------- | ------------------------------------------------------- |
+| Documentazione dei moduli nel sito o nei loro repository? | Nel sito                                                |
+| Lingua                                                    | Inglese; la guida di lemmatizzazione resta in italiano  |
+| Guide per i manutentori nel sito pubblico?                | Solo release e collection, sotto *Contribute*           |
+| Nome del repository                                       | `KIParla/kiparla-docs` (deciso)                         |
+| Discrepanze nei metadati                                  | Correggere i dati o lo schema, caso per caso            |
+| Differenze nei dati bloccano il build?                    | No: sono solo mostrate. I link rotti invece lo bloccano |
