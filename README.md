@@ -113,17 +113,22 @@ the *Share by* choice. The palette (`components.py`) starts from the brand red.
 ```
 
 It collects from [OpenAlex](https://openalex.org/) the works that cite one of the `seeds`
-and those whose indexed text contains `KIParla`. It leaves out datasets, the reference
-publications themselves and duplicates (same title and first author). It refuses to write
-a list more than 20% shorter than the previous one (`--force` to override). CI runs it at
-every deploy; if OpenAlex fails, the committed list is published. CI does not commit the
-result, so commit `data/publications.json` now and then to keep the fallback recent.
+and those whose indexed text contains `KIParla`, recording in `cites` which reference
+publications each work cites. It leaves out datasets, the reference publications
+themselves and duplicates (same title and first author). It refuses to write a list more
+than 20% shorter than the previous one (`--force` to override). Manual curations in
+`data/publications.json` are preserved across syncs: set `"curated": true` on a record to
+keep it verbatim, or `"curated": ["field", ...]` to keep only those fields while updating
+everything else from OpenAlex. CI deploys from the committed `data/publications.json`
+without overwriting it.
 
 In `reference`, one entry is `featured` (the citation for the whole corpus) and the others
 have a `topic`.
 
-Curate in `data/publications.yml`: `exclude` for wrong matches, `extra` for missing works.
-When a new reference publication appears, add it to `reference` and its OpenAlex id to `seeds`.
+Curate in `data/publications.yml` (`exclude` for wrong matches, `extra` for missing works)
+or directly in `data/publications.json` with `curated`.
+When a new reference publication appears, add it to `reference` and map its OpenAlex id to
+its `bibtex` key in `seeds`.
 
 ## Look
 

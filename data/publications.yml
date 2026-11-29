@@ -107,20 +107,22 @@ reference:
     bibtex: Pannitto_Towards_UD_treebank_2024
     topic: treebank
 
-# OpenAlex records of the reference publications: every work citing one of these is
-# collected. OpenAlex may hold several records for one publication.
+# OpenAlex records of the reference publications: maps each OpenAlex ID (`W...`) to the
+# `bibtex` key of the entry in `reference` above. Every work citing one of these is
+# collected, and the cited key(s) are recorded in `cites` in `data/publications.json`.
+# OpenAlex may hold several records for one publication.
 seeds:
-  - W2989925528   # KIParla corpus: a new resource for spoken Italian (2019)
-  - W2916970931   # Il corpus KIParla. Una nuova risorsa ... (2018)
-  - W3205615082   # La creazione del corpus KIParla (2020)
-  - W3011514689   # Il corpus KIParla. Tra linguistica dei corpora ... (2019)
-  - W3171370193   # ParlaTO: corpus del parlato di Torino (2020)
-  - W7165736248   # Reuse by Design: a pivot-based architecture for the KIParla corpus (2026)
-  - W7239797900   # KIPasti: a corpus of kitchen-table conversations in Italian (2026)
-  - W7140112171   # Il modulo ParlaBZ all'interno del corpus KIParla (2026)
-  - W7203566477   # KIParla Forest: treebank of spoken Italian (2026)
-  - W4404391312   # The KIPARLA Forest treebank: initial design choices (2024)
-  - W4403964121   # Towards the first UD Treebank of Spoken Italian (2024)
+  W2989925528: Caterina_KIParla_corpus_a_2019             # KIParla corpus: a new resource for spoken Italian (2019)
+  W2916970931: Goria_Il_corpus_KIParla_2018                # Il corpus KIParla. Una nuova risorsa ... (2018)
+  W3205615082: Ballare_La_creazione_del_corpus_2020        # La creazione del corpus KIParla (2020)
+  W3011514689: Ballare_Il_corpus_KIParla_Tra_2019          # Il corpus KIParla. Tra linguistica dei corpora ... (2019)
+  W3171370193: Cerruti_ParlaTO_corpus_del_2020             # ParlaTO: corpus del parlato di Torino (2020)
+  W7165736248: Pannitto_Mauri_Reuse_by_design_2026         # Reuse by Design: a pivot-based architecture for the KIParla corpus (2026)
+  W7239797900: Mauri_KIPasti_kitchen_table_2026            # KIPasti: a corpus of kitchen-table conversations in Italian (2026)
+  W7140112171: Veronesi_ParlaBZ_working_paper_2026         # Il modulo ParlaBZ all'interno del corpus KIParla (2026)
+  W7203566477: Pannitto_KIParla_Forest_treebank_2026       # KIParla Forest: treebank of spoken Italian (2026)
+  W4404391312: Pannitto_Mauri_Forest_design_choices_2024   # The KIPARLA Forest treebank: initial design choices (2024)
+  W4403964121: Pannitto_Towards_UD_treebank_2024           # Towards the first UD Treebank of Spoken Italian (2024)
 
 # Works that also contain this word in their text are collected as "mentions".
 search: KIParla

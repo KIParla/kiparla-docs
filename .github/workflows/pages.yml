@@ -34,10 +34,6 @@ jobs:
       # same releases as the snapshot above
       - if: github.event_name != 'pull_request'
         run: python scripts/sync_examples.py --clone
-      # if OpenAlex is unavailable, publish the committed list
-      - if: github.event_name != 'pull_request'
-        run: python scripts/sync_publications.py
-        continue-on-error: true
       - run: python build.py --search
       - if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v3

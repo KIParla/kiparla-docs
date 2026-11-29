@@ -12,6 +12,9 @@
    "venue": "De Gruyter eBooks",
    "url": "https://doi.org/10.1515/9783112237007-007",
    "doi": "10.1515/9783112237007-007",
+   "cites": [
+    "Cerruti_ParlaTO_corpus_del_2020"
+   ],
    "relations": [
     "cites"
    ]
@@ -27,6 +30,9 @@
    "venue": "Linguistik aktuell",
    "url": "https://doi.org/10.1075/la.293.c3",
    "doi": "10.1075/la.293.c3",
+   "cites": [
+    "Cerruti_ParlaTO_corpus_del_2020"
+   ],
    "relations": [
     "cites"
    ]
@@ -42,6 +48,7 @@
    "venue": "Pimenta Cultural eBooks",
    "url": "https://doi.org/10.31560/pimentacultural/978-85-7221-745-3.2",
    "doi": "10.31560/pimentacultural/978-85-7221-745-3.2",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -57,6 +64,7 @@
    "venue": "arXiv",
    "url": "https://doi.org/10.48550/arxiv.2607.21498",
    "doi": "10.48550/arxiv.2607.21498",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -72,6 +80,7 @@
    "venue": "International Journal of Bilingualism",
    "url": "https://doi.org/10.1177/13670069261453018",
    "doi": "10.1177/13670069261453018",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -92,6 +101,7 @@
    "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
    "url": "https://doi.org/10.18653/2026.emnlp-main.2435",
    "doi": "10.18653/2026.emnlp-main.2435",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -113,6 +123,9 @@
    "venue": "Language Resources and Evaluation Conference (LREC)",
    "url": "https://doi.org/10.63317/3kcohrckgnkz",
    "doi": "10.63317/3kcohrckgnkz",
+   "cites": [
+    "Ballare_La_creazione_del_corpus_2020"
+   ],
    "relations": [
     "cites",
     "mention"
@@ -129,6 +142,9 @@
    "venue": "Linguistik aktuell",
    "url": "https://doi.org/10.1075/la.293.conclusion",
    "doi": "10.1075/la.293.conclusion",
+   "cites": [
+    "Cerruti_ParlaTO_corpus_del_2020"
+   ],
    "relations": [
     "cites"
    ]
@@ -145,6 +161,7 @@
    "venue": "Linguistik Online",
    "url": "https://doi.org/10.13092/q5nc7y29",
    "doi": "10.13092/q5nc7y29",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -160,6 +177,9 @@
    "venue": "Institutional Research Information System University of Turin (University of Turin)",
    "url": "https://hdl.handle.net/2318/2149270",
    "doi": "",
+   "cites": [
+    "Cerruti_ParlaTO_corpus_del_2020"
+   ],
    "relations": [
     "cites"
    ]
@@ -175,6 +195,9 @@
    "venue": "AMS Degree Thesis (University of Bologna)",
    "url": "https://amslaurea.unibo.it/id/eprint/38247/",
    "doi": "",
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
     "cites",
     "mention"
@@ -196,6 +219,7 @@
    "venue": "Corpus Linguistics and Linguistic Theory",
    "url": "https://doi.org/10.1515/cllt-2025-0008",
    "doi": "10.1515/cllt-2025-0008",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -211,6 +235,7 @@
    "venue": "Иностранные языки в высшей школе",
    "url": "https://doi.org/10.37724/rsu.2026.76.1.006",
    "doi": "10.37724/rsu.2026.76.1.006",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -226,6 +251,9 @@
    "venue": "Linguistik aktuell",
    "url": "https://doi.org/10.1075/la.293.epi",
    "doi": "10.1075/la.293.epi",
+   "cites": [
+    "Cerruti_ParlaTO_corpus_del_2020"
+   ],
    "relations": [
     "cites"
    ]
@@ -245,6 +273,7 @@
    "venue": "Pimenta Cultural eBooks",
    "url": "https://doi.org/10.31560/pimentacultural/978-85-7221-745-3",
    "doi": "10.31560/pimentacultural/978-85-7221-745-3",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -261,6 +290,7 @@
    "venue": "Pimenta Cultural eBooks",
    "url": "https://doi.org/10.31560/pimentacultural/978-85-7221-745-3.19",
    "doi": "10.31560/pimentacultural/978-85-7221-745-3.19",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -276,6 +306,9 @@
    "venue": "Linguistik aktuell",
    "url": "https://doi.org/10.1075/la.293.c1",
    "doi": "10.1075/la.293.c1",
+   "cites": [
+    "Cerruti_ParlaTO_corpus_del_2020"
+   ],
    "relations": [
     "cites"
    ]
@@ -292,6 +325,7 @@
    "venue": "Journal of Open Humanities Data",
    "url": "https://doi.org/10.5334/johd.529",
    "doi": "10.5334/johd.529",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -307,6 +341,9 @@
    "venue": "Linguistik aktuell",
    "url": "https://doi.org/10.1075/la.293.intro",
    "doi": "10.1075/la.293.intro",
+   "cites": [
+    "Cerruti_ParlaTO_corpus_del_2020"
+   ],
    "relations": [
     "cites"
    ]
@@ -326,6 +363,9 @@
    "venue": "Language Resources and Evaluation Conference (LREC)",
    "url": "https://doi.org/10.63317/3gw6i7cbs5rc",
    "doi": "10.63317/3gw6i7cbs5rc",
+   "cites": [
+    "Ballare_La_creazione_del_corpus_2020"
+   ],
    "relations": [
     "cites",
     "mention"
@@ -342,6 +382,7 @@
    "venue": "Languages",
    "url": "https://doi.org/10.3390/languages11080161",
    "doi": "10.3390/languages11080161",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -360,6 +401,7 @@
    "venue": "Institutional Research Information System University of Turin (University of Turin)",
    "url": "https://hdl.handle.net/2318/2160232",
    "doi": "",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -376,6 +418,7 @@
    "venue": "Linguistic Typology at the Crossroads",
    "url": "https://doi.org/10.60923/issn.2785-0943/19725",
    "doi": "10.60923/issn.2785-0943/19725",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -392,6 +435,7 @@
    "venue": "SSRN Electronic Journal",
    "url": "https://doi.org/10.2139/ssrn.7370056",
    "doi": "10.2139/ssrn.7370056",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -408,6 +452,7 @@
    "venue": "Languages",
    "url": "https://doi.org/10.3390/languages11070132",
    "doi": "10.3390/languages11070132",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -425,6 +470,7 @@
    "venue": "Linguistic Typology at the Crossroads",
    "url": "https://doi.org/10.60923/issn.2785-0943/21768",
    "doi": "10.60923/issn.2785-0943/21768",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -440,6 +486,7 @@
    "venue": "elingUP Revista eletrónica de Linguística dos Estudantes da Universidade do Porto",
    "url": "https://doi.org/10.21747/1647-4058/eling14_2a1",
    "doi": "10.21747/1647-4058/eling14_2a1",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -456,6 +503,7 @@
    "venue": "Pimenta Cultural eBooks",
    "url": "https://doi.org/10.31560/pimentacultural/978-85-7221-745-3.15",
    "doi": "10.31560/pimentacultural/978-85-7221-745-3.15",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -471,6 +519,7 @@
    "venue": "Scritture migranti",
    "url": "https://doi.org/10.6092/issn.2035-7141/23796",
    "doi": "10.6092/issn.2035-7141/23796",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -486,6 +535,9 @@
    "venue": "Linguistik aktuell",
    "url": "https://doi.org/10.1075/la.293.c2",
    "doi": "10.1075/la.293.c2",
+   "cites": [
+    "Cerruti_ParlaTO_corpus_del_2020"
+   ],
    "relations": [
     "cites"
    ]
@@ -503,6 +555,7 @@
    "venue": "Pimenta Cultural eBooks",
    "url": "https://doi.org/10.31560/pimentacultural/978-85-7221-745-3.4",
    "doi": "10.31560/pimentacultural/978-85-7221-745-3.4",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -523,6 +576,7 @@
    "venue": "Neurocomputing",
    "url": "https://doi.org/10.1016/j.neucom.2026.135778",
    "doi": "10.1016/j.neucom.2026.135778",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -538,6 +592,9 @@
    "venue": "Linguistik aktuell",
    "url": "https://doi.org/10.1075/la.293.prelim",
    "doi": "10.1075/la.293.prelim",
+   "cites": [
+    "Cerruti_ParlaTO_corpus_del_2020"
+   ],
    "relations": [
     "cites"
    ]
@@ -553,6 +610,7 @@
    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
    "url": "https://doi.org/10.5281/zenodo.20136660",
    "doi": "10.5281/zenodo.20136660",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -570,6 +628,7 @@
    "venue": "Pimenta Cultural eBooks",
    "url": "https://doi.org/10.31560/pimentacultural/978-85-7221-745-3.9",
    "doi": "10.31560/pimentacultural/978-85-7221-745-3.9",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -585,6 +644,7 @@
    "venue": "Studia Linguistica Romanica",
    "url": "https://doi.org/10.25364/19.2026.15.6",
    "doi": "10.25364/19.2026.15.6",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -600,6 +660,9 @@
    "venue": "Linguistik aktuell",
    "url": "https://doi.org/10.1075/la.293.c5",
    "doi": "10.1075/la.293.c5",
+   "cites": [
+    "Cerruti_ParlaTO_corpus_del_2020"
+   ],
    "relations": [
     "cites"
    ]
@@ -615,6 +678,7 @@
    "venue": "Pimenta Cultural eBooks",
    "url": "https://doi.org/10.31560/pimentacultural/978-85-7221-745-3.6",
    "doi": "10.31560/pimentacultural/978-85-7221-745-3.6",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -634,6 +698,7 @@
    "venue": "Language Resources and Evaluation Conference (LREC)",
    "url": "https://doi.org/10.63317/2so5y449gb4w",
    "doi": "10.63317/2so5y449gb4w",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -649,6 +714,9 @@
    "venue": "Linguistik aktuell",
    "url": "https://doi.org/10.1075/la.293",
    "doi": "10.1075/la.293",
+   "cites": [
+    "Cerruti_ParlaTO_corpus_del_2020"
+   ],
    "relations": [
     "cites"
    ]
@@ -664,6 +732,10 @@
    "venue": "Aisberg (University of Bergamo)",
    "url": "https://doi.org/10.13122/sala-marta_phd2026-03-20",
    "doi": "10.13122/sala-marta_phd2026-03-20",
+   "cites": [
+    "Ballare_La_creazione_del_corpus_2020",
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
     "cites",
     "mention"
@@ -681,6 +753,7 @@
    "venue": "Folia Linguistica",
    "url": "https://doi.org/10.1515/flin-2024-0053",
    "doi": "10.1515/flin-2024-0053",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -696,6 +769,7 @@
    "venue": "IRIS Research product catalog (Sapienza University of Rome)",
    "url": "https://hdl.handle.net/11573/1767136",
    "doi": "",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -711,6 +785,9 @@
    "venue": "Linguistik aktuell",
    "url": "https://doi.org/10.1075/la.293.c4",
    "doi": "10.1075/la.293.c4",
+   "cites": [
+    "Cerruti_ParlaTO_corpus_del_2020"
+   ],
    "relations": [
     "cites"
    ]
@@ -727,6 +804,7 @@
    "venue": "Languages",
    "url": "https://doi.org/10.3390/languages11030054",
    "doi": "10.3390/languages11030054",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -742,6 +820,7 @@
    "venue": "Archivio istituzionale della ricerca (Alma Mater Studiorum Università di Bologna)",
    "url": "https://doi.org/10.1418/121395",
    "doi": "10.1418/121395",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -759,6 +838,7 @@
    "venue": "Archivio Istituzionale della Ricerca - Università degli Studi dell Aquila",
    "url": "https://doi.org/10.1418/121391",
    "doi": "10.1418/121391",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -776,6 +856,7 @@
    "venue": "De Gruyter eBooks",
    "url": "https://doi.org/10.1515/9783111386683-010",
    "doi": "10.1515/9783111386683-010",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -792,6 +873,7 @@
    "venue": "De Gruyter eBooks",
    "url": "https://doi.org/10.1515/9783111516233-002",
    "doi": "10.1515/9783111516233-002",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -808,6 +890,7 @@
    "venue": "De Gruyter eBooks",
    "url": "https://doi.org/10.1515/9783112208212-014",
    "doi": "10.1515/9783112208212-014",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -824,6 +907,9 @@
    "venue": "De Gruyter eBooks",
    "url": "https://doi.org/10.1515/9783111386683-007",
    "doi": "10.1515/9783111386683-007",
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
     "cites",
     "mention"
@@ -841,6 +927,9 @@
    "venue": "Oxford University Press eBooks",
    "url": "https://doi.org/10.1093/9780198940661.003.0002",
    "doi": "10.1093/9780198940661.003.0002",
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
     "cites"
    ]
@@ -856,6 +945,9 @@
    "venue": "Oxford University Press eBooks",
    "url": "https://doi.org/10.1093/9780198940661.003.0011",
    "doi": "10.1093/9780198940661.003.0011",
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
     "cites"
    ]
@@ -872,6 +964,9 @@
    "venue": "De Gruyter eBooks",
    "url": "https://doi.org/10.1515/9783111388878-006",
    "doi": "10.1515/9783111388878-006",
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
     "cites",
     "mention"
@@ -889,6 +984,9 @@
    "venue": "IEEE Access",
    "url": "https://doi.org/10.1109/access.2025.3538952",
    "doi": "10.1109/access.2025.3538952",
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
     "cites",
     "mention"
@@ -905,6 +1003,9 @@
    "venue": "Oxford University Press eBooks",
    "url": "https://doi.org/10.1093/9780198940661.003.0012",
    "doi": "10.1093/9780198940661.003.0012",
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
     "cites"
    ]
@@ -920,6 +1021,7 @@
    "venue": "Verbum",
    "url": "https://doi.org/10.59533/verb.2025.26.1.2",
    "doi": "10.59533/verb.2025.26.1.2",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -936,6 +1038,9 @@
    "venue": "Springer Proceedings in Humanities and Social Sciences",
    "url": "https://doi.org/10.1007/978-3-031-88334-7_2",
    "doi": "10.1007/978-3-031-88334-7_2",
+   "cites": [
+    "Cerruti_ParlaTO_corpus_del_2020"
+   ],
    "relations": [
     "cites"
    ]
@@ -951,6 +1056,9 @@
    "venue": "Oxford University Press eBooks",
    "url": "https://doi.org/10.1093/9780198940661.003.0008",
    "doi": "10.1093/9780198940661.003.0008",
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
     "cites"
    ]
@@ -966,6 +1074,7 @@
    "venue": "HAL",
    "url": "https://hal.science/hal-05272890",
    "doi": "",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -981,6 +1090,10 @@
    "venue": "CEUR Workshop Proceedings",
    "url": "https://ceur-ws.org/Vol-4112/106_main_long.pdf",
    "doi": "",
+   "cites": [
+    "Pannitto_Mauri_Forest_design_choices_2024",
+    "Pannitto_Towards_UD_treebank_2024"
+   ],
    "relations": [
     "cites",
     "mention"
@@ -997,6 +1110,9 @@
    "venue": "Oxford University Press eBooks",
    "url": "https://doi.org/10.1093/9780198940661.003.0013",
    "doi": "10.1093/9780198940661.003.0013",
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
     "cites"
    ]
@@ -1012,6 +1128,9 @@
    "venue": "Oxford University Press eBooks",
    "url": "https://doi.org/10.1093/9780198940661.003.0004",
    "doi": "10.1093/9780198940661.003.0004",
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
     "cites"
    ]
@@ -1028,6 +1147,9 @@
    "venue": "",
    "url": "https://doi.org/10.1093/9780198940661.001.0001",
    "doi": "10.1093/9780198940661.001.0001",
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
     "cites"
    ]
@@ -1044,6 +1166,9 @@
    "venue": "Oxford University Press eBooks",
    "url": "https://doi.org/10.1093/9780198940661.003.0001",
    "doi": "10.1093/9780198940661.003.0001",
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
     "cites"
    ]
@@ -1059,6 +1184,7 @@
    "venue": "Institutional Research Information System University of Turin (University of Turin)",
    "url": "https://hdl.handle.net/2318/2101410",
    "doi": "",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -1075,6 +1201,9 @@
    "venue": "Language Awareness",
    "url": "https://doi.org/10.1080/09658416.2025.2611883",
    "doi": "10.1080/09658416.2025.2611883",
+   "cites": [
+    "Cerruti_ParlaTO_corpus_del_2020"
+   ],
    "relations": [
     "cites"
    ]
@@ -1090,6 +1219,7 @@
    "venue": "Italiano LinguaDue",
    "url": "https://doi.org/10.54103/2037-3597/30548",
    "doi": "10.54103/2037-3597/30548",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -1106,7 +1236,25 @@
    "venue": "Zeitschrift für romanische Philologie (ZrP)",
    "url": "https://doi.org/10.1515/zrp-2025-0024",
    "doi": "10.1515/zrp-2025-0024",
+   "cites": [],
    "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W7239210697",
+   "title": "Eighth International Conference on Dependency Linguistics (Depling, SyntaxFest 2025): Proceedings",
+   "year": 2025,
+   "type": "book",
+   "authors": [],
+   "venue": "NVA (Nasjonalt vitenarkiv)",
+   "url": "https://aclanthology.org/volumes/2025.depling-1/",
+   "doi": "",
+   "cites": [
+    "Ballare_La_creazione_del_corpus_2020"
+   ],
+   "relations": [
+    "cites",
     "mention"
    ]
   },
@@ -1121,6 +1269,7 @@
    "venue": "theses.fr (ABES)",
    "url": "https://doi.org/10.70675/477fbbf4z694fz41fez89eez1e19f0d167f7",
    "doi": "10.70675/477fbbf4z694fz41fez89eez1e19f0d167f7",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -1138,6 +1287,7 @@
    "venue": "De Gruyter eBooks",
    "url": "https://doi.org/10.1515/9783111516233",
    "doi": "10.1515/9783111516233",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -1154,6 +1304,9 @@
    "venue": "De Gruyter eBooks",
    "url": "https://doi.org/10.1515/9783111386683",
    "doi": "10.1515/9783111386683",
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
     "cites",
     "mention"
@@ -1170,6 +1323,7 @@
    "venue": "Roczniki Humanistyczne",
    "url": "https://doi.org/10.18290/rh257311.5s",
    "doi": "10.18290/rh257311.5s",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -1185,6 +1339,9 @@
    "venue": "Pragmatics & beyond. New series",
    "url": "https://doi.org/10.1075/pbns.353.08san",
    "doi": "10.1075/pbns.353.08san",
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
     "cites"
    ]
@@ -1202,6 +1359,10 @@
    "venue": "Italiano LinguaDue",
    "url": "https://doi.org/10.54103/2037-3597/29101",
    "doi": "10.54103/2037-3597/29101",
+   "cites": [
+    "Cerruti_ParlaTO_corpus_del_2020",
+    "Goria_Il_corpus_KIParla_2018"
+   ],
    "relations": [
     "cites",
     "mention"
@@ -1219,6 +1380,7 @@
    "venue": "Italiano LinguaDue",
    "url": "https://doi.org/10.54103/2037-3597/30462",
    "doi": "10.54103/2037-3597/30462",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -1238,6 +1400,7 @@
    "venue": "EL LE",
    "url": "https://doi.org/10.30687/elle/2280-6792/2025/02/004",
    "doi": "10.30687/elle/2280-6792/2025/02/004",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -1256,6 +1419,7 @@
    "venue": "Italiano LinguaDue",
    "url": "https://doi.org/10.54103/2037-3597/27866",
    "doi": "10.54103/2037-3597/27866",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -1271,6 +1435,7 @@
    "venue": "Italiano LinguaDue",
    "url": "https://doi.org/10.54103/2037-3597/29076",
    "doi": "10.54103/2037-3597/29076",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -1286,6 +1451,7 @@
    "venue": "Italiano digitale",
    "url": "https://doi.org/10.35948/2532-9006/2025.37460",
    "doi": "10.35948/2532-9006/2025.37460",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -1301,6 +1467,7 @@
    "venue": "L'Idomeneo",
    "url": "https://doi.org/10.1285/i20380313v39p115",
    "doi": "10.1285/i20380313v39p115",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -1316,6 +1483,9 @@
    "venue": "",
    "url": "https://doi.org/10.35662/unine-thesis-3200",
    "doi": "10.35662/unine-thesis-3200",
+   "cites": [
+    "Goria_Il_corpus_KIParla_2018"
+   ],
    "relations": [
     "cites",
     "mention"
@@ -1334,6 +1504,9 @@
    "venue": "De Gruyter eBooks",
    "url": "https://doi.org/10.1515/9783111388878",
    "doi": "10.1515/9783111388878",
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
     "cites"
    ]
@@ -1349,6 +1522,7 @@
    "venue": "ZERL - Zeitschrift für Europäische Rechtslinguistik",
    "url": "https://doi.org/10.18716/ojs/zerl.2025/12842",
    "doi": "10.18716/ojs/zerl.2025/12842",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -1364,6 +1538,7 @@
    "venue": "Libera Università di Bolzano",
    "url": "https://pcl-press.org/publications/le-lingue-pluricentriche-il-caso-dellitaliano/",
    "doi": "",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -1379,6 +1554,9 @@
    "venue": "Institutional Research Information System University of Turin (University of Turin)",
    "url": "https://doi.org/10.17469/o2114aisv000014",
    "doi": "10.17469/o2114aisv000014",
+   "cites": [
+    "Cerruti_ParlaTO_corpus_del_2020"
+   ],
    "relations": [
     "cites"
    ]
@@ -1394,6 +1572,7 @@
    "venue": "Springer eBooks",
    "url": "https://doi.org/10.1007/978-3-031-98064-0_8",
    "doi": "10.1007/978-3-031-98064-0_8",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -1411,6 +1590,7 @@
    "venue": "Imprensa da Universidade de Coimbra eBooks",
    "url": "https://doi.org/10.14195/978-989-26-2833-2",
    "doi": "10.14195/978-989-26-2833-2",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -1426,6 +1606,7 @@
    "venue": "Russian Journal of Linguistics",
    "url": "https://doi.org/10.22363/2687-0088-45733",
    "doi": "10.22363/2687-0088-45733",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -1442,6 +1623,9 @@
    "venue": "Oxford University Press eBooks",
    "url": "https://doi.org/10.1093/9780198940661.003.0009",
    "doi": "10.1093/9780198940661.003.0009",
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
     "cites"
    ]
@@ -1457,6 +1641,7 @@
    "venue": "Research in Language",
    "url": "https://doi.org/10.18778/1731-7533.23.11",
    "doi": "10.18778/1731-7533.23.11",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -1473,6 +1658,7 @@
    "venue": "Italiano LinguaDue",
    "url": "https://doi.org/10.54103/2037-3597/27762",
    "doi": "10.54103/2037-3597/27762",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -1489,6 +1675,9 @@
    "venue": "Oxford University Press eBooks",
    "url": "https://doi.org/10.1093/9780198940661.003.0010",
    "doi": "10.1093/9780198940661.003.0010",
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
     "cites",
     "mention"
@@ -1505,6 +1694,9 @@
    "venue": "Italiano LinguaDue",
    "url": "https://doi.org/10.54103/2037-3597/27859",
    "doi": "10.54103/2037-3597/27859",
+   "cites": [
+    "Goria_Il_corpus_KIParla_2018"
+   ],
    "relations": [
     "cites",
     "mention"
@@ -1519,6 +1711,9 @@
    "venue": "Oxford University Press eBooks",
    "url": "https://doi.org/10.1093/9780198940661.003.0020",
    "doi": "10.1093/9780198940661.003.0020",
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
     "cites"
    ]
@@ -1534,6 +1729,7 @@
    "venue": "Studi e saggi linguistici",
    "url": "https://www.studiesaggilinguistici.it/index.php/ssl/article/view/439",
    "doi": "",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -1549,6 +1745,7 @@
    "venue": "Italiano LinguaDue",
    "url": "https://doi.org/10.54103/2037-3597/27860",
    "doi": "10.54103/2037-3597/27860",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -1565,6 +1762,7 @@
    "venue": "Russian Journal of Linguistics",
    "url": "https://doi.org/10.22363/2687-0088-46503",
    "doi": "10.22363/2687-0088-46503",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -1580,6 +1778,9 @@
    "venue": "Oxford University Press eBooks",
    "url": "https://doi.org/10.1093/9780198940661.003.0018",
    "doi": "10.1093/9780198940661.003.0018",
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
     "cites"
    ]
@@ -1596,6 +1797,9 @@
    "venue": "Journal of Pragmatics",
    "url": "https://doi.org/10.1016/j.pragma.2024.12.006",
    "doi": "10.1016/j.pragma.2024.12.006",
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
     "cites",
     "mention"
@@ -1612,6 +1816,7 @@
    "venue": "Kwartalnik Neofilologiczny",
    "url": "https://doi.org/10.24425/kn.2025.157203",
    "doi": "10.24425/kn.2025.157203",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -1628,6 +1833,9 @@
    "venue": "Oxford University Press eBooks",
    "url": "https://doi.org/10.1093/9780198940661.003.0005",
    "doi": "10.1093/9780198940661.003.0005",
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
     "cites"
    ]
@@ -1643,6 +1851,7 @@
    "venue": "Italiano LinguaDue",
    "url": "https://doi.org/10.54103/2037-3597/30540",
    "doi": "10.54103/2037-3597/30540",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -1658,6 +1867,9 @@
    "venue": "Oxford University Press eBooks",
    "url": "https://doi.org/10.1093/9780198940661.003.0016",
    "doi": "10.1093/9780198940661.003.0016",
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
     "cites"
    ]
@@ -1675,6 +1887,7 @@
    "venue": "Borealis – An International Journal of Hispanic Linguistics",
    "url": "https://doi.org/10.7557/1.14.2.8284",
    "doi": "10.7557/1.14.2.8284",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -1690,6 +1903,7 @@
    "venue": "Archivio istituzionale della ricerca (Alma Mater Studiorum Università di Bologna)",
    "url": "https://hdl.handle.net/11585/1035447",
    "doi": "",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -1705,6 +1919,7 @@
    "venue": "Italiano LinguaDue",
    "url": "https://doi.org/10.54103/2037-3597/30541",
    "doi": "10.54103/2037-3597/30541",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -1720,6 +1935,7 @@
    "venue": "Studi e saggi linguistici",
    "url": "https://www.studiesaggilinguistici.it/index.php/ssl/article/view/433",
    "doi": "",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -1743,6 +1959,9 @@
    "venue": "Book series Studi AISV",
    "url": "https://doi.org/10.17469/o2114aisv000000",
    "doi": "10.17469/o2114aisv000000",
+   "cites": [
+    "Cerruti_ParlaTO_corpus_del_2020"
+   ],
    "relations": [
     "cites"
    ]
@@ -1759,6 +1978,7 @@
    "venue": "Založba Univerze v Ljubljani (University of Ljubljana Press) eBooks",
    "url": "https://doi.org/10.4312/9789612976361",
    "doi": "10.4312/9789612976361",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -1775,6 +1995,9 @@
    "venue": "Oxford University Press eBooks",
    "url": "https://doi.org/10.1093/9780198940661.003.0006",
    "doi": "10.1093/9780198940661.003.0006",
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
     "cites"
    ]
@@ -1790,6 +2013,9 @@
    "venue": "Oxford University Press eBooks",
    "url": "https://doi.org/10.1093/9780198940661.003.0007",
    "doi": "10.1093/9780198940661.003.0007",
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
     "cites"
    ]
@@ -1805,6 +2031,7 @@
    "venue": "ANNALES UNIVERSITATIS PAEDAGOGICAE CRACOVIENSIS STUDIA LINGUISTICA",
    "url": "https://doi.org/10.24917/20831765.20.18",
    "doi": "10.24917/20831765.20.18",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -1820,6 +2047,9 @@
    "venue": "Journal of Portuguese Linguistics",
    "url": "https://doi.org/10.16995/jpl.15408",
    "doi": "10.16995/jpl.15408",
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
     "cites"
    ]
@@ -1835,6 +2065,9 @@
    "venue": "Oxford University Press eBooks",
    "url": "https://doi.org/10.1093/9780198940661.003.0014",
    "doi": "10.1093/9780198940661.003.0014",
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
     "cites"
    ]
@@ -1851,6 +2084,9 @@
    "venue": "Oxford University Press eBooks",
    "url": "https://doi.org/10.1093/9780198940661.003.0003",
    "doi": "10.1093/9780198940661.003.0003",
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
     "cites"
    ]
@@ -1866,6 +2102,9 @@
    "venue": "Oxford University Press eBooks",
    "url": "https://doi.org/10.1093/9780198940661.003.0015",
    "doi": "10.1093/9780198940661.003.0015",
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
     "cites"
    ]
@@ -1882,6 +2121,9 @@
    "venue": "Italiano LinguaDue",
    "url": "https://doi.org/10.54103/2037-3597/27874",
    "doi": "10.54103/2037-3597/27874",
+   "cites": [
+    "Cerruti_ParlaTO_corpus_del_2020"
+   ],
    "relations": [
     "cites"
    ]
@@ -1897,6 +2139,7 @@
    "venue": "Isogloss Open Journal of Romance Linguistics",
    "url": "https://doi.org/10.5565/rev/isogloss.617",
    "doi": "10.5565/rev/isogloss.617",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -1920,6 +2163,7 @@
    "venue": "Italiano LinguaDue",
    "url": "https://doi.org/10.54103/2037-3597/29108",
    "doi": "10.54103/2037-3597/29108",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -1935,6 +2179,7 @@
    "venue": "Linguistik Online",
    "url": "https://doi.org/10.13092/xaycfb41",
    "doi": "10.13092/xaycfb41",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -1950,6 +2195,7 @@
    "venue": "Lirias",
    "url": "https://doi.org/10.17469/o2108sli000012",
    "doi": "10.17469/o2108sli000012",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -1965,6 +2211,9 @@
    "venue": "Oxford University Press eBooks",
    "url": "https://doi.org/10.1093/9780198940661.003.0017",
    "doi": "10.1093/9780198940661.003.0017",
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
     "cites"
    ]
@@ -1980,6 +2229,7 @@
    "venue": "Pragmatics Quarterly Publication of the International Pragmatics Association (IPrA)",
    "url": "https://doi.org/10.1075/prag.23038.nap",
    "doi": "10.1075/prag.23038.nap",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -1995,6 +2245,7 @@
    "venue": "De Gruyter eBooks",
    "url": "https://doi.org/10.1515/9783110986594-003",
    "doi": "10.1515/9783110986594-003",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -2017,6 +2268,9 @@
    "venue": "Computer Speech & Language",
    "url": "https://doi.org/10.1016/j.csl.2024.101691",
    "doi": "10.1016/j.csl.2024.101691",
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
     "cites",
     "mention"
@@ -2033,6 +2287,7 @@
    "venue": "Conhecimento & Diversidade",
    "url": "https://doi.org/10.18316/rcd.v16i41.11443",
    "doi": "10.18316/rcd.v16i41.11443",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -2048,6 +2303,7 @@
    "venue": "Cuadernos de Filología Italiana",
    "url": "https://doi.org/10.5209/cfit.92781",
    "doi": "10.5209/cfit.92781",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -2065,6 +2321,9 @@
    "venue": "Lingua",
    "url": "https://doi.org/10.1016/j.lingua.2024.103672",
    "doi": "10.1016/j.lingua.2024.103672",
+   "cites": [
+    "Cerruti_ParlaTO_corpus_del_2020"
+   ],
    "relations": [
     "cites"
    ]
@@ -2087,6 +2346,9 @@
    "venue": "CEUR Workshop Proceedings",
    "url": "https://doi.org/10.48550/arxiv.2410.15825",
    "doi": "10.48550/arxiv.2410.15825",
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
     "cites",
     "mention"
@@ -2104,6 +2366,9 @@
    "venue": "Studi e ricerche del Dipartimento di Lettere e Filosofia",
    "url": "https://doi.org/10.35948/dilef/978-88-6032-750-5.04",
    "doi": "10.35948/dilef/978-88-6032-750-5.04",
+   "cites": [
+    "Cerruti_ParlaTO_corpus_del_2020"
+   ],
    "relations": [
     "cites",
     "mention"
@@ -2122,6 +2387,7 @@
    "venue": "Založba Univerze v Ljubljani (University of Ljubljana Press) eBooks",
    "url": "https://doi.org/10.4312/9789612973407",
    "doi": "10.4312/9789612973407",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -2137,6 +2403,10 @@
    "venue": "Institutional Research Information System University of Turin (University of Turin)",
    "url": "https://hdl.handle.net/2318/2071013",
    "doi": "",
+   "cites": [
+    "Cerruti_ParlaTO_corpus_del_2020",
+    "Goria_Il_corpus_KIParla_2018"
+   ],
    "relations": [
     "cites",
     "mention"
@@ -2155,6 +2425,7 @@
    "venue": "Isogloss Open Journal of Romance Linguistics",
    "url": "https://doi.org/10.5565/rev/isogloss.540",
    "doi": "10.5565/rev/isogloss.540",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -2173,6 +2444,9 @@
    "venue": "SHS Web of Conferences",
    "url": "https://doi.org/10.1051/shsconf/202419107013",
    "doi": "10.1051/shsconf/202419107013",
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
     "cites",
     "mention"
@@ -2189,6 +2463,7 @@
    "venue": "Isogloss Open Journal of Romance Linguistics",
    "url": "https://doi.org/10.5565/rev/isogloss.418",
    "doi": "10.5565/rev/isogloss.418",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -2206,6 +2481,9 @@
    "venue": "",
    "url": "https://doi.org/10.15291/9789533314884.10",
    "doi": "10.15291/9789533314884.10",
+   "cites": [
+    "Cerruti_ParlaTO_corpus_del_2020"
+   ],
    "relations": [
     "cites",
     "mention"
@@ -2223,6 +2501,7 @@
    "venue": "Russian Journal of Linguistics",
    "url": "https://doi.org/10.22363/2687-0088-40107",
    "doi": "10.22363/2687-0088-40107",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -2245,6 +2524,9 @@
    "venue": "Institutional Research Information System University of Turin (University of Turin)",
    "url": "https://hdl.handle.net/2318/2070030",
    "doi": "",
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
     "cites",
     "mention"
@@ -2275,6 +2557,9 @@
    "venue": "",
    "url": "https://doi.org/10.15291/9789533314884",
    "doi": "10.15291/9789533314884",
+   "cites": [
+    "Cerruti_ParlaTO_corpus_del_2020"
+   ],
    "relations": [
     "cites"
    ]
@@ -2290,6 +2575,9 @@
    "venue": "Pragmatics & beyond. New series",
    "url": "https://doi.org/10.1075/pbns.347.09bar",
    "doi": "10.1075/pbns.347.09bar",
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
     "cites",
     "mention"
@@ -2306,6 +2594,9 @@
    "venue": "Pragmatics & beyond. New series",
    "url": "https://doi.org/10.1075/pbns.347.08bai",
    "doi": "10.1075/pbns.347.08bai",
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
     "cites"
    ]
@@ -2322,6 +2613,7 @@
    "venue": "Pragmatics & beyond. New series",
    "url": "https://doi.org/10.1075/pbns.347.07fio",
    "doi": "10.1075/pbns.347.07fio",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -2339,6 +2631,7 @@
    "venue": "De Gruyter eBooks",
    "url": "https://doi.org/10.1515/9783110781168-006",
    "doi": "10.1515/9783110781168-006",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -2354,6 +2647,7 @@
    "venue": "Italiano digitale",
    "url": "https://doi.org/10.35948/2532-9006/2023.27917",
    "doi": "10.35948/2532-9006/2023.27917",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -2370,6 +2664,7 @@
    "venue": "Journal of Pragmatics",
    "url": "https://doi.org/10.1016/j.pragma.2023.07.008",
    "doi": "10.1016/j.pragma.2023.07.008",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -2388,6 +2683,7 @@
    "venue": "Italiano LinguaDue",
    "url": "https://doi.org/10.54103/2037-3597/22025",
    "doi": "10.54103/2037-3597/22025",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -2403,6 +2699,7 @@
    "venue": "Globe A Journal of Language Culture and Communication",
    "url": "https://doi.org/10.54337/ojs.globe.v17i.8204",
    "doi": "10.54337/ojs.globe.v17i.8204",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -2419,6 +2716,9 @@
    "venue": "Journal of Pragmatics",
    "url": "https://doi.org/10.1016/j.pragma.2023.04.006",
    "doi": "10.1016/j.pragma.2023.04.006",
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
     "cites",
     "mention"
@@ -2436,6 +2736,7 @@
    "venue": "Italiano LinguaDue",
    "url": "https://doi.org/10.54103/2037-3597/20427",
    "doi": "10.54103/2037-3597/20427",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -2452,6 +2753,9 @@
    "venue": "Sociolinguistica - International Yearbook of European Sociolinguistics / Internationales Jahrbuch für europäische Soziolinguistik",
    "url": "https://doi.org/10.1515/soci-2022-0027",
    "doi": "10.1515/soci-2022-0027",
+   "cites": [
+    "Cerruti_ParlaTO_corpus_del_2020"
+   ],
    "relations": [
     "cites"
    ]
@@ -2467,6 +2771,9 @@
    "venue": "",
    "url": "https://doi.org/10.15460/repohh/sub.2024200002",
    "doi": "10.15460/repohh/sub.2024200002",
+   "cites": [
+    "Cerruti_ParlaTO_corpus_del_2020"
+   ],
    "relations": [
     "cites",
     "mention"
@@ -2483,6 +2790,9 @@
    "venue": "FrancoAngeli srl eBooks",
    "url": "https://doi.org/10.3280/oa-1005",
    "doi": "10.3280/oa-1005",
+   "cites": [
+    "Goria_Il_corpus_KIParla_2018"
+   ],
    "relations": [
     "cites",
     "mention"
@@ -2499,6 +2809,7 @@
    "venue": "Sociolinguistica - International Yearbook of European Sociolinguistics / Internationales Jahrbuch für europäische Soziolinguistik",
    "url": "https://doi.org/10.1515/soci-2022-0028",
    "doi": "10.1515/soci-2022-0028",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -2514,6 +2825,7 @@
    "venue": "HAL",
    "url": "https://hal.science/hal-04353969",
    "doi": "",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -2529,6 +2841,10 @@
    "venue": "Languages",
    "url": "https://doi.org/10.3390/languages8010082",
    "doi": "10.3390/languages8010082",
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019",
+    "Cerruti_ParlaTO_corpus_del_2020"
+   ],
    "relations": [
     "cites",
     "mention"
@@ -2546,6 +2862,7 @@
    "venue": "Studia Universitatis Babeș-Bolyai Philologia",
    "url": "https://doi.org/10.24193/subbphilo.2023.4.04",
    "doi": "10.24193/subbphilo.2023.4.04",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -2561,6 +2878,7 @@
    "venue": "Italiano digitale",
    "url": "https://doi.org/10.35948/2532-9006/2023.27956",
    "doi": "10.35948/2532-9006/2023.27956",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -2576,6 +2894,7 @@
    "venue": "Romanica Wratislaviensia",
    "url": "https://doi.org/10.19195/0557-2665.70.12",
    "doi": "10.19195/0557-2665.70.12",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -2592,6 +2911,7 @@
    "venue": "Sociolinguistica - International Yearbook of European Sociolinguistics / Internationales Jahrbuch für europäische Soziolinguistik",
    "url": "https://doi.org/10.1515/soci-2023-0004",
    "doi": "10.1515/soci-2023-0004",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -2608,6 +2928,9 @@
    "venue": "Sociolinguistica - International Yearbook of European Sociolinguistics / Internationales Jahrbuch für europäische Soziolinguistik",
    "url": "https://doi.org/10.1515/soci-2022-0023",
    "doi": "10.1515/soci-2022-0023",
+   "cites": [
+    "Cerruti_ParlaTO_corpus_del_2020"
+   ],
    "relations": [
     "cites",
     "mention"
@@ -2624,6 +2947,7 @@
    "venue": "Sociolinguistica - International Yearbook of European Sociolinguistics / Internationales Jahrbuch für europäische Soziolinguistik",
    "url": "https://doi.org/10.1515/soci-2022-0019",
    "doi": "10.1515/soci-2022-0019",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -2639,6 +2963,7 @@
    "venue": "Zeitschrift für Wortbildung / Journal of Word Formation",
    "url": "https://doi.org/10.21248/zwjw.2023.1.93",
    "doi": "10.21248/zwjw.2023.1.93",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -2654,6 +2979,7 @@
    "venue": "Italiano digitale",
    "url": "https://doi.org/10.35948/2532-9006/2023.26887",
    "doi": "10.35948/2532-9006/2023.26887",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -2672,6 +2998,7 @@
    "venue": "PLoS ONE",
    "url": "https://doi.org/10.1371/journal.pone.0270904",
    "doi": "10.1371/journal.pone.0270904",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -2687,6 +3014,7 @@
    "venue": "Italiano digitale",
    "url": "https://doi.org/10.35948/2532-9006/2022.17739",
    "doi": "10.35948/2532-9006/2022.17739",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -2705,6 +3033,7 @@
    "venue": "Pragmatics & Cognition",
    "url": "https://doi.org/10.1075/pc.00025.bee",
    "doi": "10.1075/pc.00025.bee",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -2722,6 +3051,7 @@
    "venue": "Accademia University Press eBooks",
    "url": "https://doi.org/10.4000/books.aaccademia.10839",
    "doi": "10.4000/books.aaccademia.10839",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -2741,6 +3071,7 @@
    "venue": "Language Resources and Evaluation Conference (LREC)",
    "url": "https://doi.org/10.63317/44xs7hxu4xr6",
    "doi": "10.63317/44xs7hxu4xr6",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -2756,6 +3087,7 @@
    "venue": "Incontri Rivista europea di studi italiani",
    "url": "https://doi.org/10.18352/inc12822",
    "doi": "10.18352/inc12822",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -2771,6 +3103,7 @@
    "venue": "Italiano LinguaDue",
    "url": "https://doi.org/10.54103/2037-3597/17134",
    "doi": "10.54103/2037-3597/17134",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -2787,6 +3120,9 @@
    "venue": "Pragmatics & Cognition",
    "url": "https://doi.org/10.1075/pc.21022.fed",
    "doi": "10.1075/pc.21022.fed",
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
     "cites",
     "mention"
@@ -2805,6 +3141,7 @@
    "venue": "Imprensa da Universidade de Coimbra eBooks",
    "url": "https://doi.org/10.14195/978-989-26-2386-3",
    "doi": "10.14195/978-989-26-2386-3",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -2820,6 +3157,9 @@
    "venue": "Glossa a journal of general linguistics",
    "url": "https://doi.org/10.16995/glossa.8494",
    "doi": "10.16995/glossa.8494",
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
     "cites",
     "mention"
@@ -2837,6 +3177,9 @@
    "venue": "Language Typology and Universals",
    "url": "https://doi.org/10.1515/stuf-2022-1056",
    "doi": "10.1515/stuf-2022-1056",
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
     "cites",
     "mention"
@@ -2853,6 +3196,7 @@
    "venue": "Italiano LinguaDue",
    "url": "https://doi.org/10.54103/2037-3597/18304",
    "doi": "10.54103/2037-3597/18304",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -2868,6 +3212,7 @@
    "venue": "Institutional Research Information System University of Turin (University of Turin)",
    "url": "https://hdl.handle.net/2318/1918910",
    "doi": "",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -2883,6 +3228,7 @@
    "venue": "Italiano LinguaDue",
    "url": "https://doi.org/10.54103/2037-3597/17173",
    "doi": "10.54103/2037-3597/17173",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -2898,6 +3244,9 @@
    "venue": "SHS Web of Conferences",
    "url": "https://doi.org/10.1051/shsconf/202214605002",
    "doi": "10.1051/shsconf/202214605002",
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
     "cites",
     "mention"
@@ -2915,6 +3264,9 @@
    "venue": "Cuadernos de Filología Italiana",
    "url": "https://doi.org/10.5209/cfit.79601",
    "doi": "10.5209/cfit.79601",
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
     "cites",
     "mention"
@@ -2934,6 +3286,10 @@
    "venue": "PLoS ONE",
    "url": "https://doi.org/10.1371/journal.pone.0274694",
    "doi": "10.1371/journal.pone.0274694",
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019",
+    "Cerruti_ParlaTO_corpus_del_2020"
+   ],
    "relations": [
     "cites",
     "mention"
@@ -2951,6 +3307,7 @@
    "venue": "Linguistics",
    "url": "https://doi.org/10.1515/ling-2020-0141",
    "doi": "10.1515/ling-2020-0141",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -2966,6 +3323,9 @@
    "venue": "Studies in language companion series",
    "url": "https://doi.org/10.1075/slcs.220.02mau",
    "doi": "10.1075/slcs.220.02mau",
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
     "cites"
    ]
@@ -2981,6 +3341,7 @@
    "venue": "Verba Hispanica",
    "url": "https://doi.org/10.4312/vh.29.1.213-217",
    "doi": "10.4312/vh.29.1.213-217",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -2997,6 +3358,7 @@
    "venue": "Annali di Ca’ Foscari Serie occidentale",
    "url": "https://doi.org/10.30687/annoc/2499-1562/2021/09/015",
    "doi": "10.30687/annoc/2499-1562/2021/09/015",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -3013,6 +3375,10 @@
    "venue": "Studies in language companion series",
    "url": "https://doi.org/10.1075/slcs.220.04gor",
    "doi": "10.1075/slcs.220.04gor",
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019",
+    "Goria_Il_corpus_KIParla_2018"
+   ],
    "relations": [
     "cites",
     "mention"
@@ -3030,6 +3396,9 @@
    "venue": "Speech Communication",
    "url": "https://doi.org/10.1016/j.specom.2021.03.002",
    "doi": "10.1016/j.specom.2021.03.002",
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
     "cites"
    ]
@@ -3046,6 +3415,9 @@
    "venue": "Studies in language companion series",
    "url": "https://doi.org/10.1075/slcs.220.11fio",
    "doi": "10.1075/slcs.220.11fio",
+   "cites": [
+    "Goria_Il_corpus_KIParla_2018"
+   ],
    "relations": [
     "cites",
     "mention"
@@ -3063,6 +3435,9 @@
    "venue": "Studies in language companion series",
    "url": "https://doi.org/10.1075/slcs.220.09bar",
    "doi": "10.1075/slcs.220.09bar",
+   "cites": [
+    "Goria_Il_corpus_KIParla_2018"
+   ],
    "relations": [
     "cites"
    ]
@@ -3078,6 +3453,7 @@
    "venue": "Riviste UNIMI (Università degli studi di Milano)",
    "url": "https://doi.org/10.13130/2037-3597/15013",
    "doi": "10.13130/2037-3597/15013",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -3094,6 +3470,7 @@
    "venue": "Institutional Research Information System University of Turin (University of Turin)",
    "url": "https://doi.org/10.17469/o2105sli000001",
    "doi": "10.17469/o2105sli000001",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -3110,6 +3487,9 @@
    "venue": "Studies in Language",
    "url": "https://doi.org/10.1075/sl.20013.bal",
    "doi": "10.1075/sl.20013.bal",
+   "cites": [
+    "Cerruti_ParlaTO_corpus_del_2020"
+   ],
    "relations": [
     "cites"
    ]
@@ -3125,6 +3505,7 @@
    "venue": "Studi di glottodidattica",
    "url": "https://doi.org/10.15162/1970-1861/1254",
    "doi": "10.15162/1970-1861/1254",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -3141,6 +3522,9 @@
    "venue": "Language Sciences",
    "url": "https://doi.org/10.1016/j.langsci.2020.101312",
    "doi": "10.1016/j.langsci.2020.101312",
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
     "cites"
    ]
@@ -3157,6 +3541,7 @@
    "venue": "Archivio istituzionale della ricerca (Alma Mater Studiorum Università di Bologna)",
    "url": "https://hdl.handle.net/11585/774881",
    "doi": "",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -3172,6 +3557,9 @@
    "venue": "Institutional Research Information System University of Turin (University of Turin)",
    "url": "https://doi.org/10.30687/elle/2280-6792/2019/02/001",
    "doi": "10.30687/elle/2280-6792/2019/02/001",
+   "cites": [
+    "Ballare_Il_corpus_KIParla_Tra_2019"
+   ],
    "relations": [
     "cites",
     "mention"
@@ -3191,6 +3579,7 @@
    "venue": "CEUR Workshop Proceedings",
    "url": "https://ceur-ws.org/Vol-2765/overview.pdf",
    "doi": "",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -3212,6 +3601,9 @@
    "venue": "Italian Journal of Computational Linguistics",
    "url": "https://doi.org/10.4000/ijcol.754",
    "doi": "10.4000/ijcol.754",
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
     "cites",
     "mention"
@@ -3232,6 +3624,9 @@
    "venue": "Accademia University Press eBooks",
    "url": "https://doi.org/10.4000/books.aaccademia.7743",
    "doi": "10.4000/books.aaccademia.7743",
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
     "cites",
     "mention"
@@ -3249,6 +3644,9 @@
    "venue": "Accademia University Press eBooks",
    "url": "https://doi.org/10.4000/books.aaccademia.7780",
    "doi": "10.4000/books.aaccademia.7780",
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
     "cites",
     "mention"
@@ -3268,6 +3666,7 @@
    "venue": "Italian Journal of Computational Linguistics",
    "url": "https://doi.org/10.4000/ijcol.740",
    "doi": "10.4000/ijcol.740",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -3284,6 +3683,9 @@
    "venue": "Italiano LinguaDue",
    "url": "https://doi.org/10.13130/2037-3597/13745",
    "doi": "10.13130/2037-3597/13745",
+   "cites": [
+    "Goria_Il_corpus_KIParla_2018"
+   ],
    "relations": [
     "cites",
     "mention"
@@ -3300,6 +3702,7 @@
    "venue": "Riviste UNIMI (Università degli studi di Milano)",
    "url": "https://doi.org/10.13130/2282-7447/14818",
    "doi": "10.13130/2282-7447/14818",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -3315,6 +3718,7 @@
    "venue": "Caplletra Revista Internacional de Filologia",
    "url": "https://doi.org/10.7203/caplletra.69.17267",
    "doi": "10.7203/caplletra.69.17267",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -3331,6 +3735,7 @@
    "venue": "Studies in language variation",
    "url": "https://doi.org/10.1075/silv.22.04bal",
    "doi": "10.1075/silv.22.04bal",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -3346,6 +3751,9 @@
    "venue": "Archivio istituzionale della ricerca (Alma Mater Studiorum Università di Bologna)",
    "url": "http://hdl.handle.net/11585/710867",
    "doi": "",
+   "cites": [
+    "Goria_Il_corpus_KIParla_2018"
+   ],
    "relations": [
     "cites"
    ]
@@ -3361,6 +3769,9 @@
    "venue": "Archivio istituzionale della ricerca (Alma Mater Studiorum Università di Bologna)",
    "url": "https://hdl.handle.net/11585/711832",
    "doi": "",
+   "cites": [
+    "Goria_Il_corpus_KIParla_2018"
+   ],
    "relations": [
     "cites"
    ]
@@ -3378,6 +3789,9 @@
    "venue": "Constructions and Frames",
    "url": "https://doi.org/10.1075/cf.00032.mau",
    "doi": "10.1075/cf.00032.mau",
+   "cites": [
+    "Goria_Il_corpus_KIParla_2018"
+   ],
    "relations": [
     "cites"
    ]
@@ -3394,6 +3808,9 @@
    "venue": "Institutional Research Information System University of Turin (University of Turin)",
    "url": "http://hdl.handle.net/2318/1743108",
    "doi": "",
+   "cites": [
+    "Goria_Il_corpus_KIParla_2018"
+   ],
    "relations": [
     "cites"
    ]
@@ -3409,6 +3826,9 @@
    "venue": "Language Sciences",
    "url": "https://doi.org/10.1016/j.langsci.2019.06.003",
    "doi": "10.1016/j.langsci.2019.06.003",
+   "cites": [
+    "Goria_Il_corpus_KIParla_2018"
+   ],
    "relations": [
     "cites"
    ]
@@ -3426,6 +3846,7 @@
    "venue": "Institutional Research Information System University of Turin (University of Turin)",
    "url": "http://hdl.handle.net/2318/1689780",
    "doi": "",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -3442,6 +3863,9 @@
    "venue": "AMS Acta (University of Bologna)",
    "url": "https://doi.org/10.6092/unibo/amsacta/6060",
    "doi": "10.6092/unibo/amsacta/6060",
+   "cites": [
+    "Goria_Il_corpus_KIParla_2018"
+   ],
    "relations": [
     "cites",
     "mention"
@@ -3459,6 +3883,7 @@
    "venue": "Archivio istituzionale della ricerca (Alma Mater Studiorum Università di Bologna)",
    "url": "https://doi.org/10.26346/1120-2726-117",
    "doi": "10.26346/1120-2726-117",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -3475,6 +3900,7 @@
    "venue": "Aisberg (University of Bergamo)",
    "url": "https://doi.org/10.6092/lef_38_p29",
    "doi": "10.6092/lef_38_p29",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -3490,6 +3916,7 @@
    "venue": "Institutional Research Information System University of Turin (University of Turin)",
    "url": "https://hdl.handle.net/2318/2016884",
    "doi": "",
+   "cites": [],
    "relations": [
     "mention"
    ]
@@ -3505,6 +3932,11 @@
    "venue": "AMS Degree Thesis (University of Bologna)",
    "url": "https://amslaurea.unibo.it/id/eprint/38195/",
    "doi": "",
+   "cites": [
+    "Ballare_La_creazione_del_corpus_2020",
+    "Cerruti_ParlaTO_corpus_del_2020",
+    "Goria_Il_corpus_KIParla_2018"
+   ],
    "relations": [
     "cites",
     "mention"

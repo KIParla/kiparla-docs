@@ -6,9 +6,16 @@
 Two queries, configured in data/publications.yml:
   cites    works whose reference list includes one of the seed publications
   mention  works whose indexed text contains the search word
+Each record also gets `cites`: the list of `reference` bibtex keys cited by that
+work (for building a citation graph against our reference papers).
+
 The result is written to data/publications.json, which is committed: the build is
-offline and every new or removed record shows up in the diff. No account or contact
-address is sent.
+offline and every new or removed record shows up in the diff. Manual curations in
+data/publications.json are preserved across runs:
+  - `"curated": true` on a record preserves the whole record as-is
+  - `"curated": ["field", ...]` preserves only the named fields while still
+    refreshing all other fields from OpenAlex
+No account or contact address is sent.
 """
 import datetime
 import html
@@ -26,7 +33,7 @@ import yaml
 
 DATA = Path(__file__).resolve().parent.parent / "data"
 API = "https://api.openalex.org/works"
-FIELDS = "id,display_name,publication_year,type,doi,authorships,primary_location"
+FIELDS = "id,display_name,publication_year,type,doi,authorships,primary_location,referenced_works"
 SKIP_TYPES = {"dataset", "paratext", "peer-review", "erratum", "retraction"}
 
 
@@ -61,8 +68,18 @@ def title_key(title):
     return re.sub(r"[^a-z0-9]", "", plain)
 
 
-def record(work):
+def seed_mapping(config):
+    """Map OpenAlex seed work IDs to reference bibtex keys."""
+    raw = config.get("seeds") or {}
+    if isinstance(raw, dict):
+        return {str(k): str(v) for k, v in raw.items()}
+    return {str(k): str(k) for k in raw}
+
+
+def record(work, seed_map):
     location = work.get("primary_location") or {}
+    refs = (x.rsplit("/", 1)[-1] for x in (work.get("referenced_works") or []))
+    cites = sorted({seed_map[r] for r in refs if r in seed_map})
     return {
         "id": work["id"].rsplit("/", 1)[-1],
         "title": clean(work.get("display_name")),
@@ -72,6 +89,7 @@ def record(work):
         "venue": clean((location.get("source") or {}).get("display_name")),
         "url": work.get("doi") or location.get("landing_page_url") or work["id"],
         "doi": (work.get("doi") or "").removeprefix("https://doi.org/").lower(),
+        "cites": cites,
     }
 
 
@@ -82,17 +100,19 @@ def better(record):
 
 
 def collect(config):
+    seed_map = seed_mapping(config)
     found = {}
-    queries = {"cites": "cites:" + "|".join(config["seeds"]),
+    queries = {"cites": "cites:" + "|".join(seed_map),
                "mention": f"fulltext.search:{config['search']}"}
     for relation, query in queries.items():
         for work in works(query):
-            item = found.setdefault(work["id"].rsplit("/", 1)[-1], {**record(work), "relations": []})
+            wid = work["id"].rsplit("/", 1)[-1]
+            item = found.setdefault(wid, {**record(work, seed_map), "relations": []})
             item["relations"].append(relation)
 
     excluded = {str(x).lower() for x in config.get("exclude") or []}
     own = {title_key(r["title"]) for r in config["reference"]}
-    seeds = set(config["seeds"])
+    seeds = set(seed_map)
     unique = {}
     for item in found.values():
         key = title_key(item["title"])
@@ -106,27 +126,72 @@ def collect(config):
         key = (key, author)
         if other := unique.get(key):
             relations = sorted(set(item["relations"]) | set(other["relations"]))
-            item = {**max(item, other, key=better), "relations": relations}
+            cites = sorted(set(item["cites"]) | set(other["cites"]))
+            item = {**max(item, other, key=better), "relations": relations, "cites": cites}
         unique[key] = item
     return sorted(unique.values(), key=lambda r: (-(r["year"] or 0), title_key(r["title"])))
 
 
+def apply_curated(items, existing, excluded):
+    """Preserve records (`curated: true`) or specific fields (`curated: [...]`)
+    edited manually in data/publications.json, keyed by record `id`."""
+    curated_by_id = {}
+    for old in existing:
+        if old.get("curated") and old.get("id"):
+            curated_by_id[old["id"]] = old
+
+    merged = []
+    seen_ids = set()
+    for item in items:
+        seen_ids.add(item["id"])
+        old = curated_by_id.get(item["id"])
+        if not old:
+            merged.append(item)
+            continue
+        curated = old["curated"]
+        if curated is True:
+            merged.append(old)
+        elif isinstance(curated, list):
+            updated = dict(item)
+            for field in curated:
+                if field in old:
+                    updated[field] = old[field]
+            updated["curated"] = curated
+            merged.append(updated)
+        else:
+            merged.append(item)
+
+    for old_id, old in curated_by_id.items():
+        if old_id in seen_ids:
+            continue
+        if old_id.lower() in excluded or (old.get("doi") or "").lower() in excluded:
+            continue
+        merged.append(old)
+
+    return sorted(merged, key=lambda r: (-(r.get("year") or 0), title_key(r.get("title") or "")))
+
+
 def main():
     config = yaml.safe_load((DATA / "publications.yml").read_text(encoding="utf-8"))
-    items = collect(config)
     target = DATA / "publications.json"
-    if target.exists():
-        previous = len(json.loads(target.read_text(encoding="utf-8"))["works"])
+    existing_data = json.loads(target.read_text(encoding="utf-8")) if target.exists() else None
+    excluded = {str(x).lower() for x in config.get("exclude") or []}
+    items = collect(config)
+    if existing_data:
+        items = apply_curated(items, existing_data.get("works") or [], excluded)
+        previous = len(existing_data["works"])
         # a sudden drop is more likely a problem at the source than reality
         if len(items) < 0.8 * previous and "--force" not in sys.argv:
             raise SystemExit(f"only {len(items)} works, {previous} before: not written (--force)")
-    if target.exists() and json.loads(target.read_text(encoding="utf-8"))["works"] == items:
+    if existing_data and existing_data["works"] == items:
         print(f"{len(items)} works, no change")
         return
     target.write_text(json.dumps({"updated": datetime.date.today().isoformat(), "works": items},
                                  indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     cites = sum("cites" in r["relations"] for r in items)
-    print(f"{len(items)} works: {cites} cite a reference publication, {len(items) - cites} only mention KIParla")
+    curated = sum(bool(r.get("curated")) for r in items)
+    suffix = f", {curated} curated preserved" if curated else ""
+    print(f"{len(items)} works: {cites} cite a reference publication, {len(items) - cites} only mention KIParla{suffix}")
 
 
 if __name__ == "__main__":
