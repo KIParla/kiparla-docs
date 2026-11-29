@@ -9,7 +9,7 @@ Engine as the attributes `variety`, `nonce`, and `contains_code_variation`.
 
 ## The `code_variation` column {#_the_code_variation_column}
 
-`code_variation` holds every variation feature of a token as pipe-separated `Key=Value` pairs (CoNLL-U style). None of them is in `jefferson_feats`.
+`code_variation` holds every variation feature of a token as pipe-separated `Key=Value` pairs (CoNLL-U style). None of them is in `transcription_feats`.
 
 | Feature | Meaning |
 |----|----|

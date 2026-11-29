@@ -17,29 +17,29 @@ interjections:
   cards:
     - {token: "KIPasti KPN031 395-1", highlight: {}, show: [type=linguistic]}
 interrupted:
-  summary: "`~` stays in `form`; `Interrupted=Yes` in `jefferson_feats`"
+  summary: "`~` stays in `form`; `Interrupted=Yes` in `transcription_feats`"
   cards:
-    - {token: "KIPasti KPS005 448-4", highlight: {mark: "~", form: true}, show: [jefferson_feats=Interrupted=Yes]}
+    - {token: "KIPasti KPS005 448-4", highlight: {mark: "~", form: true}, show: [transcription_feats=Interrupted=Yes]}
 intonation:
-  summary: "`Intonation=…` in `jefferson_feats`"
+  summary: "`Intonation=…` in `transcription_feats`"
   cards:
-    - {token: "ParlaBO PBB032 1336-5", highlight: {mark: ","}, show: [jefferson_feats=Intonation=WeaklyRising]}
-    - {token: "ParlaBO PBB032 1336-0", highlight: {mark: "?"}, show: [jefferson_feats=Intonation=Rising]}
-    - {token: "ParlaBZ BZA5008 159-0", highlight: {mark: "."}, show: [jefferson_feats=Intonation=Falling]}
+    - {token: "ParlaBO PBB032 1336-5", highlight: {mark: ","}, show: [transcription_feats=Intonation=WeaklyRising]}
+    - {token: "ParlaBO PBB032 1336-0", highlight: {mark: "?"}, show: [transcription_feats=Intonation=Rising]}
+    - {token: "ParlaBZ BZA5008 159-0", highlight: {mark: "."}, show: [transcription_feats=Intonation=Falling]}
 linking:
-  summary: "`ProsodicLink=Yes` in `jefferson_feats`, on the first of the two tokens"
+  summary: "`ProsodicLink=Yes` in `transcription_feats`, on the first of the two tokens"
   cards:
-    - {token: "KIPasti KPS005 571-2", highlight: {ghost: "="}, show: [jefferson_feats=ProsodicLink=Yes]}
+    - {token: "KIPasti KPS005 571-2", highlight: {ghost: "="}, show: [transcription_feats=ProsodicLink=Yes]}
 pauses:
   summary: "a row with `type` `shortpause`; `PauseAfter=Yes` on the token before it"
   cards:
-    - {token: "KIPasti KPS016 1209-0", highlight: {}, show: [type=linguistic, jefferson_feats=PauseAfter=Yes]}
+    - {token: "KIPasti KPS016 1209-0", highlight: {}, show: [type=linguistic, transcription_feats=PauseAfter=Yes]}
     - {token: "KIPasti KPS016 1209-1", highlight: {all: true}, show: [type=shortpause]}
 volume:
-  summary: "`Volume=High` or `Volume=Low` in `jefferson_feats`"
+  summary: "`Volume=High` or `Volume=Low` in `transcription_feats`"
   cards:
-    - {token: "KIPasti KPN013 730-0", highlight: {upper: true}, show: [jefferson_feats=Volume=High]}
-    - {token: "KIPasti KPN013 730-7", highlight: {mark: "°"}, show: [jefferson_feats=Volume=Low]}
+    - {token: "KIPasti KPN013 730-0", highlight: {upper: true}, show: [transcription_feats=Volume=High]}
+    - {token: "KIPasti KPN013 730-7", highlight: {mark: "°"}, show: [transcription_feats=Volume=Low]}
 pace:
   summary: "the characters involved, in the `pace` column"
   cards:
@@ -56,11 +56,11 @@ uncertain:
   cards:
     - {token: "ParlaBO PBC008 950-1", highlight: {range: ["(", ")"], column: guesses}, show: [guesses=0-2(0)]}
     - {token: "ParlaBO PBC008 950-2", highlight: {range: ["(", ")"], column: guesses}, show: [guesses=0-4(0)]}
-    - {token: "KIPasti KPN012 683-2", highlight: {all: true}, show: [type=unknown, jefferson_feats=Syllables=3]}
+    - {token: "KIPasti KPN012 683-2", highlight: {all: true}, show: [type=unknown, transcription_feats=Syllables=3]}
 reductions:
-  summary: "`Reduced=Yes` in `jefferson_feats`, or `guesses` if not recognised as a reduction"
+  summary: "`Reduced=Yes` in `transcription_feats`, or `guesses` if not recognised as a reduction"
   cards:
-    - {token: "KIP BOA3017 1153-0", highlight: {reduced: true}, show: [jefferson_feats=Reduced=Yes]}
+    - {token: "KIP BOA3017 1153-0", highlight: {reduced: true}, show: [transcription_feats=Reduced=Yes]}
     - {token: "KIP BOA3017 1153-4", highlight: {range: ["(", ")"], column: guesses}, show: [guesses=0-1(0)]}
 non-verbal:
   summary: "one token with `type` `nonverbalbehavior`"

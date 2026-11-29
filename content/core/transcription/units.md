@@ -58,15 +58,11 @@ in separate columns (see [vertical files](../format/tsv.md#columns)).
 
 An item replaced for [pseudonymisation](principles.md#pseudonymisation) stands for a word of the
 speaker, so it is a `linguistic` token and is counted as one. It begins with `@` and is marked
-`Anonymized=Yes` in the `jefferson_feats` column.
+`Anonymized=Yes` in the `transcription_feats` column.
 
 > **Work in progress.** The `@` mark is still being added in some modules. In their current releases
 > a replaced item may have neither `@` nor `Anonymized=Yes`: a search for these marks can miss
 > replaced items, and their counts in the [table below](#token-counts) can be incomplete.
-
-> **Current releases.** The `tsv/` files still give these tokens a type of their own, `anonymized`.
-> On this site they are counted as `linguistic`. To select them in a way that does not depend on the
-> type, use `Anonymized=Yes`.
 
 ### Irregular tokens {#irregular}
 

@@ -5,13 +5,13 @@ order: 3
 
 Every conversation of a module has an `.eaf` file in `eaf/`, to be opened with [ELAN](https://archive.mpi.nl/tla/elan). The `tsv/` file is the master: the `.eaf` is generated from it (`sync.py --from-vert`), and can be edited and read back (`sync.py --from-eaf`).
 
-> **Note.**
->
-> `.eaf` files generated before the layered format have one tier per speaker, named exactly as the speaker, with the unit text as its annotations (no `ref@`/`tx@`). `sync.py --from-eaf` reads both layouts, and `sync.py --from-vert` rewrites a file in the layered layout (`--layout flat` keeps the old one).
-
 ## Tiers {#_tiers}
 
-Each speaker has the same group of tiers, named `<code>@<speaker>` (Toolbox/ELAN interlinear convention). The `.eaf` files in the modules have only the tiers that are edited: `ref@`, `tx@` and, for modules with translations, `ft@`. The derived word-level tiers are written only on request (`sync.py --from-vert --words`), because they make the file 6-7 times larger and are not read back.
+(TODO: specify environment and unknown speaker tier)
+
+Each speaker has the same group of tiers, named `<code>@<speaker>` (Toolbox/ELAN interlinear convention). The `.eaf` files in the modules have only the tiers that are edited: `ref@`, `tx@` and, for modules with translations, `ft@`.
+
+The derived word-level tiers are written only on request (`sync.py --from-vert --words`), because they make the file 6-7 times larger and are not read back (TODO: I want to say that by running tools locally it's possible to build eaf files with a custom choice of tiers, for instance tokenized tiers can be built. Also check the tools).
 
 | tier | content | edit it? |
 |----|----|----|
@@ -20,15 +20,20 @@ Each speaker has the same group of tiers, named `<code>@<speaker>` (Toolbox/ELAN
 | `ft@<speaker>` | free translation of the unit (only in modules with translations) | yes |
 | `tx_ortho@<speaker>` (with `--words`) | orthographic text of the unit | no, derived |
 | `tok@<speaker>` (with `--words`) | one annotation per token (its `form`) | no, derived |
-| `nvb@<speaker>` (with `--words`) | for non-verbal tokens, pauses and unknown tokens: the token `type` (and `meta_label`) | no, derived |
+| `nvb@<speaker>` (with `--words`) | for non-verbal tokens, pauses and unknown tokens: the token `type` | no, derived | (TODO: this is yet to be implemented)
 
-With the derived tiers a file is about 6.5 times larger (for the 512 conversations of the corpus: 1.2 GB instead of 190 MB), which is why the modules keep the small version. To see the division in words in ELAN, generate the full version of one file (`python sync.py --from-vert tsv/X.vert.tsv --words`, or `vert2eaf-layered --words`) or add the tiers with the `.etf` template (`--template`).
+To see the division in words in ELAN, generate the full version of one file (`python sync.py --from-vert tsv/X.vert.tsv --words`, or `vert2eaf-layered --words`) or add the tiers with the `.etf` template (`--template`).
 
-Optional tiers (`lemma@`, `pos@`, `xpos@`, `feats@`, `dep@`, `sent_id@`) hang from `tok@`; see [`vert2eaf-layered`](https://github.com/KIParla/tools/blob/main/docs/modules/ROOT/pages/scripts.adoc#_vert2eaf_layered_tsv2eaf_layered_py). Empty tiers are not written.
+Optional tiers (`lemma@`, `pos@`, `feats@`, `dep@`, `sent_id@`) hang from `tok@`; see [`vert2eaf-layered`](https://github.com/KIParla/tools/blob/main/docs/modules/ROOT/pages/scripts.adoc#_vert2eaf_layered_tsv2eaf_layered_py). Empty tiers are not written.
 
-`tx@` is the **only** text that is read back. The orthographic and token tiers are rebuilt from it, so changing them in ELAN has no effect (and can never make the file inconsistent with the text).
+`tx@` is the **only** text that is read back. The orthographic and token tiers are rebuilt from it, so changing them in ELAN has no effect (and can never make the file inconsistent with the text). (TODO: add a link to the script description here)
+
+> **Note.**
+>
+> `.eaf` files generated before the layered format have one tier per speaker, named exactly as the speaker, with the unit text as its annotations (no `ref@`/`tx@`). `sync.py --from-eaf` reads both layouts, and `sync.py --from-vert` rewrites a file in the layered layout (`--layout flat` keeps the old one).
 
 ## Editing and syncing {#_editing_and_syncing}
+(TODO: this has to go in the contribute section. We need to say that if a new unit is added, no new ref should be filled in. This is automatically filled in by the script, right?)
 
 1.  Edit the text in `tx@<speaker>` (and the translation in `ft@<speaker>`); move the boundaries of `ref@<speaker>` if needed. A new unit is a new annotation of `ref@` with its text in `tx@`.
 
@@ -43,7 +48,7 @@ Optional tiers (`lemma@`, `pos@`, `xpos@`, `feats@`, `dep@`, `sent_id@`) hang fr
 | `tu_id` of a unit | kept. The value of `ref@` pairs each unit with its tsv rows exactly. A missing, non-numeric or duplicated value (an annotation split or copied in ELAN) gives no pairing for that unit: it is then matched by speaker, text and times. A unit added in ELAN gets a new id, never one that was used before. |
 | `token_id` of a token | kept. Tokens of a unit are aligned on their `span`; a token whose text changed keeps its id, a token that is split gets a new id for the second part, a deleted token disappears. Token ids are **not** written in the `.eaf`: they are not needed, and a second copy of the ids would be one more thing that could go out of step with the text. |
 | overlap group numbers | kept (the number in `overlaps`, e.g. `0-5(895)`). |
-| columns the `.eaf` cannot carry | kept: `lemma`, `upos`, `xpos`, `feats`, `deprel`, `meta_label` and the `Language=` labels. If the `form` of a token changes, its linguistic annotation is cleared. |
+| columns the `.eaf` cannot carry | kept: `lemma`, `upos`, `feats`, `head`, `deprel`, `sent_id`, `iu_id`, `NormForm=` in `transcription_feats`, and the `Language=` labels. If the `form` of a token changes, its linguistic annotation is cleared. |
 | `Begin=` / `End=` of a unit | kept if the unit’s time was not edited in ELAN (the pipeline adjusts times when it resolves overlaps, so its output is not compared with the old file). |
 | translations | `ft@` is read; a translation without a unit to hang from (it cannot be a child of `ref@`) stays in `translations/` as it was. |
 

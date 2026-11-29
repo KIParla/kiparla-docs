@@ -92,22 +92,24 @@ def letters(line):
     return speaker + " " + re.sub(r"[^\w]", "", re.sub(r"\(\(.*?\)\)|\(\.\)", "", text)).lower()
 
 
-# tsv2formats.py has no branch for these types: the linear files leave their tokens out
-DROPPED = {"anonymized", "warning"}
+# tsv2formats.py has no branch for this type: the linear files leave its tokens out
+DROPPED = {"warning"}
 
 
 def as_released(rows, header):
     """The enriched line the tools write for the rows of one unit (without the dropped
     tokens, and so without their separator either)."""
     col = {name: i for i, name in enumerate(header)}
+    feats_col = "transcription_feats" if "transcription_feats" in col else "jefferson_feats"
     parts = []
     for row in rows:
         if row[col["type"]] not in DROPPED:
             parts.append(row[col["span"]])
-        feats = row[col["jefferson_feats"]]
+        feats = row[col[feats_col]]
+        sa = row[col["space_after"]] if "space_after" in col else feats
         if "ProsodicLink=Yes" in feats:
             parts.append("=")
-        elif "SpaceAfter=No" not in feats:
+        elif "SpaceAfter=No" not in sa:
             parts.append(" ")
     return re.sub(r" +", " ", "".join(parts).strip())
 

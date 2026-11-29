@@ -349,7 +349,7 @@ Query examples:
 [lemma="casa"] within <conversation linguistic_annotation="sì" />
 ```
 
-To add more layers later (`xpos`, `feats`, …), extend `LINGUISTIC_ATTRS` in `tsv2vert.py` and add the matching positional `ATTRIBUTE` lines, in the same order, to every registry.
+To add more layers later (`feats`, `deprel`, `head`, `sent_id`, …), extend `LINGUISTIC_ATTRS` in `tsv2vert.py` and add the matching positional `ATTRIBUTE` lines, in the same order, to every registry.
 
 ### Pauses and non-verbal behaviour {#pauses-and-nvb}
 
@@ -393,7 +393,7 @@ In the HTML transcripts (`KIParla-artifacts`) `#`, `#_`, `#word` and `#*word` sh
 
 ### Anonymization {#anonymization}
 
-Some modules mark anonymized material (names, places, …) with a `@` prefix on the token (`@nome`). In the source `.vert.tsv` the token’s `type` column is `anonymized` and its `jefferson_feats` carries `Anonymized=Yes`; both `span` and `form` keep the `@` prefix. `tsv2vert.py` strips the `@` before writing the `word` value to the vertical (`span` keeps the original transcribed token such as `@nome.`), so `[word="nome"]` matches without the marker in NoSketch.
+Some modules mark anonymized material (names, places, …) with a `@` prefix on the token (`@nome`). In the source `.vert.tsv` the token’s `type` column is `linguistic` and its `transcription_feats` carries `Anonymized=Yes`; both `span` and `form` keep the `@` prefix. `tsv2vert.py` strips the `@` before writing the `word` value to the vertical (`span` keeps the original transcribed token such as `@nome.`), so `[word="nome"]` matches without the marker in NoSketch.
 
 ### Translations {#_translations}
 
