@@ -1,7 +1,7 @@
 ---
 title: "Pipeline: dal CSV lemmatizzato al modulo KIP"
 order: 6
-nav: false
+lang: it
 ---
 
 Questa guida descrive, passo per passo, come portare una conversazione lemmatizzata (`wip/<modulo>/<codice>.csv`) nel repository del modulo, sul branch `dev`: correzioni alla trascrizione, lemma e UPOS, file `.eaf` e lineari. Gli esempi usano KIP e `BOA1002`; i comandi si lanciano dalla cartella `lemmatization-project/`, con i repository affiancati (`../tools`, `../moduli/KIP`). Il dettaglio delle patch è in [Lemmatization patching](lemmatization-patching.md).

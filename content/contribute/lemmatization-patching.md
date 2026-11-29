@@ -1,7 +1,7 @@
 ---
 title: "Correzioni alla trascrizione originale: generare e applicare patch"
-order: 4
-nav: false
+order: 5
+lang: it
 ---
 
 Durante il lavoro di lemmatizzazione può capitare di individuare errori nella trascrizione originale (forme errate, notazione Jefferson scorretta, tokenizzazione sbagliata). Questa guida descrive il workflow per riportare tali correzioni automaticamente nel file sorgente del corpus, senza interrompere il lavoro di lemmatizzazione.

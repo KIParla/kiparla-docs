@@ -33,5 +33,6 @@ means that the module has no such field; *Not available* that the value is missi
 ## Using the corpus
 
 * [Search the corpus](search/index.md)
+* [Practical guides](guides/index.md): step-by-step tutorials and FAQs for annotators (in Italian)
 * [KIParla-collection](collection.md): all modules in a single download
 * [Publications](publications.md): research that cites or mentions KIParla

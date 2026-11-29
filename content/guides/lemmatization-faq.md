@@ -1,7 +1,6 @@
 ---
 title: "Dubbi frequenti su lemmatizzazione e PoS Tagging"
-order: 5
-nav: false
+order: 2
 lang: it
 ---
 

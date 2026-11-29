@@ -7,6 +7,7 @@ repository: https://github.com/KIParla/kiparla-docs
 core_sections: [".", metadata, transcription, annotation, format]
 menu:
   - {title: Core guidelines, url: core/index.html, section: core/}
+  - {title: Practical guides, url: guides/index.html, section: guides/}
   - {title: Modules, url: modules/index.html, section: modules/}
   - {title: Search the corpus, url: search/index.html, section: search/}
   - {title: Publications, url: publications.html, section: publications}
