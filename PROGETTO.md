@@ -167,8 +167,7 @@ convenzioni attuali.
   mezzo risultavano `Slow`, perché `<` e `>` venivano letti come un tratto lento (visto in ParlaTO
   `PTA001`, unità 378), e `serialize.py` appendeva un numero tra parentesi `(N)` anche a `pace`.
   Entrambi corretti in `tools` (`normalize.extract_pace_spans`, `data.py`, `refresh_positions.py`,
-  `serialize.py`) e rigenerati nei sette moduli su `main` (nuovi tag locali `v3.0.2`/`v2.0.2`/`v3.1.1`/`v2.0.1`,
-  in attesa di push).
+  `serialize.py`) e rigenerati nei sette moduli su `main` (`v3.0.2`/`v2.0.2`/`v3.1.1`/`v2.0.1`).
 - [ ] **Intervalli fuori dalla parola:** in alcune righe la fine di `overlaps`, `pace` o `guesses`
   supera la lunghezza di `form`. Da controllare. La pagina *Vertical (TSV) files* descrive inoltre
   alcune fini come incluse, mentre nei dati sono escluse: da correggere.
