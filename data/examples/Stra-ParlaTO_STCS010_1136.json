@@ -1,0 +1,94 @@
+{
+ "module": "Stra-ParlaTO",
+ "conversation": "STCS010",
+ "units": "1136",
+ "tag": "v2.0.0",
+ "eaf": [
+  {
+   "tu_id": "1136",
+   "speaker": "PST160",
+   "start": 1809150,
+   "end": 1810880,
+   "values": {
+    "ref": "1136",
+    "tx": "dopo $ingressava,"
+   }
+  }
+ ],
+ "eaf_xml": "<TIME_ORDER>\n    <TIME_SLOT TIME_SLOT_ID=\"ts1861\" TIME_VALUE=\"1809150\"/>\n    <TIME_SLOT TIME_SLOT_ID=\"ts1862\" TIME_VALUE=\"1810880\"/>\n</TIME_ORDER>\n<TIER LINGUISTIC_TYPE_REF=\"ref-lt\" TIER_ID=\"ref@PST160\">\n    <ANNOTATION>\n        <ALIGNABLE_ANNOTATION ANNOTATION_ID=\"a2118\" TIME_SLOT_REF1=\"ts1861\" TIME_SLOT_REF2=\"ts1862\">\n        <ANNOTATION_VALUE>1136</ANNOTATION_VALUE>\n        </ALIGNABLE_ANNOTATION>\n    </ANNOTATION>\n</TIER>\n<TIER LINGUISTIC_TYPE_REF=\"tx-sa\" TIER_ID=\"tx@PST160\" PARENT_REF=\"ref@PST160\">\n    <ANNOTATION>\n        <REF_ANNOTATION ANNOTATION_ID=\"a2119\" ANNOTATION_REF=\"a2118\">\n        <ANNOTATION_VALUE>dopo $ingressava,</ANNOTATION_VALUE>\n        </REF_ANNOTATION>\n    </ANNOTATION>\n</TIER>",
+ "tsv": [
+  [
+   "token_id",
+   "speaker",
+   "tu_id",
+   "id",
+   "span",
+   "form",
+   "lemma",
+   "upos",
+   "xpos",
+   "feats",
+   "deprel",
+   "type",
+   "meta_label",
+   "code_variation",
+   "jefferson_feats",
+   "align",
+   "prolongations",
+   "pace",
+   "guesses",
+   "overlaps"
+  ],
+  [
+   "1136-0",
+   "PST160",
+   "1136",
+   "0",
+   "dopo",
+   "dopo",
+   "_",
+   "_",
+   "_",
+   "_",
+   "_",
+   "linguistic",
+   "_",
+   "_",
+   "_",
+   "Begin=1809.15",
+   "_",
+   "_",
+   "_",
+   "_"
+  ],
+  [
+   "1136-1",
+   "PST160",
+   "1136",
+   "1",
+   "$ingressava,",
+   "ingressava",
+   "_",
+   "_",
+   "_",
+   "_",
+   "_",
+   "linguistic",
+   "_",
+   "Nonce=Yes",
+   "Intonation=WeaklyRising",
+   "End=1810.88",
+   "_",
+   "_",
+   "_",
+   "_"
+  ]
+ ],
+ "enriched": [
+  "PST160\tdopo $ingressava,"
+ ],
+ "orthographic": [
+  "PST160\tdopo $ingressava"
+ ],
+ "nosketch": "<conversation code=\"STCS010\" full_conversation=\"https://kiparla.github.io/KIParla-arti…\" type=\"conversazione-libera\" duration=\"01:12:34\" duration_range=\"60-90 min\" participants_number=\"9\" participants=\"PST160,PST161,PST162,PST163,PST164,PST165,PST166,PST072,PST211\" languages=\"italiano,other\" collection_point=\"TO\" year=\"2025\" unknown_participant=\"sì\" community=\"peruvian\" linguistic_annotation=\"no\">\n<transcription_unit begin=\"1809150\" end=\"1810880\" audio_file=\"https://search.corpuskiparla.it/corpus…\" participant_code=\"PST160\" participant_occupation=\"comm\" participant_gender=\"F\" participant_birth_region=\"peru\" participant_age_range=\"51-55\" participant_study_level=\"dip-estero\" participant_mothertongue=\"spagnolo\" participant_age_of_arrival_italy=\"46-50\" participant_years_in_italy=\"02-03\" report_url=\"https://github.com/KIParla/Stra-ParlaT…\" contains_code_variation=\"no\">\ndopo\t1136-0\n$ingressava\t1136-1\t\t\t\tsì\n</transcription_unit>\n</conversation>"
+}

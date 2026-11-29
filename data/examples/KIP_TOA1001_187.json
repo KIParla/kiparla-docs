@@ -1,0 +1,116 @@
+{
+ "module": "KIP",
+ "conversation": "TOA1001",
+ "units": "187",
+ "tag": "v3.0.1",
+ "eaf": [
+  {
+   "tu_id": "187",
+   "speaker": "TO026",
+   "start": 764855,
+   "end": 766434,
+   "values": {
+    "ref": "187",
+    "tx": "°come già dicevo,°"
+   }
+  }
+ ],
+ "eaf_xml": "<TIME_ORDER>\n    <TIME_SLOT TIME_SLOT_ID=\"ts360\" TIME_VALUE=\"764855\"/>\n    <TIME_SLOT TIME_SLOT_ID=\"ts361\" TIME_VALUE=\"766434\"/>\n</TIME_ORDER>\n<TIER LINGUISTIC_TYPE_REF=\"ref-lt\" TIER_ID=\"ref@TO026\">\n    <ANNOTATION>\n        <ALIGNABLE_ANNOTATION ANNOTATION_ID=\"a375\" TIME_SLOT_REF1=\"ts360\" TIME_SLOT_REF2=\"ts361\">\n        <ANNOTATION_VALUE>187</ANNOTATION_VALUE>\n        </ALIGNABLE_ANNOTATION>\n    </ANNOTATION>\n</TIER>\n<TIER LINGUISTIC_TYPE_REF=\"tx-sa\" TIER_ID=\"tx@TO026\" PARENT_REF=\"ref@TO026\">\n    <ANNOTATION>\n        <REF_ANNOTATION ANNOTATION_ID=\"a376\" ANNOTATION_REF=\"a375\">\n        <ANNOTATION_VALUE>°come già dicevo,°</ANNOTATION_VALUE>\n        </REF_ANNOTATION>\n    </ANNOTATION>\n</TIER>",
+ "tsv": [
+  [
+   "token_id",
+   "speaker",
+   "tu_id",
+   "id",
+   "span",
+   "form",
+   "lemma",
+   "upos",
+   "xpos",
+   "feats",
+   "deprel",
+   "type",
+   "meta_label",
+   "code_variation",
+   "jefferson_feats",
+   "align",
+   "prolongations",
+   "pace",
+   "guesses",
+   "overlaps"
+  ],
+  [
+   "187-0",
+   "TO026",
+   "187",
+   "0",
+   "°come",
+   "come",
+   "_",
+   "_",
+   "_",
+   "_",
+   "_",
+   "linguistic",
+   "_",
+   "_",
+   "Volume=Low",
+   "Begin=764.855",
+   "_",
+   "_",
+   "_",
+   "_"
+  ],
+  [
+   "187-1",
+   "TO026",
+   "187",
+   "1",
+   "già",
+   "già",
+   "_",
+   "_",
+   "_",
+   "_",
+   "_",
+   "linguistic",
+   "_",
+   "_",
+   "Volume=Low",
+   "_",
+   "_",
+   "_",
+   "_",
+   "_"
+  ],
+  [
+   "187-2",
+   "TO026",
+   "187",
+   "2",
+   "dicevo,°",
+   "dicevo",
+   "_",
+   "_",
+   "_",
+   "_",
+   "_",
+   "linguistic",
+   "_",
+   "_",
+   "Intonation=WeaklyRising|Volume=Low",
+   "End=766.434",
+   "_",
+   "_",
+   "_",
+   "_"
+  ]
+ ],
+ "enriched": [
+  "TO026\t°come già dicevo,°"
+ ],
+ "orthographic": [
+  "TO026\tcome già dicevo"
+ ],
+ "nosketch": "<conversation code=\"TOA1001\" full_conversation=\"https://kiparla.github.io/KIParla-arti…\" type=\"ricevimento\" duration=\"00:36:22\" duration_range=\"30-60 min\" participants_number=\"2\" participants=\"TO026,TO027\" year=\"2018\" collection_point=\"TO\" unknown_participant=\"sì\" linguistic_annotation=\"no\">\n<transcription_unit begin=\"764855\" end=\"766434\" audio_file=\"https://search.corpuskiparla.it/corpus…\" participant_code=\"TO026\" participant_occupation=\"intell\" participant_gender=\"M\" participant_school_region=\"piemonte\" participant_age_range=\"41-45\" report_url=\"https://github.com/KIParla/KIP/issues/…\">\ncome\t187-0\ngià\t187-1\ndicevo\t187-2\n</transcription_unit>\n</conversation>"
+}

@@ -1,0 +1,302 @@
+{
+ "name": "KIPasti",
+ "tag": "v3.0.1",
+ "date": "2026-11-27",
+ "columns": {
+  "conversations": [
+   "code",
+   "type",
+   "duration",
+   "participants-number",
+   "participants",
+   "year",
+   "collection-point",
+   "collection-region",
+   "macro-region",
+   "languages",
+   "unknown-participant"
+  ],
+  "participants": [
+   "code",
+   "occupation",
+   "gender",
+   "conversations",
+   "birth-region",
+   "age-range",
+   "study-level",
+   "L1"
+  ]
+ },
+ "conversations": 63,
+ "speakers": 145,
+ "hours": 42.8,
+ "types": {
+  "free-conversation:meal": 63
+ },
+ "balance": {
+  "type": {
+   "Free conversation": [
+    63,
+    154159,
+    411548
+   ]
+  },
+  "year": {
+   "2020–2022": [
+    59,
+    144104,
+    383500
+   ],
+   "2023 onwards": [
+    4,
+    10055,
+    28048
+   ]
+  },
+  "size": {
+   "2": [
+    15,
+    33797,
+    78008
+   ],
+   "3": [
+    27,
+    69967,
+    192673
+   ],
+   "5 or more": [
+    2,
+    3968,
+    10024
+   ],
+   "4": [
+    19,
+    46427,
+    130843
+   ]
+  },
+  "point": {
+   "Elsewhere": [
+    52,
+    127244,
+    337851
+   ],
+   "Bologna": [
+    11,
+    26915,
+    73697
+   ]
+  },
+  "macro-region": {
+   "Centre": [
+    10,
+    24619,
+    69824
+   ],
+   "North": [
+    30,
+    69931,
+    182960
+   ],
+   "South and islands": [
+    23,
+    59609,
+    158764
+   ]
+  },
+  "languages": {
+   "With dialect": [
+    50,
+    124158,
+    332849
+   ],
+   "Italian only": [
+    13,
+    30001,
+    78699
+   ]
+  },
+  "gender": {
+   "F": [
+    97,
+    90333,
+    287866
+   ],
+   "M": [
+    48,
+    38036,
+    122897
+   ],
+   "Not available": [
+    0,
+    348,
+    785
+   ]
+  },
+  "age": {
+   "Up to 25": [
+    68,
+    64834,
+    209606
+   ],
+   "41–60": [
+    34,
+    25667,
+    78781
+   ],
+   "Over 60": [
+    24,
+    19807,
+    61617
+   ],
+   "26–40": [
+    19,
+    18061,
+    60759
+   ],
+   "Not available": [
+    0,
+    348,
+    785
+   ]
+  },
+  "occupation": {
+   "Students": [
+    56,
+    54303,
+    177390
+   ],
+   "Professionals": [
+    37,
+    30460,
+    93102
+   ],
+   "Other": [
+    15,
+    12546,
+    38999
+   ],
+   "Retired": [
+    15,
+    14761,
+    47581
+   ],
+   "Not available": [
+    2,
+    2073,
+    5921
+   ],
+   "Unemployed": [
+    7,
+    5586,
+    18388
+   ],
+   "Technicians": [
+    9,
+    6377,
+    20721
+   ],
+   "Service workers": [
+    4,
+    2614,
+    9446
+   ]
+  },
+  "study": {
+   "University ongoing": [
+    50,
+    51581,
+    167942
+   ],
+   "Upper secondary diploma": [
+    31,
+    30251,
+    97198
+   ],
+   "Degree or PhD": [
+    41,
+    33822,
+    105092
+   ],
+   "Primary or middle school": [
+    21,
+    10990,
+    35395
+   ],
+   "Not available": [
+    2,
+    2073,
+    5921
+   ]
+  },
+  "birth-area": {
+   "South and islands": [
+    60,
+    53986,
+    178220
+   ],
+   "North": [
+    52,
+    44673,
+    139474
+   ],
+   "Abroad": [
+    5,
+    3623,
+    10345
+   ],
+   "Centre": [
+    28,
+    26086,
+    82724
+   ],
+   "Not available": [
+    0,
+    348,
+    785
+   ]
+  }
+ },
+ "authors": [
+  "Caterina Mauri",
+  "Silvia Ballarè",
+  "Eleonora Zucchini"
+ ],
+ "doi": "10.60760/unibo/kipasti",
+ "license": "CC-BY-NC-SA-4.0",
+ "sample": "KPC001",
+ "treebank": [],
+ "tsv_files": 63,
+ "tokens": 411548,
+ "tsv_columns": [
+  "token_id",
+  "speaker",
+  "tu_id",
+  "id",
+  "span",
+  "form",
+  "lemma",
+  "upos",
+  "xpos",
+  "feats",
+  "deprel",
+  "type",
+  "meta_label",
+  "code_variation",
+  "jefferson_feats",
+  "align",
+  "prolongations",
+  "pace",
+  "guesses",
+  "overlaps"
+ ],
+ "markers": {
+  "#": 928,
+  "#word": 5
+ },
+ "level": 1,
+ "issues": [
+  "conversations: `macro-region` has values outside the list: `nord` (30)"
+ ],
+ "changelog": "## v3.0.1 (2026-11-27)\n\n### What's Changed\n* Release 3.0.1: age range over 85 -> over85 by @ellepannitto in https://github.com/KIParla/KIPasti/pull/17\n\n\n[Full Changelog](https://github.com/KIParla/KIPasti/compare/v3.0.0...v3.0.1)\n\n## v3.0.0 (2026-10-18)\n\n### What's changed in 3.0.0\n\nMajor release: the `code_variation` column of the `tsv/` files changes format, so files read with the previous schema need updating.\n\n* *`code_variation` column (breaking)*: `ContainsVariation=Yes` is written only for units that contain a code change; ordinary tokens have `_` (the old `ContainsVariation=No` is no longer written). `Code=`, `Language=` and `Nonce=Yes` are unchanged.\n* *Character offsets after elisions*: the position of the token features `guesses`, `pace`, `volume` and `overlaps` was shifted by one character after each elision (*l'esame*); values corrected in the `tsv/` files.\n* *Empty tokens*: tokens with an empty `form` (isolated brackets, markers attached to a space or to `=`) no longer exist; the transcription was corrected where needed. Token ids of the affected units were kept stable where possible.\n* *Stray `#`*: tokens consisting of or containing a stray `#` were corrected in the transcription.\n* Units made only of a marker (`#_`), with no content, were removed from the transcription for now; they are listed in the open issues for a decision.\n* *`#word`*: the hash marker on a word (variation convention of KIPasti) is now recognised as a token feature, in addition to the unit-initial `# `.\n\n.eaf, linear files, validation page and `csv-metadata.json` regenerated.\n\n[Full Changelog](https://github.com/KIParla/KIPasti/compare/v2.1.0...v3.0.0)\n\n## v2.1.0 (2026-10-15)\n\n### What's changed in 2.1.0\n\n* EAF: new layered structure. Each speaker has the tiers `ref@<speaker>` (time-aligned transcription units, value = `tu_id`) and `tx@<speaker>` (enriched transcription, the only text read back). The derived word-level tiers are no longer in the files (they are generated on request). The files are valid against the official EAFv3.0 schema.\n* Stable ids: unit and token ids no longer change when an `.eaf` is edited and synchronized back to the `tsv/` file. Annotations that the `.eaf` cannot carry (lemma, POS, `Language=` labels) are kept.\n* Unidentified speakers: placeholders made only of question marks (`??`, `???`, ...) in order of first appearance in each conversation, each with a row in `metadata/participants.tsv`; empty `form` values are written as `_`.\n* Corrected unit texts: `((P))` is now `(.)`; stray symbols (`°`, `>`, `<`) attached to the neighbouring word, glued words and punctuation inside words fixed, \"H&M\" spelled out as \"aitch and em\", detached `eh`/`ah` attached, `ha`/`ho` typos fixed.\n* Automatic validation of the tables against the CSVW schema on every push.\n\n[Full Changelog](https://github.com/KIParla/KIPasti/compare/v2.0.0...v2.1.0)\n\n## v2.0.0 (2026-10-11)\n\n### What's changed in 2.0.0\n\n* Breaking: the `topic`, `participants-relationship` and `moderator` columns were removed from `metadata/conversations.tsv`\n* Breaking: the `variation` column of the `tsv/` files is now called `code_variation` and is a feature list holding all code_variation features of a token: `ContainsVariation=Yes|No` (unit level), `Code=Other|Unsure|Underspecified`, `Language=<ISO code>` and `Nonce=Yes`. It replaces the unit-level label (`none`/`some`/`unspecified`/`all`); `Language` and the `Variation=`/`Orthography=` features moved out of `jefferson_feats`\n* Breaking: the unit-initial `# ` / `#_ ` marker is now part of the `span` of the unit's first token, so the original transcription can be rebuilt from the `span` column\n* Breaking: the `unit` column was removed from the `tsv/` files (they now have 20 columns)\n* Normalization: spelling variants of interjections and discourse markers are standardized (e.g. `m` → `mh`, `mhm` and `mmh` → `mhmh`, `he` → `eh`, `va beh` → `vabbè`) and elision typos are corrected (e.g. `dell~` → `dell'`)\n* All files are UTF-8 (no BOM), LF line endings and Unicode NFC; `eaf/` is regenerated from `tsv/` (audio linked by relative path)\n* The 20 columns of the `tsv/` files are now fully documented, and `csv-metadata.json` and the enriched notation reference are updated\n\n[Full Changelog](https://github.com/KIParla/KIPasti/compare/v1.1.2...v2.0.0)\n\n## v1.1.2 (2025-11-28)\n\n* Patch fix: intonation annotation values corrected in `jefferson_feats`\n\n## v1.1.0 (2025-11-28)\n\n* Major fix: wrong speaker attribution in linear-jefferson and linear-orthographic\n* Minor fix: empty turns in linear-orthographic were removed\n\n## v1.0.0 (2025-10-07)\n\n* First release"
+}

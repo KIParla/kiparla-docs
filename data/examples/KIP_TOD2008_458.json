@@ -1,0 +1,94 @@
+{
+ "module": "KIP",
+ "conversation": "TOD2008",
+ "units": "458",
+ "tag": "v3.0.1",
+ "eaf": [
+  {
+   "tu_id": "458",
+   "speaker": "TO055",
+   "start": 1218464,
+   "end": 1219102,
+   "values": {
+    "ref": "458",
+    "tx": "mh=okay."
+   }
+  }
+ ],
+ "eaf_xml": "<TIME_ORDER>\n    <TIME_SLOT TIME_SLOT_ID=\"ts884\" TIME_VALUE=\"1218464\"/>\n    <TIME_SLOT TIME_SLOT_ID=\"ts885\" TIME_VALUE=\"1219102\"/>\n</TIME_ORDER>\n<TIER LINGUISTIC_TYPE_REF=\"ref-lt\" TIER_ID=\"ref@TO055\">\n    <ANNOTATION>\n        <ALIGNABLE_ANNOTATION ANNOTATION_ID=\"a917\" TIME_SLOT_REF1=\"ts884\" TIME_SLOT_REF2=\"ts885\">\n        <ANNOTATION_VALUE>458</ANNOTATION_VALUE>\n        </ALIGNABLE_ANNOTATION>\n    </ANNOTATION>\n</TIER>\n<TIER LINGUISTIC_TYPE_REF=\"tx-sa\" TIER_ID=\"tx@TO055\" PARENT_REF=\"ref@TO055\">\n    <ANNOTATION>\n        <REF_ANNOTATION ANNOTATION_ID=\"a918\" ANNOTATION_REF=\"a917\">\n        <ANNOTATION_VALUE>mh=okay.</ANNOTATION_VALUE>\n        </REF_ANNOTATION>\n    </ANNOTATION>\n</TIER>",
+ "tsv": [
+  [
+   "token_id",
+   "speaker",
+   "tu_id",
+   "id",
+   "span",
+   "form",
+   "lemma",
+   "upos",
+   "xpos",
+   "feats",
+   "deprel",
+   "type",
+   "meta_label",
+   "code_variation",
+   "jefferson_feats",
+   "align",
+   "prolongations",
+   "pace",
+   "guesses",
+   "overlaps"
+  ],
+  [
+   "458-0",
+   "TO055",
+   "458",
+   "0",
+   "mh",
+   "mh",
+   "_",
+   "_",
+   "_",
+   "_",
+   "_",
+   "linguistic",
+   "_",
+   "_",
+   "ProsodicLink=Yes",
+   "Begin=1218.464",
+   "_",
+   "_",
+   "_",
+   "_"
+  ],
+  [
+   "458-1",
+   "TO055",
+   "458",
+   "1",
+   "okay.",
+   "okay",
+   "_",
+   "_",
+   "_",
+   "_",
+   "_",
+   "linguistic",
+   "_",
+   "_",
+   "Intonation=Falling",
+   "End=1219.102",
+   "_",
+   "_",
+   "_",
+   "_"
+  ]
+ ],
+ "enriched": [
+  "TO055\tmh=okay."
+ ],
+ "orthographic": [
+  "TO055\tmh okay"
+ ],
+ "nosketch": "<conversation code=\"TOD2008\" full_conversation=\"https://kiparla.github.io/KIParla-arti…\" type=\"intervista-semistrutturata\" duration=\"00:29:54\" duration_range=\"15-30 min\" participants_number=\"2\" participants=\"TO055,TO044\" year=\"2018\" collection_point=\"TO\" unknown_participant=\"no\" linguistic_annotation=\"no\">\n<transcription_unit begin=\"1218464\" end=\"1219102\" audio_file=\"https://search.corpuskiparla.it/corpus…\" participant_code=\"TO055\" participant_occupation=\"stud\" participant_gender=\"F\" participant_school_region=\"piemonte\" participant_age_range=\"21-25\" report_url=\"https://github.com/KIParla/KIP/issues/…\">\nmh\t458-0\nokay\t458-1\n</transcription_unit>\n</conversation>"
+}

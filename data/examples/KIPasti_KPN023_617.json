@@ -1,0 +1,94 @@
+{
+ "module": "KIPasti",
+ "conversation": "KPN023",
+ "units": "617",
+ "tag": "v3.0.1",
+ "eaf": [
+  {
+   "tu_id": "617",
+   "speaker": "PKP071",
+   "start": 957810,
+   "end": 958835,
+   "values": {
+    "ref": "617",
+    "tx": "tanti ((ride))"
+   }
+  }
+ ],
+ "eaf_xml": "<TIME_ORDER>\n    <TIME_SLOT TIME_SLOT_ID=\"ts1197\" TIME_VALUE=\"957810\"/>\n    <TIME_SLOT TIME_SLOT_ID=\"ts1198\" TIME_VALUE=\"958835\"/>\n</TIME_ORDER>\n<TIER LINGUISTIC_TYPE_REF=\"ref-lt\" TIER_ID=\"ref@PKP071\">\n    <ANNOTATION>\n        <ALIGNABLE_ANNOTATION ANNOTATION_ID=\"a1235\" TIME_SLOT_REF1=\"ts1197\" TIME_SLOT_REF2=\"ts1198\">\n        <ANNOTATION_VALUE>617</ANNOTATION_VALUE>\n        </ALIGNABLE_ANNOTATION>\n    </ANNOTATION>\n</TIER>\n<TIER LINGUISTIC_TYPE_REF=\"tx-sa\" TIER_ID=\"tx@PKP071\" PARENT_REF=\"ref@PKP071\">\n    <ANNOTATION>\n        <REF_ANNOTATION ANNOTATION_ID=\"a1236\" ANNOTATION_REF=\"a1235\">\n        <ANNOTATION_VALUE>tanti ((ride))</ANNOTATION_VALUE>\n        </REF_ANNOTATION>\n    </ANNOTATION>\n</TIER>",
+ "tsv": [
+  [
+   "token_id",
+   "speaker",
+   "tu_id",
+   "id",
+   "span",
+   "form",
+   "lemma",
+   "upos",
+   "xpos",
+   "feats",
+   "deprel",
+   "type",
+   "meta_label",
+   "code_variation",
+   "jefferson_feats",
+   "align",
+   "prolongations",
+   "pace",
+   "guesses",
+   "overlaps"
+  ],
+  [
+   "617-0",
+   "PKP071",
+   "617",
+   "0",
+   "tanti",
+   "tanti",
+   "_",
+   "_",
+   "_",
+   "_",
+   "_",
+   "linguistic",
+   "_",
+   "_",
+   "_",
+   "Begin=957.81",
+   "_",
+   "_",
+   "_",
+   "_"
+  ],
+  [
+   "617-1",
+   "PKP071",
+   "617",
+   "1",
+   "((ride))",
+   "((ride))",
+   "_",
+   "_",
+   "_",
+   "_",
+   "_",
+   "nonverbalbehavior",
+   "_",
+   "_",
+   "_",
+   "End=958.835",
+   "_",
+   "_",
+   "_",
+   "_"
+  ]
+ ],
+ "enriched": [
+  "PKP071\ttanti ((ride))"
+ ],
+ "orthographic": [
+  "PKP071\ttanti"
+ ],
+ "nosketch": "<conversation code=\"KPN023\" full_conversation=\"https://kiparla.github.io/KIParla-arti…\" type=\"conversazione-libera:pasto\" duration=\"00:38:55\" duration_range=\"30-60 min\" participants_number=\"4\" participants=\"PKP070,PKP078,PKP079,PKP071\" year=\"2020\" collection_point=\"TV\" collection_region=\"veneto\" macro_region=\"nord\" languages=\"italiano,dialetto\" unknown_participant=\"sì\" linguistic_annotation=\"no\">\n<transcription_unit begin=\"957810\" end=\"958835\" audio_file=\"https://search.corpuskiparla.it/corpus…\" participant_code=\"PKP071\" participant_occupation=\"stud\" participant_gender=\"F\" participant_birth_region=\"veneto\" participant_age_range=\"21-25\" participant_study_level=\"laurea-in-corso\" participant_L1=\"italian\" report_url=\"https://github.com/KIParla/KIPasti/iss…\" contains_code_variation=\"no\">\ntanti\t617-0\n</transcription_unit>\n</conversation>"
+}

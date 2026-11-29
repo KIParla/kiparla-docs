@@ -1,0 +1,116 @@
+{
+ "module": "Stra-ParlaBO",
+ "conversation": "SBIU007",
+ "units": "594",
+ "tag": "v2.0.1",
+ "eaf": [
+  {
+   "tu_id": "594",
+   "speaker": "PSB031",
+   "start": 1111392,
+   "end": 1114229,
+   "values": {
+    "ref": "594",
+    "tx": "depende: ehm quale:"
+   }
+  }
+ ],
+ "eaf_xml": "<TIME_ORDER>\n    <TIME_SLOT TIME_SLOT_ID=\"ts1093\" TIME_VALUE=\"1111392\"/>\n    <TIME_SLOT TIME_SLOT_ID=\"ts1094\" TIME_VALUE=\"1114229\"/>\n</TIME_ORDER>\n<TIER LINGUISTIC_TYPE_REF=\"ref-lt\" TIER_ID=\"ref@PSB031\">\n    <ANNOTATION>\n        <ALIGNABLE_ANNOTATION ANNOTATION_ID=\"a1167\" TIME_SLOT_REF1=\"ts1093\" TIME_SLOT_REF2=\"ts1094\">\n        <ANNOTATION_VALUE>594</ANNOTATION_VALUE>\n        </ALIGNABLE_ANNOTATION>\n    </ANNOTATION>\n</TIER>\n<TIER LINGUISTIC_TYPE_REF=\"tx-sa\" TIER_ID=\"tx@PSB031\" PARENT_REF=\"ref@PSB031\">\n    <ANNOTATION>\n        <REF_ANNOTATION ANNOTATION_ID=\"a1168\" ANNOTATION_REF=\"a1167\">\n        <ANNOTATION_VALUE>depende: ehm quale:</ANNOTATION_VALUE>\n        </REF_ANNOTATION>\n    </ANNOTATION>\n</TIER>",
+ "tsv": [
+  [
+   "token_id",
+   "speaker",
+   "tu_id",
+   "id",
+   "span",
+   "form",
+   "lemma",
+   "upos",
+   "xpos",
+   "feats",
+   "deprel",
+   "type",
+   "meta_label",
+   "code_variation",
+   "jefferson_feats",
+   "align",
+   "prolongations",
+   "pace",
+   "guesses",
+   "overlaps"
+  ],
+  [
+   "594-0",
+   "PSB031",
+   "594",
+   "0",
+   "depende:",
+   "depende",
+   "_",
+   "_",
+   "_",
+   "_",
+   "_",
+   "linguistic",
+   "_",
+   "_",
+   "_",
+   "Begin=1111.392",
+   "6x1",
+   "_",
+   "_",
+   "_"
+  ],
+  [
+   "594-1",
+   "PSB031",
+   "594",
+   "1",
+   "ehm",
+   "ehm",
+   "_",
+   "_",
+   "_",
+   "_",
+   "_",
+   "linguistic",
+   "_",
+   "_",
+   "_",
+   "_",
+   "_",
+   "_",
+   "_",
+   "_"
+  ],
+  [
+   "594-2",
+   "PSB031",
+   "594",
+   "2",
+   "quale:",
+   "quale",
+   "_",
+   "_",
+   "_",
+   "_",
+   "_",
+   "linguistic",
+   "_",
+   "_",
+   "_",
+   "End=1114.229",
+   "4x1",
+   "_",
+   "_",
+   "_"
+  ]
+ ],
+ "enriched": [
+  "PSB031\tdepende: ehm quale:"
+ ],
+ "orthographic": [
+  "PSB031\tdepende ehm quale"
+ ],
+ "nosketch": "<conversation code=\"SBIU007\" full_conversation=\"https://kiparla.github.io/KIParla-arti…\" type=\"intervista-semistrutturata\" duration=\"00:37:19\" duration_range=\"30-60 min\" participants_number=\"3\" participants=\"PSB005,PSB030,PSB031\" languages=\"italiano,other\" collection_point=\"BO\" year=\"2025\" unknown_participant=\"sì\" community=\"ukrainian\" linguistic_annotation=\"no\">\n<transcription_unit begin=\"1111392\" end=\"1114229\" audio_file=\"https://search.corpuskiparla.it/corpus…\" participant_code=\"PSB031\" participant_occupation=\"tec\" participant_gender=\"F\" participant_birth_region=\"ucraina\" participant_age_range=\"36-40\" participant_study_level=\"laurea\" participant_mothertongue=\"ucraino\" participant_age_of_arrival_italy=\"36-40\" participant_years_in_italy=\"0-1\" report_url=\"https://github.com/KIParla/Stra-ParlaB…\" contains_code_variation=\"no\">\ndepende\t594-0\nehm\t594-1\nquale\t594-2\n</transcription_unit>\n</conversation>"
+}

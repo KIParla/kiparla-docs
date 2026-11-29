@@ -1,0 +1,94 @@
+{
+ "module": "ParlaTO",
+ "conversation": "PTB026",
+ "units": "423",
+ "tag": "v3.1.0",
+ "eaf": [
+  {
+   "tu_id": "423",
+   "speaker": "TOI118",
+   "start": 940606,
+   "end": 941606,
+   "values": {
+    "ref": "423",
+    "tx": "# aute teste"
+   }
+  }
+ ],
+ "eaf_xml": "<TIME_ORDER>\n    <TIME_SLOT TIME_SLOT_ID=\"ts823\" TIME_VALUE=\"940606\"/>\n    <TIME_SLOT TIME_SLOT_ID=\"ts824\" TIME_VALUE=\"941606\"/>\n</TIME_ORDER>\n<TIER LINGUISTIC_TYPE_REF=\"ref-lt\" TIER_ID=\"ref@TOI118\">\n    <ANNOTATION>\n        <ALIGNABLE_ANNOTATION ANNOTATION_ID=\"a847\" TIME_SLOT_REF1=\"ts823\" TIME_SLOT_REF2=\"ts824\">\n        <ANNOTATION_VALUE>423</ANNOTATION_VALUE>\n        </ALIGNABLE_ANNOTATION>\n    </ANNOTATION>\n</TIER>\n<TIER LINGUISTIC_TYPE_REF=\"tx-sa\" TIER_ID=\"tx@TOI118\" PARENT_REF=\"ref@TOI118\">\n    <ANNOTATION>\n        <REF_ANNOTATION ANNOTATION_ID=\"a848\" ANNOTATION_REF=\"a847\">\n        <ANNOTATION_VALUE># aute teste</ANNOTATION_VALUE>\n        </REF_ANNOTATION>\n    </ANNOTATION>\n</TIER>",
+ "tsv": [
+  [
+   "token_id",
+   "speaker",
+   "tu_id",
+   "id",
+   "span",
+   "form",
+   "lemma",
+   "upos",
+   "xpos",
+   "feats",
+   "deprel",
+   "type",
+   "meta_label",
+   "code_variation",
+   "jefferson_feats",
+   "align",
+   "prolongations",
+   "pace",
+   "guesses",
+   "overlaps"
+  ],
+  [
+   "423-0",
+   "TOI118",
+   "423",
+   "0",
+   "# aute",
+   "aute",
+   "_",
+   "_",
+   "_",
+   "_",
+   "_",
+   "linguistic",
+   "_",
+   "ContainsVariation=Yes|Code=Underspecified",
+   "_",
+   "Begin=940.606",
+   "_",
+   "_",
+   "_",
+   "_"
+  ],
+  [
+   "423-1",
+   "TOI118",
+   "423",
+   "1",
+   "teste",
+   "teste",
+   "_",
+   "_",
+   "_",
+   "_",
+   "_",
+   "linguistic",
+   "_",
+   "ContainsVariation=Yes|Code=Underspecified",
+   "_",
+   "End=941.606",
+   "_",
+   "_",
+   "_",
+   "_"
+  ]
+ ],
+ "enriched": [
+  "TOI118\t# aute teste"
+ ],
+ "orthographic": [
+  "TOI118\t# aute teste"
+ ],
+ "nosketch": "<conversation code=\"PTB026\" full_conversation=\"https://kiparla.github.io/KIParla-arti…\" type=\"intervista-semistrutturata\" duration=\"01:07:53\" duration_range=\"60-90 min\" participants_number=\"3\" participants=\"TOR002,TOI118,TOI119\" languages=\"italiano,dialetto\" collection_point=\"TO\" year=\"2019\" unknown_participant=\"no\" linguistic_annotation=\"no\">\n<transcription_unit begin=\"940606\" end=\"941606\" audio_file=\"https://search.corpuskiparla.it/corpus…\" participant_code=\"TOI118\" participant_occupation=\"pens\" participant_gender=\"M\" participant_birth_region=\"piemonte\" participant_age_range=\"71-75\" participant_study_level=\"med\" report_url=\"https://github.com/KIParla/ParlaTO/iss…\" contains_code_variation=\"sì\">\naute\t423-0\t\t\tnon specificato\nteste\t423-1\t\t\tnon specificato\n</transcription_unit>\n</conversation>"
+}

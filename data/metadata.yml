@@ -1,0 +1,93 @@
+# Core metadata schema: the single source for the metadata pages, the module
+# pages and the checks in scripts/sync_modules.py.
+#
+# scope: core    must be present in every module
+#        derived computed from the data (see tools/derive_metadata.py)
+#        module  used by some modules only; which ones is read from the data
+# values: closed list. A value may be qualified with ":" (estero:colombia).
+#         "N/A" is always allowed.
+
+conversations:
+  - name: code
+    scope: core
+    description: Unique identifier of the conversation.
+  - name: type
+    scope: core
+    description: Type of interaction. A module can add a subtype after a colon.
+    values: [exam, lecture, office-hours, free-conversation, semistructured-interview]
+  - name: year
+    scope: core
+    description: Year of collection (`YYYY`).
+  - name: duration
+    scope: derived
+    description: Length of the audio recording (`hh:mm:ss`).
+  - name: participants
+    scope: derived
+    description: Codes of the speakers in `tsv/<code>.vert.tsv`, separated by `;`. Placeholders of unidentified speakers and the `environment` tier are not listed.
+  - name: participants-number
+    scope: derived
+    description: Number of codes in `participants`.
+  - name: unknown-participant
+    scope: derived
+    description: "`yes` if the transcription includes at least one placeholder (`??`, `???`, ...), `no` otherwise."
+    values: ["yes", "no"]
+  - name: collection-point
+    scope: module
+    description: Two-letter code of the collection area, e.g. `BO`, `TO`.
+  - name: languages
+    scope: module
+    description: Languages spoken in the conversation, separated by `;`.
+    values: [italian, dialect, other]
+    multiple: true
+  - name: collection-region
+    scope: module
+    description: Italian region of the collection point.
+  - name: macro-region
+    scope: module
+    description: Macro-region of the collection point.
+    values: [north, centre, south]
+  - name: community
+    scope: module
+    description: Migrant community of the speakers.
+    values: [moroccan, bengali, chinese, ukrainian, romanian, peruvian]
+
+participants:
+  - name: code
+    scope: core
+    description: Unique pseudonymous identifier of the participant. Unidentified speakers are transcribed with a placeholder made only of question marks; the same placeholder in different conversations does not refer to the same person.
+  - name: gender
+    scope: core
+    description: Gender.
+    values: [F, M]
+  - name: age-range
+    scope: core
+    description: Age band.
+    values: ["11-15", "16-20", "21-25", "26-30", "31-35", "36-40", "41-45", "46-50", "51-55", "56-60", "61-65", "66-70", "71-75", "76-80", "81-85", over85]
+  - name: occupation
+    scope: core
+    description: Occupation, see [occupation labels](occupation.md).
+    values: [0-Retired, 0-Students, 0-Unemployed, 1-Managers, 2-Professionals, 3-Technicians, 4-Clerical-Workers, 5-Service-Workers, 6-Craft-Workers, 7-Plant-Operators, 8-Elementary, 9-Armed-Forces]
+  - name: study-level
+    scope: core
+    description: Level of education.
+    values: [primary-school, middle-school, liceo-diploma, technical-vocational-diploma, university-degree-ongoing, university-degree, phd, foreign-diploma]
+  - name: conversations
+    scope: derived
+    description: Codes of the conversations whose transcription includes the participant, separated by `;`.
+  - name: birth-region
+    scope: module
+    description: Region of birth, see [regions](regions.md). Not equivalent to `school-region`.
+  - name: school-region
+    scope: module
+    description: Region where the participant completed their schooling, see [regions](regions.md).
+  - name: L1
+    scope: module
+    description: First language(s), separated by `;`. `other` can be qualified with the language, e.g. `other:arabic`.
+    values: [italian, dialect, other]
+    multiple: true
+  - name: age-of-arrival-italy
+    scope: module
+    description: Age band at the time of arrival in Italy (`00-05`, `06-10`, ...).
+  - name: years-in-italy
+    scope: module
+    description: Band of years spent in Italy (`00-01`, `02-03`, ...), or `discontinuous`.

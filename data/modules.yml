@@ -1,0 +1,11 @@
+# Module registry; `summary` is shown in the module list and at the top of the hub
+# page. To add a module: add it here, create
+# content/modules/<name>/index.md, run scripts/sync_modules.py.
+modules:
+  - {name: KIP, place: Bologna and Turin, setting: University interactions, summary: "University interactions recorded in Bologna and Turin: lessons, exams, office hours, interviews and free conversations among students, involving students and professors from several Italian regions."}
+  - {name: KIPasti, place: 13 Italian regions, setting: Mealtime conversations, summary: "Conversations at mealtimes, mostly within families, recorded in thirteen Italian regions. Italian predominates, with passages in dialect in most conversations."}
+  - {name: ParlaBO, place: Bologna and province, setting: Semi-structured interviews, summary: "Semi-structured interviews about life in Bologna and its province, with speakers who differ in origin, age, education and occupation."}
+  - {name: ParlaTO, place: Turin and province, setting: Semi-structured interviews, summary: "Semi-structured interviews about life in Turin and its province, with speakers who differ in origin, age, education and occupation."}
+  - {name: ParlaBZ, place: South Tyrol, setting: Interviews and mealtime conversations, summary: "A small module from South Tyrol: semi-structured interviews, some of them linguistic biographies, and mealtime conversations."}
+  - {name: Stra-ParlaBO, place: Bologna and province, setting: Italian as a second or foreign language, summary: "Conversations and interviews with speakers of Italian as a foreign or second language in Bologna and its province, from four migrant communities; speech in other languages is partly translated into Italian."}
+  - {name: Stra-ParlaTO, place: Turin and province, setting: Italian as a second or foreign language, summary: "Conversations and interviews with speakers of Italian as a foreign or second language in Turin and its province, from three migrant communities; speech in other languages is partly translated into Italian."}

@@ -1,0 +1,247 @@
+{
+ "name": "KIP",
+ "tag": "v3.0.1",
+ "date": "2026-10-27",
+ "columns": {
+  "conversations": [
+   "code",
+   "type",
+   "duration",
+   "participants-number",
+   "participants",
+   "year",
+   "collection-point",
+   "unknown-participant"
+  ],
+  "participants": [
+   "code",
+   "occupation",
+   "gender",
+   "conversations",
+   "school-region",
+   "age-range"
+  ]
+ },
+ "conversations": 121,
+ "speakers": 185,
+ "hours": 69.4,
+ "types": {
+  "semistructured-interview": 32,
+  "free-conversation": 31,
+  "office-hours": 25,
+  "lecture": 17,
+  "exam": 16
+ },
+ "balance": {
+  "type": {
+   "Office hours": [
+    25,
+    24499,
+    59841
+   ],
+   "Free conversation": [
+    31,
+    59068,
+    144269
+   ],
+   "Exam": [
+    16,
+    22822,
+    56039
+   ],
+   "Lecture": [
+    17,
+    92712,
+    183399
+   ],
+   "Semi-structured interview": [
+    32,
+    50776,
+    139437
+   ]
+  },
+  "year": {
+   "Up to 2019": [
+    121,
+    249877,
+    582985
+   ]
+  },
+  "size": {
+   "2": [
+    75,
+    102085,
+    253072
+   ],
+   "5 or more": [
+    1,
+    514,
+    1227
+   ],
+   "3": [
+    16,
+    29913,
+    80367
+   ],
+   "4": [
+    13,
+    30437,
+    78430
+   ],
+   "1": [
+    16,
+    86928,
+    169889
+   ]
+  },
+  "point": {
+   "Bologna": [
+    70,
+    125346,
+    291082
+   ],
+   "Turin": [
+    51,
+    124531,
+    291903
+   ]
+  },
+  "gender": {
+   "F": [
+    119,
+    114690,
+    322918
+   ],
+   "M": [
+    65,
+    91699,
+    252513
+   ],
+   "Not available": [
+    1,
+    2871,
+    7554
+   ]
+  },
+  "age": {
+   "Up to 25": [
+    135,
+    99370,
+    291119
+   ],
+   "41–60": [
+    18,
+    48994,
+    130688
+   ],
+   "26–40": [
+    22,
+    34151,
+    95916
+   ],
+   "Not available": [
+    5,
+    8401,
+    22697
+   ],
+   "Over 60": [
+    5,
+    18344,
+    42565
+   ]
+  },
+  "occupation": {
+   "Students": [
+    153,
+    113789,
+    333362
+   ],
+   "Professionals": [
+    31,
+    92601,
+    242069
+   ],
+   "Not available": [
+    1,
+    2871,
+    7554
+   ]
+  },
+  "school-area": {
+   "Centre": [
+    21,
+    18713,
+    51434
+   ],
+   "North": [
+    119,
+    135516,
+    379246
+   ],
+   "Abroad": [
+    3,
+    3858,
+    10128
+   ],
+   "South and islands": [
+    37,
+    42771,
+    119480
+   ],
+   "Not available": [
+    5,
+    8401,
+    22697
+   ]
+  }
+ },
+ "authors": [
+  "Eugenio Goria",
+  "Caterina Mauri",
+  "Ballarè Silvia"
+ ],
+ "doi": "10.60760/unibo/kip",
+ "license": "CC-BY-NC-SA-4.0",
+ "sample": "BOA1001",
+ "treebank": [
+  "BOA1003",
+  "BOA1008",
+  "BOA1009",
+  "BOA3017",
+  "BOD2018",
+  "TOD1005bis"
+ ],
+ "tsv_files": 121,
+ "tokens": 582985,
+ "tsv_columns": [
+  "token_id",
+  "speaker",
+  "tu_id",
+  "id",
+  "span",
+  "form",
+  "lemma",
+  "upos",
+  "xpos",
+  "feats",
+  "deprel",
+  "type",
+  "meta_label",
+  "code_variation",
+  "jefferson_feats",
+  "align",
+  "prolongations",
+  "pace",
+  "guesses",
+  "overlaps"
+ ],
+ "markers": {},
+ "level": 0,
+ "issues": [
+  "participants: core field `study-level` is missing",
+  "participants: `occupation` has values outside the list: `_` (1)",
+  "participants: `gender` has values outside the list: `_` (1)",
+  "participants: `age-range` has values outside the list: `_` (1)"
+ ],
+ "changelog": "## v3.0.1 (2026-10-27)\n\n### What's changed in 3.0.1\n\n* *BOA1001*: transcription, spans and features of the `tsv/` file revised in the lemmatization project (orthographic corrections, token spans, prolongations, pace and overlaps); the schema is unchanged.\n\n.eaf and linear files regenerated.\n\n[Full Changelog](https://github.com/KIParla/KIP/compare/v3.0.0...v3.0.1)\n\n## v3.0.0 (2026-10-18)\n\n### What's changed in 3.0.0\n\nMajor release: the `code_variation` column of the `tsv/` files changes format, so files read with the previous schema need updating.\n\n* *`code_variation` column (breaking)*: `ContainsVariation=Yes` is written only for units that contain a code change; ordinary tokens have `_` (the old `ContainsVariation=No` is no longer written). `Code=`, `Language=` and `Nonce=Yes` are unchanged.\n* *Character offsets after elisions*: the position of the token features `guesses`, `pace`, `volume` and `overlaps` was shifted by one character after each elision (*l'esame*); values corrected in the `tsv/` files.\n* *Empty tokens*: tokens with an empty `form` (isolated brackets, markers attached to a space or to `=`) no longer exist; the transcription was corrected where needed. Token ids of the affected units were kept stable where possible.\n* *Stray `#`*: tokens consisting of or containing a stray `#` were corrected in the transcription.\n* Units made only of a marker (`#_`), with no content, were removed from the transcription for now; they are listed in the open issues for a decision.\n\n.eaf, linear files, validation page and `csv-metadata.json` regenerated.\n\n[Full Changelog](https://github.com/KIParla/KIP/compare/v2.1.1...v3.0.0)\n\n## v2.1.1 (2026-10-15)\n\n### What's changed in 2.1.1\n\n* Unintelligible tokens: 10 unintelligible tokens written `((xxx))` in the original transcription (BOD1010, TOD1005, TOD1005bis) are now `(xxx)`, with form `xxx` and type `unknown` (they were typed `nonverbalbehavior` because of the double parentheses). `.eaf` and linear files regenerated.\n\n[Full Changelog](https://github.com/KIParla/KIP/compare/v2.1.0...v2.1.1)\n\n## v2.1.0 (2026-10-15)\n\n### What's changed in 2.1.0\n\n* EAF: new layered structure. Each speaker has the tiers `ref@<speaker>` (time-aligned transcription units, value = `tu_id`) and `tx@<speaker>` (enriched transcription, the only text read back). The derived word-level tiers are no longer in the files (they are generated on request). The files are valid against the official EAFv3.0 schema.\n* Stable ids: unit and token ids no longer change when an `.eaf` is edited and synchronized back to the `tsv/` file. Annotations that the `.eaf` cannot carry (lemma, POS, `Language=` labels) are kept.\n* Unidentified speakers: placeholders made only of question marks (`??`, `???`, ...) in order of first appearance in each conversation, each with a row in `metadata/participants.tsv`; empty `form` values are written as `_`.\n* Corrected unit texts: stray symbols (`°`, `>`, `<`) attached to the neighbouring word, glued words and punctuation inside words fixed, \"H&M\" spelled out as \"aitch and em\", detached `eh`/`ah` attached.\n* Automatic validation of the tables against the CSVW schema on every push.\n\n[Full Changelog](https://github.com/KIParla/KIP/compare/v2.0.0...v2.1.0)\n\n## v2.0.0 (2026-10-11)\n\n### What's changed in 2.0.0\n\n* Breaking: the `topic`, `participants-relationship` and `moderator` columns were removed from `metadata/conversations.tsv`\n* Breaking: the `variation` column of the `tsv/` files is now called `code_variation` and is a feature list holding all code_variation features of a token: `ContainsVariation=Yes|No` (unit level), `Code=Other|Unsure|Underspecified`, `Language=<ISO code>` and `Nonce=Yes`. It replaces the unit-level label (`none`/`some`/`unspecified`/`all`); `Language` and the `Variation=`/`Orthography=` features moved out of `jefferson_feats`\n* Breaking: the unit-initial `# ` / `#_ ` marker is now part of the `span` of the unit's first token, so the original transcription can be rebuilt from the `span` column\n* Normalization: spelling variants of interjections and discourse markers are standardized (e.g. `m` → `mh`, `mhm` and `mmh` → `mhmh`, `he` → `eh`, `va beh` → `vabbè`) and elision typos are corrected (e.g. `dell~` → `dell'`)\n* All files are UTF-8 (no BOM), LF line endings and Unicode NFC; `eaf/` is regenerated from `tsv/` (audio linked by relative path)\n* The 20 columns of the `tsv/` files are now fully documented, and `csv-metadata.json` and the enriched notation reference are updated\n\n[Full Changelog](https://github.com/KIParla/KIP/compare/v1.1.1...v2.0.0)\n\n## v1.1.1 (2025-11-28)\n\n* Patch fix: intonation annotation values corrected in `jefferson_feats`\n\n## v1.1.0 (2025-11-28)\n\n* Major fix: wrong speaker attribution in linear-jefferson and linear-orthographic\n* Minor fix: empty turns in linear-orthographic were removed\n\n## v1.0.0 (2025-10-07)\n\n* First release"
+}

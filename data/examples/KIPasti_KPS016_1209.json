@@ -1,0 +1,116 @@
+{
+ "module": "KIPasti",
+ "conversation": "KPS016",
+ "units": "1209",
+ "tag": "v3.0.1",
+ "eaf": [
+  {
+   "tu_id": "1209",
+   "speaker": "PKP084",
+   "start": 1952933,
+   "end": 1953550,
+   "values": {
+    "ref": "1209",
+    "tx": "certo (.) ovvio"
+   }
+  }
+ ],
+ "eaf_xml": "<TIME_ORDER>\n    <TIME_SLOT TIME_SLOT_ID=\"ts2375\" TIME_VALUE=\"1952933\"/>\n    <TIME_SLOT TIME_SLOT_ID=\"ts2376\" TIME_VALUE=\"1953550\"/>\n</TIME_ORDER>\n<TIER LINGUISTIC_TYPE_REF=\"ref-lt\" TIER_ID=\"ref@PKP084\">\n    <ANNOTATION>\n        <ALIGNABLE_ANNOTATION ANNOTATION_ID=\"a2419\" TIME_SLOT_REF1=\"ts2375\" TIME_SLOT_REF2=\"ts2376\">\n        <ANNOTATION_VALUE>1209</ANNOTATION_VALUE>\n        </ALIGNABLE_ANNOTATION>\n    </ANNOTATION>\n</TIER>\n<TIER LINGUISTIC_TYPE_REF=\"tx-sa\" TIER_ID=\"tx@PKP084\" PARENT_REF=\"ref@PKP084\">\n    <ANNOTATION>\n        <REF_ANNOTATION ANNOTATION_ID=\"a2420\" ANNOTATION_REF=\"a2419\">\n        <ANNOTATION_VALUE>certo (.) ovvio</ANNOTATION_VALUE>\n        </REF_ANNOTATION>\n    </ANNOTATION>\n</TIER>",
+ "tsv": [
+  [
+   "token_id",
+   "speaker",
+   "tu_id",
+   "id",
+   "span",
+   "form",
+   "lemma",
+   "upos",
+   "xpos",
+   "feats",
+   "deprel",
+   "type",
+   "meta_label",
+   "code_variation",
+   "jefferson_feats",
+   "align",
+   "prolongations",
+   "pace",
+   "guesses",
+   "overlaps"
+  ],
+  [
+   "1209-0",
+   "PKP084",
+   "1209",
+   "0",
+   "certo",
+   "certo",
+   "_",
+   "_",
+   "_",
+   "_",
+   "_",
+   "linguistic",
+   "_",
+   "_",
+   "PauseAfter=Yes",
+   "Begin=1952.933",
+   "_",
+   "_",
+   "_",
+   "_"
+  ],
+  [
+   "1209-1",
+   "PKP084",
+   "1209",
+   "1",
+   "(.)",
+   "(.)",
+   "_",
+   "_",
+   "_",
+   "_",
+   "_",
+   "shortpause",
+   "_",
+   "_",
+   "_",
+   "_",
+   "_",
+   "_",
+   "_",
+   "_"
+  ],
+  [
+   "1209-2",
+   "PKP084",
+   "1209",
+   "2",
+   "ovvio",
+   "ovvio",
+   "_",
+   "_",
+   "_",
+   "_",
+   "_",
+   "linguistic",
+   "_",
+   "_",
+   "_",
+   "End=1953.55",
+   "_",
+   "_",
+   "_",
+   "_"
+  ]
+ ],
+ "enriched": [
+  "PKP084\tcerto (.) ovvio"
+ ],
+ "orthographic": [
+  "PKP084\tcerto ovvio"
+ ],
+ "nosketch": "<conversation code=\"KPS016\" full_conversation=\"https://kiparla.github.io/KIParla-arti…\" type=\"conversazione-libera:pasto\" duration=\"00:35:06\" duration_range=\"30-60 min\" participants_number=\"3\" participants=\"PKP084,PKP085,PKP083\" year=\"2022\" collection_point=\"CA\" collection_region=\"sardegna\" macro_region=\"south\" languages=\"italiano,dialetto\" unknown_participant=\"no\" linguistic_annotation=\"no\">\n<transcription_unit begin=\"1952933\" end=\"1953550\" audio_file=\"https://search.corpuskiparla.it/corpus…\" participant_code=\"PKP084\" participant_occupation=\"tec\" participant_gender=\"M\" participant_birth_region=\"sardegna\" participant_age_range=\"51-55\" participant_study_level=\"phd\" participant_L1=\"italian\" report_url=\"https://github.com/KIParla/KIPasti/iss…\" contains_code_variation=\"no\">\ncerto\t1209-0\n<pause/>\novvio\t1209-2\n</transcription_unit>\n</conversation>"
+}

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="{{ page.meta.get('lang', 'en') }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{% if site.draft %}<meta name="robots" content="noindex">
+{% endif %}<title>{% if page.path != 'index.md' %}{{ page.title }} · {% endif %}{{ site.title }} Docs</title>
+<link rel="icon" href="{{ root }}assets/logo.svg" type="image/svg+xml">
+{% if search %}<link href="{{ root }}pagefind/pagefind-ui.css" rel="stylesheet">{% endif %}
+<link rel="stylesheet" href="{{ root }}assets/style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="{{ root }}index.html"><img src="{{ root }}assets/logo.svg" alt="">{{ site.title }}<em>Docs</em></a>
+  <nav>
+    {% for item in site.menu %}<a href="{{ root }}{{ item.url }}"{% if page.url.startswith(item.section) %} aria-current="page"{% endif %}>{{ item.title }}</a>
+    {% endfor %}
+  </nav>
+  {% if search %}<div id="search"></div>{% endif %}
+  <a class="out" href="https://kiparla.it/">kiparla.it ↗</a>
+</header>
+{% set outline = page.toc|length > 1 and page.path != 'index.md' %}
+<div class="layout{% if not nav %} wide{% endif %}{% if outline %} outline{% endif %}">
+  {% if nav %}
+  <aside class="sidebar" aria-label="Section navigation"><div>
+    {% for group in nav %}
+    <p class="group">{% if group.href %}<a href="{{ group.href }}"{% if group.current %} aria-current="page"{% endif %}>{{ group.title }}</a>{% else %}{{ group.title }}{% endif %}</p>
+    {% if group.pages %}<ul>{% for p in group.pages %}<li><a href="{{ p.href }}"{% if p.current %} aria-current="page"{% endif %}>{{ p.title }}</a></li>{% endfor %}</ul>{% endif %}
+    {% endfor %}
+  </div></aside>
+  {% endif %}
+  <main data-pagefind-body>
+    {% if page.module %}<p class="crumb"><a href="{{ root }}modules/index.html">Modules</a> / <a href="{{ root }}modules/{{ page.module }}/index.html">{{ page.module }}</a></p>
+    {% elif page.path.startswith('core/') %}<p class="crumb"><a href="{{ root }}core/index.html">Core guidelines</a> · version {{ site.core_version }}</p>{% endif %}
+    {% if site.draft %}<p class="draft" data-pagefind-ignore><strong>Draft under review.</strong> This is not the official documentation yet: texts and figures may contain errors. <a href="{{ site.repository }}/issues/new">Report a problem</a>.</p>{% endif %}
+    <h1>{{ page.title }}</h1>
+    {% if banner %}<p class="banner">This page is specific to <strong>{{ page.module }}</strong> and {{ banner.verb }} the core page <a href="{{ banner.href }}">{{ banner.title }}</a>. Everything not stated here follows the core.</p>{% endif %}
+    {{ content }}
+    {% if extensions %}
+    <section class="extensions">
+      <h2 id="module-specific">In the modules</h2>
+      <ul>{% for e in extensions %}<li><strong>{{ e.module }}</strong> {{ e.verb }} this page: <a href="{{ e.href }}">{{ e.title }}</a></li>{% endfor %}</ul>
+    </section>
+    {% endif %}
+    <div class="page-foot" data-pagefind-ignore>
+      <span>{% if source %}<a href="{{ site.repository }}/edit/main/content/{{ source }}">Edit this page on GitHub</a>{% endif %}</span>
+      <span>KIParla documentation · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> · <a href="https://github.com/KIParla">GitHub</a> · <a href="https://kiparla.it/">kiparla.it</a></span>
+    </div>
+  </main>
+  {% if outline %}
+  <nav class="toc" aria-label="On this page"><div>
+    <p>On this page</p>
+    <ul>{% for id, title in page.toc %}<li><a href="#{{ id }}">{{ title }}</a></li>{% endfor %}</ul>
+  </div></nav>
+  {% endif %}
+</div>
+{% if search %}
+<script src="{{ root }}pagefind/pagefind-ui.js"></script>
+<script>new PagefindUI({ element: "#search", showSubResults: true, showImages: false });</script>
+{% endif %}
+{% if 'class="tabs"' in content or 'class="balance"' in content %}<script src="{{ root }}assets/site.js"></script>{% endif %}
+{% if 'class="filters"' in content %}<script src="{{ root }}assets/publications.js"></script>{% endif %}
+</body>
+</html>

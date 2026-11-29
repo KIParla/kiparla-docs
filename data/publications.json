@@ -1,0 +1,3617 @@
+{
+ "updated": "2026-11-29",
+ "works": [
+  {
+   "id": "W7169756398",
+   "title": "185Hatte ich eben auch schon mal gesagt: Gebrauchsmuster des Plusquamperfekts in verschiedenen Formen der computervermittelten Kommunikation",
+   "year": 2026,
+   "type": "book-chapter",
+   "authors": [
+    "Sonja Zeman"
+   ],
+   "venue": "De Gruyter eBooks",
+   "url": "https://doi.org/10.1515/9783112237007-007",
+   "doi": "10.1515/9783112237007-007",
+   "relations": [
+    "cites"
+   ]
+  },
+  {
+   "id": "W7141749618",
+   "title": "Accounting for Instrument syntactic optionality in Italian",
+   "year": 2026,
+   "type": "book-chapter",
+   "authors": [
+    "Alice Suozzi"
+   ],
+   "venue": "Linguistik aktuell",
+   "url": "https://doi.org/10.1075/la.293.c3",
+   "doi": "10.1075/la.293.c3",
+   "relations": [
+    "cites"
+   ]
+  },
+  {
+   "id": "W7224120008",
+   "title": "A interface entre a fonologia e a sintaxe: o caso da colocação pronominal em português",
+   "year": 2026,
+   "type": "book-chapter",
+   "authors": [
+    "Ana Regina Vaz Calindro"
+   ],
+   "venue": "Pimenta Cultural eBooks",
+   "url": "https://doi.org/10.31560/pimentacultural/978-85-7221-745-3.2",
+   "doi": "10.31560/pimentacultural/978-85-7221-745-3.2",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W7170392647",
+   "title": "Artificial Epanorthosis: Why large language models overuse a classical rhetorical figure, and how to mitigate it",
+   "year": 2026,
+   "type": "preprint",
+   "authors": [
+    "Federico Boggia"
+   ],
+   "venue": "arXiv",
+   "url": "https://doi.org/10.48550/arxiv.2607.21498",
+   "doi": "10.48550/arxiv.2607.21498",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W7162958503",
+   "title": "Beyond Default Masculine: Semantic Influence on English Loanword Gender in Contemporary Spoken Italian",
+   "year": 2026,
+   "type": "article",
+   "authors": [
+    "Matthew Guyton-Docherty"
+   ],
+   "venue": "International Journal of Bilingualism",
+   "url": "https://doi.org/10.1177/13670069261453018",
+   "doi": "10.1177/13670069261453018",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W7204118301",
+   "title": "CERVINO: A Large-Scale Eye-Tracking Resource of Italian Legal Texts",
+   "year": 2026,
+   "type": "conference-paper",
+   "authors": [
+    "Calogero Jerik Scozzaro",
+    "Matteo Delsanto",
+    "Sara Pasquet",
+    "Luisa Revelli",
+    "Antonio Mastropaolo",
+    "Daniele Paolo Radicioni"
+   ],
+   "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+   "url": "https://doi.org/10.18653/2026.emnlp-main.2435",
+   "doi": "10.18653/2026.emnlp-main.2435",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W7166593236",
+   "title": "Coconstructions in Spoken Data: UD Annotation Guidelines and First Results",
+   "year": 2026,
+   "type": "conference-paper",
+   "authors": [
+    "Ludovica Pannitto",
+    "Kaja Dobrovoljc",
+    "Sylvain Kahane",
+    "Elena Battaglia",
+    "Bruno Guillaume",
+    "Caterina Mauri",
+    "Eleonora Zucchini"
+   ],
+   "venue": "Language Resources and Evaluation Conference (LREC)",
+   "url": "https://doi.org/10.63317/3kcohrckgnkz",
+   "doi": "10.63317/3kcohrckgnkz",
+   "relations": [
+    "cites",
+    "mention"
+   ]
+  },
+  {
+   "id": "W7141735481",
+   "title": "Conclusions",
+   "year": 2026,
+   "type": "book-chapter",
+   "authors": [
+    "Alice Suozzi"
+   ],
+   "venue": "Linguistik aktuell",
+   "url": "https://doi.org/10.1075/la.293.conclusion",
+   "doi": "10.1075/la.293.conclusion",
+   "relations": [
+    "cites"
+   ]
+  },
+  {
+   "id": "W7128594505",
+   "title": "… cosa che si cercherà di dimostrare: Referentielle und informationsstrukturelle Beobachtungen zur apposizione grammaticalizzata vom Typ cosa che im Spiegel von Räumlichkeit und Zeitlichkeit",
+   "year": 2026,
+   "type": "article",
+   "authors": [
+    "Paul Mayr",
+    "Christine Konecny"
+   ],
+   "venue": "Linguistik Online",
+   "url": "https://doi.org/10.13092/q5nc7y29",
+   "doi": "10.13092/q5nc7y29",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W7217769440",
+   "title": "Descrivere l’italiano regionale di Torino della seconda metà del Novecento: il ruolo degli archivi orali",
+   "year": 2026,
+   "type": "book-chapter",
+   "authors": [
+    "Daniela Mereu"
+   ],
+   "venue": "Institutional Research Information System University of Turin (University of Turin)",
+   "url": "https://hdl.handle.net/2318/2149270",
+   "doi": "",
+   "relations": [
+    "cites"
+   ]
+  },
+  {
+   "id": "W7140350817",
+   "title": "Design, Creation and Evaluation of PodIT: A Corpus of Spoken Italian in the Media",
+   "year": 2026,
+   "type": "dissertation",
+   "authors": [
+    "Joanna Giacobbe"
+   ],
+   "venue": "AMS Degree Thesis (University of Bologna)",
+   "url": "https://amslaurea.unibo.it/id/eprint/38247/",
+   "doi": "",
+   "relations": [
+    "cites",
+    "mention"
+   ]
+  },
+  {
+   "id": "W7122572806",
+   "title": "Developing a learner dictionary of collocations: description and evaluation of a multi-method approach",
+   "year": 2026,
+   "type": "article",
+   "authors": [
+    "Stefania Spina",
+    "Irene Fioravanti",
+    "Fabio Zanda",
+    "Luciana Forti",
+    "Damiano Perri",
+    "Osvaldo Gervasi"
+   ],
+   "venue": "Corpus Linguistics and Linguistic Theory",
+   "url": "https://doi.org/10.1515/cllt-2025-0008",
+   "doi": "10.1515/cllt-2025-0008",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W7154889561",
+   "title": "Иллокутивные функции итальянских глаголов dire и parlare в поэтическом дискурсе и разговорной речи: корпусный анализ",
+   "year": 2026,
+   "type": "article",
+   "authors": [
+    "О. В. Соколова"
+   ],
+   "venue": "Иностранные языки в высшей школе",
+   "url": "https://doi.org/10.37724/rsu.2026.76.1.006",
+   "doi": "10.37724/rsu.2026.76.1.006",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W7141138067",
+   "title": "Epigraph",
+   "year": 2026,
+   "type": "book-chapter",
+   "authors": [
+    "Alice Suozzi"
+   ],
+   "venue": "Linguistik aktuell",
+   "url": "https://doi.org/10.1075/la.293.epi",
+   "doi": "10.1075/la.293.epi",
+   "relations": [
+    "cites"
+   ]
+  },
+  {
+   "id": "W7224122987",
+   "title": "Fenômenos morfossintáticos em perspectiva gerativista",
+   "year": 2026,
+   "type": "book",
+   "authors": [
+    "Adriana Leitão Martins",
+    "Amanda Alevato de Sant’Anna",
+    "Fernanda Costa da Silva Machado",
+    "Matheus Gomes Alves",
+    "Thais Lima Lopes"
+   ],
+   "venue": "Pimenta Cultural eBooks",
+   "url": "https://doi.org/10.31560/pimentacultural/978-85-7221-745-3",
+   "doi": "10.31560/pimentacultural/978-85-7221-745-3",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W7224088275",
+   "title": "Habilidades narrativas com enfoque em Teoria da Mente no TEA (Transtorno do Espectro Autista)",
+   "year": 2026,
+   "type": "book-chapter",
+   "authors": [
+    "Yasmin da Silva Pereira Almeida",
+    "Marina Rosa Ana Augusto"
+   ],
+   "venue": "Pimenta Cultural eBooks",
+   "url": "https://doi.org/10.31560/pimentacultural/978-85-7221-745-3.19",
+   "doi": "10.31560/pimentacultural/978-85-7221-745-3.19",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W7140112171",
+   "title": "Il modulo ParlaBZ all´interno del corpus KIParla: una collezione di parlato italiano conversazionale in Alto Adige-Südtirol",
+   "year": 2026,
+   "type": "article",
+   "authors": [
+    "Daniela Veronesi",
+    "Alex Piovan"
+   ],
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "url": "https://doi.org/10.5281/zenodo.19185361",
+   "doi": "10.5281/zenodo.19185361",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W7141202601",
+   "title": "Instruments: Semantic characterization and syntactic realization in Italian",
+   "year": 2026,
+   "type": "book-chapter",
+   "authors": [
+    "Alice Suozzi"
+   ],
+   "venue": "Linguistik aktuell",
+   "url": "https://doi.org/10.1075/la.293.c1",
+   "doi": "10.1075/la.293.c1",
+   "relations": [
+    "cites"
+   ]
+  },
+  {
+   "id": "W7162334854",
+   "title": "Introducing the First Module of the Multimedia Corpus of Spoken Kazakh Language",
+   "year": 2026,
+   "type": "article",
+   "authors": [
+    "Giorgia Troiani",
+    "Andrey Filchenko"
+   ],
+   "venue": "Journal of Open Humanities Data",
+   "url": "https://doi.org/10.5334/johd.529",
+   "doi": "10.5334/johd.529",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W7140990426",
+   "title": "Introduction",
+   "year": 2026,
+   "type": "book-chapter",
+   "authors": [
+    "Alice Suozzi"
+   ],
+   "venue": "Linguistik aktuell",
+   "url": "https://doi.org/10.1075/la.293.intro",
+   "doi": "10.1075/la.293.intro",
+   "relations": [
+    "cites"
+   ]
+  },
+  {
+   "id": "W7160072319",
+   "title": "Is Semi-Automatic Transcription Useful in Corpus Creation? Preliminary Considerations on the KIParla Corpus",
+   "year": 2026,
+   "type": "conference-paper",
+   "authors": [
+    "Martina Simonotti",
+    "Ludovica Pannitto",
+    "Eleonora Zucchini",
+    "Silvia Ballarè",
+    "Caterina Mauri"
+   ],
+   "venue": "Language Resources and Evaluation Conference (LREC)",
+   "url": "https://doi.org/10.63317/3gw6i7cbs5rc",
+   "doi": "10.63317/3gw6i7cbs5rc",
+   "relations": [
+    "cites",
+    "mention"
+   ]
+  },
+  {
+   "id": "W7171987956",
+   "title": "Italian Discourse Markers in First- and Second-Generation Migrants in Naples: The Case of Cioè",
+   "year": 2026,
+   "type": "article",
+   "authors": [
+    "Violetta Cataldo"
+   ],
+   "venue": "Languages",
+   "url": "https://doi.org/10.3390/languages11080161",
+   "doi": "10.3390/languages11080161",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W7216643159",
+   "title": "Kenji-Endo: a BabyLM @EVALITA",
+   "year": 2026,
+   "type": "conference-paper",
+   "authors": [
+    "Calogero Jerik Scozzaro",
+    "Matteo Rinaldi",
+    "Gianluca Mittone",
+    "Marco Antonio Stranisci"
+   ],
+   "venue": "Institutional Research Information System University of Turin (University of Turin)",
+   "url": "https://hdl.handle.net/2318/2160232",
+   "doi": "",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W7203566477",
+   "title": "KIParla Forest: treebank of spoken Italian based on the KIParla Corpus",
+   "year": 2026,
+   "type": "other",
+   "authors": [
+    "Ludovica Pannitto",
+    "Eleonora Zucchini",
+    "Silvia Ballarè",
+    "C Bosco",
+    "Caterina Mauri",
+    "Manuela Sanguinetti"
+   ],
+   "venue": "Archivio istituzionale della ricerca (Alma Mater Studiorum Università di Bologna)",
+   "url": "https://hdl.handle.net/11585/1076851",
+   "doi": "",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W7239797900",
+   "title": "KIPasti: a corpus of kitchen-table conversations in Italian",
+   "year": 2026,
+   "type": "article",
+   "authors": [
+    "Caterina Mauri",
+    "Silvia Ballarè",
+    "Eleonora Zucchini"
+   ],
+   "venue": "Cuadernos de Filología Italiana",
+   "url": "https://doi.org/10.5209/cfit.103777",
+   "doi": "10.5209/cfit.103777",
+   "relations": [
+    "cites",
+    "mention"
+   ]
+  },
+  {
+   "id": "W7131356647",
+   "title": "Language variety as a linguistic subsystem: typological implications",
+   "year": 2026,
+   "type": "article",
+   "authors": [
+    "Alessandro Vietti",
+    "Massimo Cerruti"
+   ],
+   "venue": "Linguistic Typology at the Crossroads",
+   "url": "https://doi.org/10.60923/issn.2785-0943/19725",
+   "doi": "10.60923/issn.2785-0943/19725",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W7204670334",
+   "title": "Mirative rejection: the pragmatics of surprise and epistemic disalignment in Italian",
+   "year": 2026,
+   "type": "preprint",
+   "authors": [
+    "Caterina Mauri",
+    "Antonia Russo"
+   ],
+   "venue": "SSRN Electronic Journal",
+   "url": "https://doi.org/10.2139/ssrn.7370056",
+   "doi": "10.2139/ssrn.7370056",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W7165619236",
+   "title": "Multilingual Past-Tense Constructions in Spanish–Italian Language Contact: A Diasystematic Construction Grammar Perspective",
+   "year": 2026,
+   "type": "article",
+   "authors": [
+    "Beatrice Bernasconi",
+    "Eugenio Goria"
+   ],
+   "venue": "Languages",
+   "url": "https://doi.org/10.3390/languages11070132",
+   "doi": "10.3390/languages11070132",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W7131351902",
+   "title": "Object encoding in spoken language data and antipassives",
+   "year": 2026,
+   "type": "article",
+   "authors": [
+    "Silvia Ballarè",
+    "Caterina Mauri",
+    "Andrea Sansò"
+   ],
+   "venue": "Linguistic Typology at the Crossroads",
+   "url": "https://doi.org/10.60923/issn.2785-0943/21768",
+   "doi": "10.60923/issn.2785-0943/21768",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W7133906053",
+   "title": "O clítico \"ne\" e alguns dos seus comportamentos",
+   "year": 2026,
+   "type": "article",
+   "authors": [
+    "Guendalina Gianfranchi"
+   ],
+   "venue": "elingUP Revista eletrónica de Linguística dos Estudantes da Universidade do Porto",
+   "url": "https://doi.org/10.21747/1647-4058/eling14_2a1",
+   "doi": "10.21747/1647-4058/eling14_2a1",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W7224080450",
+   "title": "O fenômeno da iconicidade linguística na aquisição de linguagem: o que podemos inferir para crianças com paralisia cerebral revisando a literatura?",
+   "year": 2026,
+   "type": "book-chapter",
+   "authors": [
+    "Amanda Bittencourt Cardozo",
+    "Marília Uchôa Cavalcanti Lott de Moraes Costa"
+   ],
+   "venue": "Pimenta Cultural eBooks",
+   "url": "https://doi.org/10.31560/pimentacultural/978-85-7221-745-3.15",
+   "doi": "10.31560/pimentacultural/978-85-7221-745-3.15",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W7125745345",
+   "title": "Oh Mamma Mia di Guè e Rose Villain",
+   "year": 2026,
+   "type": "article",
+   "authors": [
+    "Moira de Iaco"
+   ],
+   "venue": "Scritture migranti",
+   "url": "https://doi.org/10.6092/issn.2035-7141/23796",
+   "doi": "10.6092/issn.2035-7141/23796",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W7141275094",
+   "title": "On the argument status of Instruments",
+   "year": 2026,
+   "type": "book-chapter",
+   "authors": [
+    "Alice Suozzi"
+   ],
+   "venue": "Linguistik aktuell",
+   "url": "https://doi.org/10.1075/la.293.c2",
+   "doi": "10.1075/la.293.c2",
+   "relations": [
+    "cites"
+   ]
+  },
+  {
+   "id": "W7224106723",
+   "title": "Os valores aspectuais das perífrases gerundivas no presente do italiano",
+   "year": 2026,
+   "type": "book-chapter",
+   "authors": [
+    "Hélèna Bayer",
+    "Thais Lima Lopes",
+    "Adriana Leitão Martins"
+   ],
+   "venue": "Pimenta Cultural eBooks",
+   "url": "https://doi.org/10.31560/pimentacultural/978-85-7221-745-3.4",
+   "doi": "10.31560/pimentacultural/978-85-7221-745-3.4",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W7240026032",
+   "title": "Perplexity as a linguistic biomarker for the recognition of dementia in elderly speech transcripts",
+   "year": 2026,
+   "type": "article",
+   "authors": [
+    "Matteo Delsanto",
+    "Davide Colla",
+    "Giacomo Grandi",
+    "Chiara Di Fazio",
+    "Sara Palermo",
+    "Daniele Paolo Radicioni"
+   ],
+   "venue": "Neurocomputing",
+   "url": "https://doi.org/10.1016/j.neucom.2026.135778",
+   "doi": "10.1016/j.neucom.2026.135778",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W7141049846",
+   "title": "Prelim pages",
+   "year": 2026,
+   "type": "book-chapter",
+   "authors": [
+    "Alice Suozzi"
+   ],
+   "venue": "Linguistik aktuell",
+   "url": "https://doi.org/10.1075/la.293.prelim",
+   "doi": "10.1075/la.293.prelim",
+   "relations": [
+    "cites"
+   ]
+  },
+  {
+   "id": "W7160906321",
+   "title": "Prototype of Annatto Workflow to compile KIParla for graphANNIS",
+   "year": 2026,
+   "type": "other",
+   "authors": [
+    "Martin Klotz"
+   ],
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "url": "https://doi.org/10.5281/zenodo.20136660",
+   "doi": "10.5281/zenodo.20136660",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W7224126269",
+   "title": "Realizações morfossintáticas de modalidade obrigação e modalidade necessidade no português do Brasil: uma análise cartográfica",
+   "year": 2026,
+   "type": "book-chapter",
+   "authors": [
+    "Beatriz Pereira do Nascimento Silva",
+    "Matheus Gomes Alves",
+    "Adriana Leitão Martins"
+   ],
+   "venue": "Pimenta Cultural eBooks",
+   "url": "https://doi.org/10.31560/pimentacultural/978-85-7221-745-3.9",
+   "doi": "10.31560/pimentacultural/978-85-7221-745-3.9",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W7154699791",
+   "title": "Recensione Maria C. Lo Baido 2024. Forms and functions of meta-discourse. The case of comment clauses in present-day Italian. De Gruyter Mouton",
+   "year": 2026,
+   "type": "article",
+   "authors": [
+    "Marco Favaro"
+   ],
+   "venue": "Studia Linguistica Romanica",
+   "url": "https://doi.org/10.25364/19.2026.15.6",
+   "doi": "10.25364/19.2026.15.6",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W7141595935",
+   "title": "Refining our proposal: shadow and open prototypes, and the defaulting operation",
+   "year": 2026,
+   "type": "book-chapter",
+   "authors": [
+    "Alice Suozzi"
+   ],
+   "venue": "Linguistik aktuell",
+   "url": "https://doi.org/10.1075/la.293.c5",
+   "doi": "10.1075/la.293.c5",
+   "relations": [
+    "cites"
+   ]
+  },
+  {
+   "id": "W7224100910",
+   "title": "Restrições a advérbios em sentenças imperativas",
+   "year": 2026,
+   "type": "book-chapter",
+   "authors": [
+    "Aquiles Tescari Neto"
+   ],
+   "venue": "Pimenta Cultural eBooks",
+   "url": "https://doi.org/10.31560/pimentacultural/978-85-7221-745-3.6",
+   "doi": "10.31560/pimentacultural/978-85-7221-745-3.6",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W7165736248",
+   "title": "Reuse by Design: A Pivot-Based Architecture for the KIParla Corpus of Spoken Italian",
+   "year": 2026,
+   "type": "article",
+   "authors": [
+    "Ludovica Pannitto",
+    "Caterina Mauri"
+   ],
+   "venue": "Journal of Open Humanities Data",
+   "url": "https://doi.org/10.5334/johd.527",
+   "doi": "10.5334/johd.527",
+   "relations": [
+    "cites",
+    "mention"
+   ]
+  },
+  {
+   "id": "W7166524751",
+   "title": "Say Again? The Limits of Whisper with Conversation. A Case Study on the KIParla Corpus.",
+   "year": 2026,
+   "type": "conference-paper",
+   "authors": [
+    "Martina Simonotti",
+    "Ludovica Pannitto",
+    "Caterina Mauri",
+    "Adriano Ferraresi",
+    "Gabriele Carioli"
+   ],
+   "venue": "Language Resources and Evaluation Conference (LREC)",
+   "url": "https://doi.org/10.63317/2so5y449gb4w",
+   "doi": "10.63317/2so5y449gb4w",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W7141611909",
+   "title": "Silent Instruments: Syntax, semantics, and acquisition of the instrumental role in Italian",
+   "year": 2026,
+   "type": "book",
+   "authors": [
+    "Alice Suozzi"
+   ],
+   "venue": "Linguistik aktuell",
+   "url": "https://doi.org/10.1075/la.293",
+   "doi": "10.1075/la.293",
+   "relations": [
+    "cites"
+   ]
+  },
+  {
+   "id": "W7143444181",
+   "title": "Sociolinguistica dell'arabo: l'uso del repertorio linguistico nel contesto accademico tunisino",
+   "year": 2026,
+   "type": "dissertation",
+   "authors": [
+    "Marta SALA"
+   ],
+   "venue": "Aisberg (University of Bergamo)",
+   "url": "https://doi.org/10.13122/sala-marta_phd2026-03-20",
+   "doi": "10.13122/sala-marta_phd2026-03-20",
+   "relations": [
+    "cites",
+    "mention"
+   ]
+  },
+  {
+   "id": "W7165133142",
+   "title": "Subjunctive/indicative alternation with verba putandi in spoken Italian",
+   "year": 2026,
+   "type": "article",
+   "authors": [
+    "Silvia Ballarè",
+    "Caterina Mauri"
+   ],
+   "venue": "Folia Linguistica",
+   "url": "https://doi.org/10.1515/flin-2024-0053",
+   "doi": "10.1515/flin-2024-0053",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W7160588218",
+   "title": "Tempo, modo e perifrasi aspettuali nella comunicazione istantanea della messaggistica",
+   "year": 2026,
+   "type": "dissertation",
+   "authors": [
+    "Fabio Massimo Cesaroni"
+   ],
+   "venue": "IRIS Research product catalog (Sapienza University of Rome)",
+   "url": "https://hdl.handle.net/11573/1767136",
+   "doi": "",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W7141107501",
+   "title": "The acquisition of Instruments in Italian",
+   "year": 2026,
+   "type": "book-chapter",
+   "authors": [
+    "Alice Suozzi"
+   ],
+   "venue": "Linguistik aktuell",
+   "url": "https://doi.org/10.1075/la.293.c4",
+   "doi": "10.1075/la.293.c4",
+   "relations": [
+    "cites"
+   ]
+  },
+  {
+   "id": "W7136939080",
+   "title": "The Pathway from Taste to Epistemic Flavors: Modal Semantics of Italian mi sa",
+   "year": 2026,
+   "type": "article",
+   "authors": [
+    "Andrea Miglietta",
+    "Eva‐Maria Remberger"
+   ],
+   "venue": "Languages",
+   "url": "https://doi.org/10.3390/languages11030054",
+   "doi": "10.3390/languages11030054",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W7172119928",
+   "title": "When evaluation is not deviation: a closer look at prototypicality as an evaluative function",
+   "year": 2026,
+   "type": "article",
+   "authors": [
+    "Francesca Masini"
+   ],
+   "venue": "Archivio istituzionale della ricerca (Alma Mater Studiorum Università di Bologna)",
+   "url": "https://doi.org/10.1418/121395",
+   "doi": "10.1418/121395",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W7201975835",
+   "title": "Where evaluation meets manner: The case of italian deverbal evaluative verbs.",
+   "year": 2026,
+   "type": "article",
+   "authors": [
+    "Luisa Brucale",
+    "L. Corona",
+    "Egle Mocciaro"
+   ],
+   "venue": "Archivio Istituzionale della Ricerca - Università degli Studi dell Aquila",
+   "url": "https://doi.org/10.1418/121391",
+   "doi": "10.1418/121391",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W4406348804",
+   "title": "10 Mirativity in Romance: Speaker-oriented vs. hearer-oriented expressions of unexpectedness",
+   "year": 2025,
+   "type": "book-chapter",
+   "authors": [
+    "Sarah Dessì Schmid",
+    "Lydia Momma",
+    "Evelyn Wiesinger"
+   ],
+   "venue": "De Gruyter eBooks",
+   "url": "https://doi.org/10.1515/9783111386683-010",
+   "doi": "10.1515/9783111386683-010",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W4417329757",
+   "title": "32332 To understand in interaction: the rise of epistemic and evidential constructions based on capire in spoken Italian",
+   "year": 2025,
+   "type": "book-chapter",
+   "authors": [
+    "Caterina Mauri",
+    "Silvia Ballarè"
+   ],
+   "venue": "De Gruyter eBooks",
+   "url": "https://doi.org/10.1515/9783111516233-002",
+   "doi": "10.1515/9783111516233-002",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W4416868484",
+   "title": "339Querying spoken language data",
+   "year": 2025,
+   "type": "book-chapter",
+   "authors": [
+    "Elena Frick",
+    "Thomas Schmidt"
+   ],
+   "venue": "De Gruyter eBooks",
+   "url": "https://doi.org/10.1515/9783112208212-014",
+   "doi": "10.1515/9783112208212-014",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W4406348816",
+   "title": "7 The mirative values of Italian altro che",
+   "year": 2025,
+   "type": "book-chapter",
+   "authors": [
+    "Caterina Mauri",
+    "Antonia Russo"
+   ],
+   "venue": "De Gruyter eBooks",
+   "url": "https://doi.org/10.1515/9783111386683-007",
+   "doi": "10.1515/9783111386683-007",
+   "relations": [
+    "cites",
+    "mention"
+   ]
+  },
+  {
+   "id": "W4412807182",
+   "title": "Additive negation in Dutch, from synchrony to diachrony, cyclical and noncyclical",
+   "year": 2025,
+   "type": "book-chapter",
+   "authors": [
+    "Johan van der Auwera",
+    "Daniël Van Olmen"
+   ],
+   "venue": "Oxford University Press eBooks",
+   "url": "https://doi.org/10.1093/9780198940661.003.0002",
+   "doi": "10.1093/9780198940661.003.0002",
+   "relations": [
+    "cites"
+   ]
+  },
+  {
+   "id": "W4412807236",
+   "title": "A new look at grammaticalization versus pragmaticalization in the rise of pragmatic markers: A typology of linear and non-linear forms of evolution",
+   "year": 2025,
+   "type": "book-chapter",
+   "authors": [
+    "Maj‐Britt Mosegaard Hansen"
+   ],
+   "venue": "Oxford University Press eBooks",
+   "url": "https://doi.org/10.1093/9780198940661.003.0011",
+   "doi": "10.1093/9780198940661.003.0011",
+   "relations": [
+    "cites"
+   ]
+  },
+  {
+   "id": "W4409261362",
+   "title": "A paradigm of psych-predicates",
+   "year": 2025,
+   "type": "book-chapter",
+   "authors": [
+    "Flavio Pisciotta",
+    "Francesca Masini"
+   ],
+   "venue": "De Gruyter eBooks",
+   "url": "https://doi.org/10.1515/9783111388878-006",
+   "doi": "10.1515/9783111388878-006",
+   "relations": [
+    "cites",
+    "mention"
+   ]
+  },
+  {
+   "id": "W4407128421",
+   "title": "A Survey on Spoken Italian Datasets and Corpora",
+   "year": 2025,
+   "type": "article",
+   "authors": [
+    "Marco Giordano",
+    "Claudia Rinaldi"
+   ],
+   "venue": "IEEE Access",
+   "url": "https://doi.org/10.1109/access.2025.3538952",
+   "doi": "10.1109/access.2025.3538952",
+   "relations": [
+    "cites",
+    "mention"
+   ]
+  },
+  {
+   "id": "W4412807175",
+   "title": "A typology of cyclicity: Waves and spirals, constructions and features",
+   "year": 2025,
+   "type": "book-chapter",
+   "authors": [
+    "Giulio Scivoletto"
+   ],
+   "venue": "Oxford University Press eBooks",
+   "url": "https://doi.org/10.1093/9780198940661.003.0012",
+   "doi": "10.1093/9780198940661.003.0012",
+   "relations": [
+    "cites"
+   ]
+  },
+  {
+   "id": "W7124446550",
+   "title": "Avverbi posizionali in italiano: Deissi orientata al parlante e al territorio",
+   "year": 2025,
+   "type": "article",
+   "authors": [
+    "Giuliano Bernini"
+   ],
+   "venue": "Verbum",
+   "url": "https://doi.org/10.59533/verb.2025.26.1.2",
+   "doi": "10.59533/verb.2025.26.1.2",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W4411924638",
+   "title": "Beyond ChatGPT: AI Applications to Italian Language Varieties",
+   "year": 2025,
+   "type": "conference-paper",
+   "authors": [
+    "Francesco Bianco",
+    "Stefania Elisa Ghezzi"
+   ],
+   "venue": "Springer Proceedings in Humanities and Social Sciences",
+   "url": "https://doi.org/10.1007/978-3-031-88334-7_2",
+   "doi": "10.1007/978-3-031-88334-7_2",
+   "relations": [
+    "cites"
+   ]
+  },
+  {
+   "id": "W4412807245",
+   "title": "Bidirectional cycles of indirectness in Mandarin",
+   "year": 2025,
+   "type": "book-chapter",
+   "authors": [
+    "Yueh Hsin Kuo"
+   ],
+   "venue": "Oxford University Press eBooks",
+   "url": "https://doi.org/10.1093/9780198940661.003.0008",
+   "doi": "10.1093/9780198940661.003.0008",
+   "relations": [
+    "cites"
+   ]
+  },
+  {
+   "id": "W4416105400",
+   "title": "Book review of Marco Favaro (2023) \"Modal particles in Italian. Adverbs of illocutionary modification and sociolinguistic variation\"",
+   "year": 2025,
+   "type": "book-review",
+   "authors": [
+    "Fabio Del Prete"
+   ],
+   "venue": "HAL",
+   "url": "https://hal.science/hal-05272890",
+   "doi": "",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W7120652793",
+   "title": "Building It-tok: An Italian TikTok Corpus",
+   "year": 2025,
+   "type": "conference-paper",
+   "authors": [
+    "Luisa Troncone"
+   ],
+   "venue": "CEUR Workshop Proceedings",
+   "url": "https://ceur-ws.org/Vol-4112/106_main_long.pdf",
+   "doi": "",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W4412807232",
+   "title": "Clines and cycles of meaning change",
+   "year": 2025,
+   "type": "book-chapter",
+   "authors": [
+    "Ruti Bardenstein"
+   ],
+   "venue": "Oxford University Press eBooks",
+   "url": "https://doi.org/10.1093/9780198940661.003.0013",
+   "doi": "10.1093/9780198940661.003.0013",
+   "relations": [
+    "cites"
+   ]
+  },
+  {
+   "id": "W4412807159",
+   "title": "Conflicting mechanisms in cycles of similative demonstrative reinforcement",
+   "year": 2025,
+   "type": "book-chapter",
+   "authors": [
+    "Urd Vindenes"
+   ],
+   "venue": "Oxford University Press eBooks",
+   "url": "https://doi.org/10.1093/9780198940661.003.0004",
+   "doi": "10.1093/9780198940661.003.0004",
+   "relations": [
+    "cites"
+   ]
+  },
+  {
+   "id": "W4412807263",
+   "title": "Cyclic Change in Grammar and Discourse",
+   "year": 2025,
+   "type": "book",
+   "authors": [
+    "Maj‐Britt Mosegaard Hansen",
+    "Waltereit, Richard"
+   ],
+   "venue": "",
+   "url": "https://doi.org/10.1093/9780198940661.001.0001",
+   "doi": "10.1093/9780198940661.001.0001",
+   "relations": [
+    "cites"
+   ]
+  },
+  {
+   "id": "W4412807178",
+   "title": "Cyclic change in grammar and discourse: An introduction",
+   "year": 2025,
+   "type": "book-chapter",
+   "authors": [
+    "Maj‐Britt Mosegaard Hansen",
+    "Richard Waltereit"
+   ],
+   "venue": "Oxford University Press eBooks",
+   "url": "https://doi.org/10.1093/9780198940661.003.0001",
+   "doi": "10.1093/9780198940661.003.0001",
+   "relations": [
+    "cites"
+   ]
+  },
+  {
+   "id": "W7217881455",
+   "title": "Dalla letteratura ergodica alla letteratura elettronica: tra aleatorietà, cointrainte e intelligenza artificiale nell'opera di Edoardo Sanguineti e di Nanni Balestrini",
+   "year": 2025,
+   "type": "conference-paper",
+   "authors": [
+    "Valentina Corosaniti"
+   ],
+   "venue": "Institutional Research Information System University of Turin (University of Turin)",
+   "url": "https://hdl.handle.net/2318/2101410",
+   "doi": "",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W7122477090",
+   "title": "Developing metalinguistic awareness in plurilingual classes at primary schools in Italy",
+   "year": 2025,
+   "type": "article",
+   "authors": [
+    "Cecilia Andorno",
+    "Cecilia Varcasia"
+   ],
+   "venue": "Language Awareness",
+   "url": "https://doi.org/10.1080/09658416.2025.2611883",
+   "doi": "10.1080/09658416.2025.2611883",
+   "relations": [
+    "cites"
+   ]
+  },
+  {
+   "id": "W4417527479",
+   "title": "DIDATTICA DELLA COESIONE TESTUALE E DISCORSIVA ATTRAVERSO IL DIA (DIZIONARIO DELL’ITALIANO ACCADEMICO)",
+   "year": 2025,
+   "type": "article",
+   "authors": [
+    "Massimo Prada"
+   ],
+   "venue": "Italiano LinguaDue",
+   "url": "https://doi.org/10.54103/2037-3597/30548",
+   "doi": "10.54103/2037-3597/30548",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W4411260740",
+   "title": "Dimmi un po’ – Zur Bedeutungsstruktur von un po’ als Modalpartikel im Italienischen",
+   "year": 2025,
+   "type": "article",
+   "authors": [
+    "Verena Thaler",
+    "Paul Mayr"
+   ],
+   "venue": "Zeitschrift für romanische Philologie (ZrP)",
+   "url": "https://doi.org/10.1515/zrp-2025-0024",
+   "doi": "10.1515/zrp-2025-0024",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W7152384441",
+   "title": "Evidentialité et interaction en italien",
+   "year": 2025,
+   "type": "dissertation",
+   "authors": [
+    "Elena Battaglia"
+   ],
+   "venue": "theses.fr (ABES)",
+   "url": "https://doi.org/10.70675/477fbbf4z694fz41fez89eez1e19f0d167f7",
+   "doi": "10.70675/477fbbf4z694fz41fez89eez1e19f0d167f7",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W4417329780",
+   "title": "Expanding the Boundaries of Epistemicity: Epistemic Modality, Evidentiality, and Beyond",
+   "year": 2025,
+   "type": "book",
+   "authors": [
+    "Karolina Grzech",
+    "Henrik Bergqvist",
+    "de Gruyter Mouton"
+   ],
+   "venue": "De Gruyter eBooks",
+   "url": "https://doi.org/10.1515/9783111516233",
+   "doi": "10.1515/9783111516233",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W4406348769",
+   "title": "Expressing Surprise at the Crossroads: Mirativity, Exclamativity and Cooptation in Romance Languages",
+   "year": 2025,
+   "type": "book",
+   "authors": [
+    "Susana Rodriguez Rosique",
+    "Universidad de Alicante"
+   ],
+   "venue": "De Gruyter eBooks",
+   "url": "https://doi.org/10.1515/9783111386683",
+   "doi": "10.1515/9783111386683",
+   "relations": [
+    "cites",
+    "mention"
+   ]
+  },
+  {
+   "id": "W7116970762",
+   "title": "Focus Groups for Investigating Discourse Markers: A Case Study of Czech and Slovak Learners of L2 Italian",
+   "year": 2025,
+   "type": "article",
+   "authors": [
+    "Kristýna Lorenzová"
+   ],
+   "venue": "Roczniki Humanistyczne",
+   "url": "https://doi.org/10.18290/rh257311.5s",
+   "doi": "10.18290/rh257311.5s",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W4411877686",
+   "title": "From intersubjective to textual through monologization: A case study from Italian",
+   "year": 2025,
+   "type": "book-chapter",
+   "authors": [
+    "Andrea Sansò"
+   ],
+   "venue": "Pragmatics & beyond. New series",
+   "url": "https://doi.org/10.1075/pbns.353.08san",
+   "doi": "10.1075/pbns.353.08san",
+   "relations": [
+    "cites"
+   ]
+  },
+  {
+   "id": "W4411515970",
+   "title": "FROM PEC TO PEC24: A NEW REFERENCE CORPUS FOR ITALIAN",
+   "year": 2025,
+   "type": "article",
+   "authors": [
+    "Stefania Spina",
+    "Fabio Zanda",
+    "Irene Fioravanti"
+   ],
+   "venue": "Italiano LinguaDue",
+   "url": "https://doi.org/10.54103/2037-3597/29101",
+   "doi": "10.54103/2037-3597/29101",
+   "relations": [
+    "cites",
+    "mention"
+   ]
+  },
+  {
+   "id": "W4417527332",
+   "title": "GRAMMATICA E NORMA L’ALTERNANZA MODALE IN ELABORATI SCRITTI DI STUDENTI ITALIANI E TICINESI",
+   "year": 2025,
+   "type": "article",
+   "authors": [
+    "Silvia Ballarè",
+    "Eleonora Zucchini"
+   ],
+   "venue": "Italiano LinguaDue",
+   "url": "https://doi.org/10.54103/2037-3597/30462",
+   "doi": "10.54103/2037-3597/30462",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W4413830697",
+   "title": "Il corpus KIParla. Una risorsa per la didattica dell’oralità",
+   "year": 2025,
+   "type": "article",
+   "authors": [
+    "Silvia Ballarè",
+    "Claudia Borghetti",
+    "Paolo Antonio Della Putta",
+    "Caterina Mauri",
+    "Eleonora Zucchini"
+   ],
+   "venue": "EL LE",
+   "url": "https://doi.org/10.30687/elle/2280-6792/2025/02/004",
+   "doi": "10.30687/elle/2280-6792/2025/02/004",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W4406033981",
+   "title": "IL PROGETTO PRIN 2022 PNRR “DIZIONARIO DELL’ITALIANO ACCADEMICO: FORME E FUNZIONI TESTUALI” (DIA): PRIME ACQUISIZIONI E PROSPETTIVE",
+   "year": 2025,
+   "type": "article",
+   "authors": [
+    "Davide Mastrantonio",
+    "Abdelmagid Basyouny Sakr",
+    "Michela Dota",
+    "Serena Nardella"
+   ],
+   "venue": "Italiano LinguaDue",
+   "url": "https://doi.org/10.54103/2037-3597/27866",
+   "doi": "10.54103/2037-3597/27866",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W4411516022",
+   "title": "INTENSIFIERS IN ITALIAN IN TRANSIT: TRACING BIOGRAPHICAL EXPERIENCES THROUGH LANGUAGE PRACTICES",
+   "year": 2025,
+   "type": "article",
+   "authors": [
+    "Marta Lupica Spagnolo"
+   ],
+   "venue": "Italiano LinguaDue",
+   "url": "https://doi.org/10.54103/2037-3597/29076",
+   "doi": "10.54103/2037-3597/29076",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W4411317772",
+   "title": "Iscriversi a, iscriversi in: come si entra all’università?",
+   "year": 2025,
+   "type": "article",
+   "authors": [
+    "Giovanni Urraci"
+   ],
+   "venue": "Italiano digitale",
+   "url": "https://doi.org/10.35948/2532-9006/2025.37460",
+   "doi": "10.35948/2532-9006/2025.37460",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W7105986689",
+   "title": "Le espansioni semantiche dell'indefinito locativo in messinese",
+   "year": 2025,
+   "type": "article",
+   "authors": [
+    "Stopo, Giorgio"
+   ],
+   "venue": "L'Idomeneo",
+   "url": "https://doi.org/10.1285/i20380313v39p115",
+   "doi": "10.1285/i20380313v39p115",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W4414754507",
+   "title": "Les verbes d’indication du point de vue du locuteur. Étude contrastive français-italien dans une approche de linguistique de corpus",
+   "year": 2025,
+   "type": "dissertation",
+   "authors": [
+    "Linda Sanvido"
+   ],
+   "venue": "",
+   "url": "https://doi.org/10.35662/unine-thesis-3200",
+   "doi": "10.35662/unine-thesis-3200",
+   "relations": [
+    "cites",
+    "mention"
+   ]
+  },
+  {
+   "id": "W4409240848",
+   "title": "Light verbs: Synchronic and diachronic studies",
+   "year": 2025,
+   "type": "book",
+   "authors": [
+    "Riccio, Anna",
+    "Helfer-Fleischhauer, Jens",
+    "düsseldorf university press GmbH"
+   ],
+   "venue": "De Gruyter eBooks",
+   "url": "https://doi.org/10.1515/9783111388878",
+   "doi": "10.1515/9783111388878",
+   "relations": [
+    "cites"
+   ]
+  },
+  {
+   "id": "W7225035527",
+   "title": "Linguistic variation in primary EU legal texts: Evidence from (null) subjects in the Italian Constitution and the Italian version of the Treaty of the European Union",
+   "year": 2025,
+   "type": "article",
+   "authors": [
+    "Katrin Schmitz"
+   ],
+   "venue": "ZERL - Zeitschrift für Europäische Rechtslinguistik",
+   "url": "https://doi.org/10.18716/ojs/zerl.2025/12842",
+   "doi": "10.18716/ojs/zerl.2025/12842",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W7112978553",
+   "title": "L’italiano in Alto Adige: lingua di minoranza e maggioranza, tra “disagio” e contatto linguistico",
+   "year": 2025,
+   "type": "book-chapter",
+   "authors": [
+    "Silvia Dal Negro"
+   ],
+   "venue": "Libera Università di Bolzano",
+   "url": "https://pcl-press.org/publications/le-lingue-pluricentriche-il-caso-dellitaliano/",
+   "doi": "",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W7237358503",
+   "title": "L’italiano regionale di Torino nella seconda metà del Novecento: un’analisi del sistema vocalico",
+   "year": 2025,
+   "type": "book-chapter",
+   "authors": [
+    "Daniela Mereu"
+   ],
+   "venue": "Institutional Research Information System University of Turin (University of Turin)",
+   "url": "https://doi.org/10.17469/o2114aisv000014",
+   "doi": "10.17469/o2114aisv000014",
+   "relations": [
+    "cites"
+   ]
+  },
+  {
+   "id": "W4416265334",
+   "title": "“Ma che stai dicendo?” A Linguistic Overview of Teen Representation in Italian Television Series",
+   "year": 2025,
+   "type": "book-chapter",
+   "authors": [
+    "Viola Amelia Santiloni"
+   ],
+   "venue": "Springer eBooks",
+   "url": "https://doi.org/10.1007/978-3-031-98064-0_8",
+   "doi": "10.1007/978-3-031-98064-0_8",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W7108446447",
+   "title": "Marcadores Discursivos e(m) Tradução IV",
+   "year": 2025,
+   "type": "book",
+   "authors": [
+    "Cornelia Plag",
+    "Conceição Carapinha",
+    "Ana Paula Loureiro"
+   ],
+   "venue": "Imprensa da Universidade de Coimbra eBooks",
+   "url": "https://doi.org/10.14195/978-989-26-2833-2",
+   "doi": "10.14195/978-989-26-2833-2",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W7117465372",
+   "title": "Metatextual discourse markers as pragmatic units: A corpus-based analysis of poetic discourse and colloquial speech",
+   "year": 2025,
+   "type": "article",
+   "authors": [
+    "Olga Viktorovna Sokolova"
+   ],
+   "venue": "Russian Journal of Linguistics",
+   "url": "https://doi.org/10.22363/2687-0088-45733",
+   "doi": "10.22363/2687-0088-45733",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W4412807217",
+   "title": "Morphological coordination in Sinitic languages as a form of cyclic change",
+   "year": 2025,
+   "type": "book-chapter",
+   "authors": [
+    "Haiping Long",
+    "Jian Wang"
+   ],
+   "venue": "Oxford University Press eBooks",
+   "url": "https://doi.org/10.1093/9780198940661.003.0009",
+   "doi": "10.1093/9780198940661.003.0009",
+   "relations": [
+    "cites"
+   ]
+  },
+  {
+   "id": "W7117477132",
+   "title": "Multifunctional che, cleft sentences and presentational c’è in corpora of spoken Italian",
+   "year": 2025,
+   "type": "article",
+   "authors": [
+    "Patrizia Giampieri"
+   ],
+   "venue": "Research in Language",
+   "url": "https://doi.org/10.18778/1731-7533.23.11",
+   "doi": "10.18778/1731-7533.23.11",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W4405993987",
+   "title": "NOUN PHRASES IN THE INTERLANGUAGE OF CHINESE UNIVERSITY STUDENTS LEARNING ITALIAN AS A SECOND FOREIGN LANGUAGE: A CORPUS STUDY",
+   "year": 2025,
+   "type": "article",
+   "authors": [
+    "Shanshan Qu",
+    "Silvia Scolaro"
+   ],
+   "venue": "Italiano LinguaDue",
+   "url": "https://doi.org/10.54103/2037-3597/27762",
+   "doi": "10.54103/2037-3597/27762",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W4412807222",
+   "title": "‘Or’ cycles",
+   "year": 2025,
+   "type": "book-chapter",
+   "authors": [
+    "Mira Ariel",
+    "Caterina Mauri"
+   ],
+   "venue": "Oxford University Press eBooks",
+   "url": "https://doi.org/10.1093/9780198940661.003.0010",
+   "doi": "10.1093/9780198940661.003.0010",
+   "relations": [
+    "cites",
+    "mention"
+   ]
+  },
+  {
+   "id": "W4406033944",
+   "title": "OSSERVARE E INSEGNARE L’ESPRESSIONE DELL’APPROSSIMAZIONE NELL’ITALIANO PARLATO ACCADEMICO: L’USO DI LISTE ED ECCETERA",
+   "year": 2025,
+   "type": "article",
+   "authors": [
+    "Elisa Fiorenza"
+   ],
+   "venue": "Italiano LinguaDue",
+   "url": "https://doi.org/10.54103/2037-3597/27859",
+   "doi": "10.54103/2037-3597/27859",
+   "relations": [
+    "cites",
+    "mention"
+   ]
+  },
+  {
+   "id": "W4412807203",
+   "title": "OXFORD STUDIES IN DIACHRONIC AND HISTORICAL LINGUISTICS",
+   "year": 2025,
+   "type": "book-chapter",
+   "authors": [],
+   "venue": "Oxford University Press eBooks",
+   "url": "https://doi.org/10.1093/9780198940661.003.0020",
+   "doi": "10.1093/9780198940661.003.0020",
+   "relations": [
+    "cites"
+   ]
+  },
+  {
+   "id": "W7220151612",
+   "title": "Percorsi di grammaticalizzazione e sviluppo delle funzioni pragmatiche dei general extenders.: Uno studio diacronico di \"e tutto il resto\" e \"e cose del genere\"",
+   "year": 2025,
+   "type": "article",
+   "authors": [
+    "Margarita Natalia Borreguero Zuloaga"
+   ],
+   "venue": "Studi e saggi linguistici",
+   "url": "https://www.studiesaggilinguistici.it/index.php/ssl/article/view/439",
+   "doi": "",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W4406033941",
+   "title": "PER UNA DIDATTICA ESPLICITA DEL PARLATO AGLI STUDENTI UNIVERSITARI. UN’INTRODUZIONE AL PROGETTO PARLARE ALL’UNIVERSITÀ",
+   "year": 2025,
+   "type": "article",
+   "authors": [
+    "Yahis Martari"
+   ],
+   "venue": "Italiano LinguaDue",
+   "url": "https://doi.org/10.54103/2037-3597/27860",
+   "doi": "10.54103/2037-3597/27860",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W7117447190",
+   "title": "Pragmalinguistics: Сorpora and discourse studies",
+   "year": 2025,
+   "type": "article",
+   "authors": [
+    "Franck Floričić",
+    "Olga Viktorovna Sokolova"
+   ],
+   "venue": "Russian Journal of Linguistics",
+   "url": "https://doi.org/10.22363/2687-0088-46503",
+   "doi": "10.22363/2687-0088-46503",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W4412807258",
+   "title": "Pragmatic cycles in Spanish farewell routines",
+   "year": 2025,
+   "type": "book-chapter",
+   "authors": [
+    "Ana Belén Llopis Cardona"
+   ],
+   "venue": "Oxford University Press eBooks",
+   "url": "https://doi.org/10.1093/9780198940661.003.0018",
+   "doi": "10.1093/9780198940661.003.0018",
+   "relations": [
+    "cites"
+   ]
+  },
+  {
+   "id": "W4406002982",
+   "title": "Pragmatic functions and phonetic reduction: Cioè and cè in contemporary spoken Italian",
+   "year": 2025,
+   "type": "article",
+   "authors": [
+    "Daniela Mereu",
+    "Silvia Dal Negro"
+   ],
+   "venue": "Journal of Pragmatics",
+   "url": "https://doi.org/10.1016/j.pragma.2024.12.006",
+   "doi": "10.1016/j.pragma.2024.12.006",
+   "relations": [
+    "cites",
+    "mention"
+   ]
+  },
+  {
+   "id": "W7126279050",
+   "title": "Pragmatics, usages and translations of (ma) figurati (se)",
+   "year": 2025,
+   "type": "article",
+   "authors": [
+    "Patrizia Giampieri"
+   ],
+   "venue": "Kwartalnik Neofilologiczny",
+   "url": "https://doi.org/10.24425/kn.2025.157203",
+   "doi": "10.24425/kn.2025.157203",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W4412807228",
+   "title": "Prototypicalization in cyclic change",
+   "year": 2025,
+   "type": "book-chapter",
+   "authors": [
+    "Ittamar Erb",
+    "Mira Ariel"
+   ],
+   "venue": "Oxford University Press eBooks",
+   "url": "https://doi.org/10.1093/9780198940661.003.0005",
+   "doi": "10.1093/9780198940661.003.0005",
+   "relations": [
+    "cites"
+   ]
+  },
+  {
+   "id": "W4417527484",
+   "title": "SIGNIFICATI NON LETTERALI NEL DISCORSO SCIENTIFICO E ACCADEMICO. METAFORE, METONIMIE E PERSONIFICAZIONE DI REFERENTI INANIMATI",
+   "year": 2025,
+   "type": "article",
+   "authors": [
+    "Emilia Maria Calaresu"
+   ],
+   "venue": "Italiano LinguaDue",
+   "url": "https://doi.org/10.54103/2037-3597/30540",
+   "doi": "10.54103/2037-3597/30540",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W4412807227",
+   "title": "Spanish approximators en plan and rollo between two centuries: Microdiachrony of a pragmatic cycle?",
+   "year": 2025,
+   "type": "book-chapter",
+   "authors": [
+    "Adrià Pardo Llibrer"
+   ],
+   "venue": "Oxford University Press eBooks",
+   "url": "https://doi.org/10.1093/9780198940661.003.0016",
+   "doi": "10.1093/9780198940661.003.0016",
+   "relations": [
+    "cites"
+   ]
+  },
+  {
+   "id": "W7108481363",
+   "title": "Speaker subject expression with verbs of cognition – think/believe in Italian and Spanish",
+   "year": 2025,
+   "type": "article",
+   "authors": [
+    "Peter Herbeck",
+    "Andrea Miglietta",
+    "Eva-Maria Remberger"
+   ],
+   "venue": "Borealis – An International Journal of Hispanic Linguistics",
+   "url": "https://doi.org/10.7557/1.14.2.8284",
+   "doi": "10.7557/1.14.2.8284",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W7119377603",
+   "title": "Sui tratti diagnostici dell'italiano popolare parlato: uno sguardo sociolinguistico",
+   "year": 2025,
+   "type": "book-chapter",
+   "authors": [
+    "Emanuele Miola"
+   ],
+   "venue": "Archivio istituzionale della ricerca (Alma Mater Studiorum Università di Bologna)",
+   "url": "https://hdl.handle.net/11585/1035447",
+   "doi": "",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W4417527517",
+   "title": "SULLE FUNZIONI DELLA METAFORA NELL’ITALIANO ACCADEMICO: UN’ANALISI CORPUS-BASED",
+   "year": 2025,
+   "type": "article",
+   "authors": [
+    "Abdelmagid Basyouny Sakr"
+   ],
+   "venue": "Italiano LinguaDue",
+   "url": "https://doi.org/10.54103/2037-3597/30541",
+   "doi": "10.54103/2037-3597/30541",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W7220152755",
+   "title": "Sullo sviluppo dei valori illocutivi di \"pure\": Evoluzione diacronica e contesti di rianalisi",
+   "year": 2025,
+   "type": "article",
+   "authors": [
+    "Marco Favaro"
+   ],
+   "venue": "Studi e saggi linguistici",
+   "url": "https://www.studiesaggilinguistici.it/index.php/ssl/article/view/433",
+   "doi": "",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W7223542455",
+   "title": "SUONI E SIGNIFICATI. LA CODIFICA FONETICA DEI VALORI GRAMMATICALI, PRAGMATICI E SOCIALI Sound and meaning. Phonetic cues to grammar, pragmatics and social variation",
+   "year": 2025,
+   "type": "article",
+   "authors": [
+    "Elia Bedussi",
+    "Chiara Celata",
+    "Luisa Corona",
+    "Manuela Frontera",
+    "Chiara Meluzzi",
+    "Nichola Nese",
+    "Duccio Piccardi",
+    "Martina Rossi",
+    "Laura Tramutoli"
+   ],
+   "venue": "Book series Studi AISV",
+   "url": "https://doi.org/10.17469/o2114aisv000000",
+   "doi": "10.17469/o2114aisv000000",
+   "relations": [
+    "cites"
+   ]
+  },
+  {
+   "id": "W4413421437",
+   "title": "SyntaxFest 2025: 5 Events for 1 Fest of Empirical Syntax",
+   "year": 2025,
+   "type": "book",
+   "authors": [
+    "Kaja Dobrovoljc",
+    "Luka Terčon"
+   ],
+   "venue": "Založba Univerze v Ljubljani (University of Ljubljana Press) eBooks",
+   "url": "https://doi.org/10.4312/9789612976361",
+   "doi": "10.4312/9789612976361",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W4412807188",
+   "title": "The Continuative Cycle",
+   "year": 2025,
+   "type": "book-chapter",
+   "authors": [
+    "Ljuba Veselinova",
+    "Anastasia Panova"
+   ],
+   "venue": "Oxford University Press eBooks",
+   "url": "https://doi.org/10.1093/9780198940661.003.0006",
+   "doi": "10.1093/9780198940661.003.0006",
+   "relations": [
+    "cites"
+   ]
+  },
+  {
+   "id": "W4412807194",
+   "title": "The counterfactual life cycle: Cyclicity, pragmatics, and modality",
+   "year": 2025,
+   "type": "book-chapter",
+   "authors": [
+    "Ezra la Roi"
+   ],
+   "venue": "Oxford University Press eBooks",
+   "url": "https://doi.org/10.1093/9780198940661.003.0007",
+   "doi": "10.1093/9780198940661.003.0007",
+   "relations": [
+    "cites"
+   ]
+  },
+  {
+   "id": "W7117568368",
+   "title": "The Discourse Markers wiesz and sai in Polish and Italian: A Contrastive Analysis",
+   "year": 2025,
+   "type": "article",
+   "authors": [
+    "Sebastiano Scarpel"
+   ],
+   "venue": "ANNALES UNIVERSITATIS PAEDAGOGICAE CRACOVIENSIS STUDIA LINGUISTICA",
+   "url": "https://doi.org/10.24917/20831765.20.18",
+   "doi": "10.24917/20831765.20.18",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W4404996149",
+   "title": "The interplay between illocutionary force and information managing: On the pragmatic functions of Italian UN PO' ‘a bit’ and European Portuguese LÁ ‘there’",
+   "year": 2025,
+   "type": "article",
+   "authors": [
+    "Marco Favaro"
+   ],
+   "venue": "Journal of Portuguese Linguistics",
+   "url": "https://doi.org/10.16995/jpl.15408",
+   "doi": "10.16995/jpl.15408",
+   "relations": [
+    "cites"
+   ]
+  },
+  {
+   "id": "W4412807168",
+   "title": "The rise and fall of Occitan be(n) and pla(n): A semantic-pragmatic cycle?",
+   "year": 2025,
+   "type": "book-chapter",
+   "authors": [
+    "Sandra Paoli"
+   ],
+   "venue": "Oxford University Press eBooks",
+   "url": "https://doi.org/10.1093/9780198940661.003.0014",
+   "doi": "10.1093/9780198940661.003.0014",
+   "relations": [
+    "cites"
+   ]
+  },
+  {
+   "id": "W4412807230",
+   "title": "The role of pragmatics in the cyclical renewal and reinforcement of demonstratives from Latin to Italian",
+   "year": 2025,
+   "type": "book-chapter",
+   "authors": [
+    "Chiara Fedriani",
+    "Piera Molinelli"
+   ],
+   "venue": "Oxford University Press eBooks",
+   "url": "https://doi.org/10.1093/9780198940661.003.0003",
+   "doi": "10.1093/9780198940661.003.0003",
+   "relations": [
+    "cites"
+   ]
+  },
+  {
+   "id": "W4412807253",
+   "title": "The role of reanalysis in the renewal of contrast: A cyclical evolution from simultaneity to opposition in Brazilian Portuguese",
+   "year": 2025,
+   "type": "book-chapter",
+   "authors": [
+    "Luísa Ferrari"
+   ],
+   "venue": "Oxford University Press eBooks",
+   "url": "https://doi.org/10.1093/9780198940661.003.0015",
+   "doi": "10.1093/9780198940661.003.0015",
+   "relations": [
+    "cites"
+   ]
+  },
+  {
+   "id": "W4406033699",
+   "title": "TRACCE DI ITALIANO POPOLARE NEL PARLATO CONTEMPORANEO",
+   "year": 2025,
+   "type": "article",
+   "authors": [
+    "Francesco Bianco",
+    "Stefania Elisa Ghezzi"
+   ],
+   "venue": "Italiano LinguaDue",
+   "url": "https://doi.org/10.54103/2037-3597/27874",
+   "doi": "10.54103/2037-3597/27874",
+   "relations": [
+    "cites"
+   ]
+  },
+  {
+   "id": "W4417319354",
+   "title": "‘Tu bells ulls tens he no y vols veure’: The grammaticalization of the 'hi' clitic with Old Catalan and Romance verbs of perception",
+   "year": 2025,
+   "type": "article",
+   "authors": [
+    "Pau Francesch Sabaté"
+   ],
+   "venue": "Isogloss Open Journal of Romance Linguistics",
+   "url": "https://doi.org/10.5565/rev/isogloss.617",
+   "doi": "10.5565/rev/isogloss.617",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W4411516023",
+   "title": "UNA RISORSA EDUCATIVA APERTA PER L’USO DEI CORPORA NELLA CLASSE DI ITALIANO: EXCURSUS STORICO-TEORICO E ANALISI DEI BISOGNI FORMATIVI",
+   "year": 2025,
+   "type": "article",
+   "authors": [
+    "Luciana Forti",
+    "Alessio Amato",
+    "Davide Coccia",
+    "Noemi Cuccu",
+    "Claudia Latini",
+    "Agnese Macocco",
+    "Elena Michelini",
+    "Sara Panetti",
+    "Eleonora Zaffignani"
+   ],
+   "venue": "Italiano LinguaDue",
+   "url": "https://doi.org/10.54103/2037-3597/29108",
+   "doi": "10.54103/2037-3597/29108",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W4414430039",
+   "title": "„… und Asymmetrisches wurde symmetrisch…“: Eine produktionsbasierte und zielgruppensensible Annäherung an Leichte und Einfache Sprache am Beispiel kausaler Ausdrucksformen im Italienischen",
+   "year": 2025,
+   "type": "article",
+   "authors": [
+    "Paul Mayr"
+   ],
+   "venue": "Linguistik Online",
+   "url": "https://doi.org/10.13092/xaycfb41",
+   "doi": "10.13092/xaycfb41",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W7111180930",
+   "title": "Varietà coerenti e comunità linguistiche: l’italiano ereditario in Belgio",
+   "year": 2025,
+   "type": "book-chapter",
+   "authors": [
+    "Stefania Marzo"
+   ],
+   "venue": "Lirias",
+   "url": "https://doi.org/10.17469/o2108sli000012",
+   "doi": "10.17469/o2108sli000012",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W4412807196",
+   "title": "Weakening of pragmatic force and socio-cultural factors: The pragmaticalization cycle of Italian grammatical deference",
+   "year": 2025,
+   "type": "book-chapter",
+   "authors": [
+    "Chiara Ghezzi"
+   ],
+   "venue": "Oxford University Press eBooks",
+   "url": "https://doi.org/10.1093/9780198940661.003.0017",
+   "doi": "10.1093/9780198940661.003.0017",
+   "relations": [
+    "cites"
+   ]
+  },
+  {
+   "id": "W4406441068",
+   "title": "“What are you talking about? That is not true” — Men’s and women’s disagreements in English and Italian interactions",
+   "year": 2025,
+   "type": "article",
+   "authors": [
+    "Vittorio Napoli"
+   ],
+   "venue": "Pragmatics Quarterly Publication of the International Pragmatics Association (IPrA)",
+   "url": "https://doi.org/10.1075/prag.23038.nap",
+   "doi": "10.1075/prag.23038.nap",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W4398219421",
+   "title": "3 Contrast and left dislocations: Contrastive discourse relations beyond contrastive topics",
+   "year": 2024,
+   "type": "book-chapter",
+   "authors": [
+    "Doriana Cimmino"
+   ],
+   "venue": "De Gruyter eBooks",
+   "url": "https://doi.org/10.1515/9783110986594-003",
+   "doi": "10.1515/9783110986594-003",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W4400871978",
+   "title": "A computational analysis of transcribed speech of people living with dementia: The Anchise 2022 Corpus",
+   "year": 2024,
+   "type": "article",
+   "authors": [
+    "Francesco Sigona",
+    "Daniele Paolo Radicioni",
+    "Bárbara Gili Fivela",
+    "Davide Colla",
+    "Matteo Delsanto",
+    "Enrico Mensa",
+    "Andrea Bolioli",
+    "Pietro Vigorelli"
+   ],
+   "venue": "Computer Speech & Language",
+   "url": "https://doi.org/10.1016/j.csl.2024.101691",
+   "doi": "10.1016/j.csl.2024.101691",
+   "relations": [
+    "cites",
+    "mention"
+   ]
+  },
+  {
+   "id": "W4399767460",
+   "title": "A STUDY OF GRAMMATICAL ERRORS WHEN USING TRANSLATION SOFTWARE FOR STUDENTS IN ECONOMIC CONTRACTS",
+   "year": 2024,
+   "type": "article",
+   "authors": [
+    "Vo Tu Phuong"
+   ],
+   "venue": "Conhecimento & Diversidade",
+   "url": "https://doi.org/10.18316/rcd.v16i41.11443",
+   "doi": "10.18316/rcd.v16i41.11443",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W4404242278",
+   "title": "Dall’anteposizione spazio-temporale al contrasto: lo sviluppo diacronico dei connettivi avversativi anzi e anziché",
+   "year": 2024,
+   "type": "article",
+   "authors": [
+    "Antonia Russo"
+   ],
+   "venue": "Cuadernos de Filología Italiana",
+   "url": "https://doi.org/10.5209/cfit.92781",
+   "doi": "10.5209/cfit.92781",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W4390848247",
+   "title": "Developing local grammars of speech acts in Italian: The case of apology",
+   "year": 2024,
+   "type": "article",
+   "authors": [
+    "Danni Yu",
+    "Hang Su",
+    "Marina Bondi"
+   ],
+   "venue": "Lingua",
+   "url": "https://doi.org/10.1016/j.lingua.2024.103672",
+   "doi": "10.1016/j.lingua.2024.103672",
+   "relations": [
+    "cites"
+   ]
+  },
+  {
+   "id": "W4404091864",
+   "title": "Did somebody say \"Gest-IT\"? A pilot exploration of multimodal data management",
+   "year": 2024,
+   "type": "conference-paper",
+   "authors": [
+    "Ludovica Pannitto",
+    "Lorenzo Albanesi",
+    "Laura Marion",
+    "Federica Maria Martines",
+    "Caruso, Carmelo",
+    "Claudia S. Bianchini",
+    "Francesca Masini",
+    "Caterina Mauri"
+   ],
+   "venue": "CEUR Workshop Proceedings",
+   "url": "https://doi.org/10.48550/arxiv.2410.15825",
+   "doi": "10.48550/arxiv.2410.15825",
+   "relations": [
+    "cites",
+    "mention"
+   ]
+  },
+  {
+   "id": "W4400211695",
+   "title": "Fenomeni di contatto nel parlato di giovani abruzzesi. Uno sguardo al corpus Nec Sine",
+   "year": 2024,
+   "type": "book-chapter",
+   "authors": [
+    "Valeria Garozzo",
+    "Enzo Santilli"
+   ],
+   "venue": "Studi e ricerche del Dipartimento di Lettere e Filosofia",
+   "url": "https://doi.org/10.35948/dilef/978-88-6032-750-5.04",
+   "doi": "10.35948/dilef/978-88-6032-750-5.04",
+   "relations": [
+    "cites",
+    "mention"
+   ]
+  },
+  {
+   "id": "W4399389812",
+   "title": "III Convegno Internazionale Italiano e lingue slave: Confronti linguistici, traduttivi e culturali: Libro dei riassunti",
+   "year": 2024,
+   "type": "book",
+   "authors": [
+    "Robert Grošelj",
+    "Jana Kenda",
+    "Darja Mertelj"
+   ],
+   "venue": "Založba Univerze v Ljubljani (University of Ljubljana Press) eBooks",
+   "url": "https://doi.org/10.4312/9789612973407",
+   "doi": "10.4312/9789612973407",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W7217623335",
+   "title": "Il Fondo Giorgina Levi Arian: una risorsa per lo studio dell’italiano torinese della seconda metà del Novecento",
+   "year": 2024,
+   "type": "article",
+   "authors": [
+    "Daniela Mereu"
+   ],
+   "venue": "Institutional Research Information System University of Turin (University of Turin)",
+   "url": "https://hdl.handle.net/2318/2071013",
+   "doi": "",
+   "relations": [
+    "cites",
+    "mention"
+   ]
+  },
+  {
+   "id": "W4405452659",
+   "title": "Introduction to RLLT23: Selected papers from LSRL53 in Paris",
+   "year": 2024,
+   "type": "article",
+   "authors": [
+    "Lisa Brunetti",
+    "Ioana Chițoran",
+    "Alexandru Mardale"
+   ],
+   "venue": "Isogloss Open Journal of Romance Linguistics",
+   "url": "https://doi.org/10.5565/rev/isogloss.540",
+   "doi": "10.5565/rev/isogloss.540",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W4400129532",
+   "title": "Le récit en interaction en français, en espagnol et en italien : quelles stratégies proposer à des apprenants de Français Langue Étrangère ?",
+   "year": 2024,
+   "type": "conference-paper",
+   "authors": [
+    "Carole Étienne",
+    "Carmen Alberdi",
+    "Virginie André",
+    "Élisa Ravazzolo"
+   ],
+   "venue": "SHS Web of Conferences",
+   "url": "https://doi.org/10.1051/shsconf/202419107013",
+   "doi": "10.1051/shsconf/202419107013",
+   "relations": [
+    "cites",
+    "mention"
+   ]
+  },
+  {
+   "id": "W4405452734",
+   "title": "On documenting language change as it happens: The periphrastic construction “motion verb + a + infinitive” in Italian",
+   "year": 2024,
+   "type": "article",
+   "authors": [
+    "Emanuela Li Destri"
+   ],
+   "venue": "Isogloss Open Journal of Romance Linguistics",
+   "url": "https://doi.org/10.5565/rev/isogloss.418",
+   "doi": "10.5565/rev/isogloss.418",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W4403488837",
+   "title": "On the argument status of Instruments in Italian",
+   "year": 2024,
+   "type": "book-chapter",
+   "authors": [
+    "Alice Suozzi",
+    "Anna Cardinaletti",
+    "Gianluca E. Lebani"
+   ],
+   "venue": "",
+   "url": "https://doi.org/10.15291/9789533314884.10",
+   "doi": "10.15291/9789533314884.10",
+   "relations": [
+    "cites",
+    "mention"
+   ]
+  },
+  {
+   "id": "W4415518942",
+   "title": "Pragmatic markers in contemporary poetry: A corpus-based discourse analysis",
+   "year": 2024,
+   "type": "article",
+   "authors": [
+    "Vladimir V. Feshchenko",
+    "Olga Sokolova"
+   ],
+   "venue": "Russian Journal of Linguistics",
+   "url": "https://doi.org/10.22363/2687-0088-40107",
+   "doi": "10.22363/2687-0088-40107",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W4404391312",
+   "title": "The KIPARLA Forest treebank of spoken Italian: an overview of initial design choices",
+   "year": 2024,
+   "type": "preprint",
+   "authors": [
+    "Ludovica Pannitto",
+    "Caterina Mauri"
+   ],
+   "venue": "arXiv",
+   "url": "https://doi.org/10.48550/arxiv.2411.06554",
+   "doi": "10.48550/arxiv.2411.06554",
+   "relations": [
+    "cites",
+    "mention"
+   ]
+  },
+  {
+   "id": "W7217461675",
+   "title": "The Lemma Bank of the LiITA Knowledge Base of Interoperable Resources for Italian",
+   "year": 2024,
+   "type": "conference-paper",
+   "authors": [
+    "Eleonora Litta",
+    "Passarotti M.",
+    "Brasolin P.",
+    "Moretti G.",
+    "Francesco Mambrini",
+    "Valerio Basile",
+    "Di Fabio A.",
+    "Caterina Bosco"
+   ],
+   "venue": "Institutional Research Information System University of Turin (University of Turin)",
+   "url": "https://hdl.handle.net/2318/2070030",
+   "doi": "",
+   "relations": [
+    "cites",
+    "mention"
+   ]
+  },
+  {
+   "id": "W4396512496",
+   "title": "The verbal kaleidoscope: perspectives on the syntax and semantics of verbs",
+   "year": 2024,
+   "type": "book",
+   "authors": [
+    "Mia Batinić Angster",
+    "Marco Angster",
+    "Elisabetta Ježek",
+    "Costanza Marini",
+    "Branimir Belaj",
+    "Lidija Milković",
+    "Martina Giuliani",
+    "Bojana Mikelenić",
+    "Metka Bezlaj",
+    "Matea Birtić",
+    "Ivana Brač",
+    "Alice Suozzi",
+    "Anna Cardinaletti",
+    "Gianluca E. Lebani",
+    "Alessandro Buttinelli"
+   ],
+   "venue": "",
+   "url": "https://doi.org/10.15291/9789533314884",
+   "doi": "10.15291/9789533314884",
+   "relations": [
+    "cites"
+   ]
+  },
+  {
+   "id": "W4403964121",
+   "title": "Towards the first UD Treebank of Spoken Italian: the KIParla forest",
+   "year": 2024,
+   "type": "preprint",
+   "authors": [
+    "Ludovica Pannitto"
+   ],
+   "venue": "arXiv",
+   "url": "https://doi.org/10.48550/arxiv.2410.04589",
+   "doi": "10.48550/arxiv.2410.04589",
+   "relations": [
+    "cites",
+    "mention"
+   ]
+  },
+  {
+   "id": "W4402739119",
+   "title": "Using ambiguity and vagueness to avoid problematic answers: The case of Italian abbastanza",
+   "year": 2024,
+   "type": "book-chapter",
+   "authors": [
+    "Alessandra Barotto"
+   ],
+   "venue": "Pragmatics & beyond. New series",
+   "url": "https://doi.org/10.1075/pbns.347.09bar",
+   "doi": "10.1075/pbns.347.09bar",
+   "relations": [
+    "cites",
+    "mention"
+   ]
+  },
+  {
+   "id": "W4402739008",
+   "title": "Vagueness explored: The role of comment clauses",
+   "year": 2024,
+   "type": "book-chapter",
+   "authors": [
+    "Maria Cristina Lo Baido"
+   ],
+   "venue": "Pragmatics & beyond. New series",
+   "url": "https://doi.org/10.1075/pbns.347.08bai",
+   "doi": "10.1075/pbns.347.08bai",
+   "relations": [
+    "cites"
+   ]
+  },
+  {
+   "id": "W4402739481",
+   "title": "Vague stuff: Cose as a general extender from Latin to Italian",
+   "year": 2024,
+   "type": "book-chapter",
+   "authors": [
+    "Ilaria Fiorentini",
+    "Chiara Zanchi"
+   ],
+   "venue": "Pragmatics & beyond. New series",
+   "url": "https://doi.org/10.1075/pbns.347.07fio",
+   "doi": "10.1075/pbns.347.07fio",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W4387059299",
+   "title": "6 Counterfactual conditionals: Linguistic variation in Italian and beyond",
+   "year": 2023,
+   "type": "book-chapter",
+   "authors": [
+    "Caterina Mauri",
+    "Alessandra Barotto",
+    "Simone Mattiola"
+   ],
+   "venue": "De Gruyter eBooks",
+   "url": "https://doi.org/10.1515/9783110781168-006",
+   "doi": "10.1515/9783110781168-006",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W4320496490",
+   "title": "Alcuni usi di poi e poi dopo nell’interazione verbale",
+   "year": 2023,
+   "type": "article",
+   "authors": [
+    "Massimo Cerruti"
+   ],
+   "venue": "Italiano digitale",
+   "url": "https://doi.org/10.35948/2532-9006/2023.27917",
+   "doi": "10.35948/2532-9006/2023.27917",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W4385522894",
+   "title": "Backflagging revisited: A case study on bueno in English-Spanish bilingual speech",
+   "year": 2023,
+   "type": "article",
+   "authors": [
+    "Marta Rodríguez García",
+    "Eugenio Goria"
+   ],
+   "venue": "Journal of Pragmatics",
+   "url": "https://doi.org/10.1016/j.pragma.2023.07.008",
+   "doi": "10.1016/j.pragma.2023.07.008",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W4389828556",
+   "title": "HAI VOGLIA DI STUDIARE… ANALISI DI UN’ESPRESSIONE IDIOMATICA: TRA PRAGMATICA E MORFOSINTASSI",
+   "year": 2023,
+   "type": "article",
+   "authors": [
+    "Civile Civile",
+    "Mauro Le Donne",
+    "Andrea Fiorista",
+    "Alice Migliorelli"
+   ],
+   "venue": "Italiano LinguaDue",
+   "url": "https://doi.org/10.54103/2037-3597/22025",
+   "doi": "10.54103/2037-3597/22025",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W4389986591",
+   "title": "Indicare, rappresentare e dislocare. La Deixis am Phantasma di Karl Bühler e i modi del Discorso Riportato",
+   "year": 2023,
+   "type": "article",
+   "authors": [
+    "Emilia Maria Calaresu"
+   ],
+   "venue": "Globe A Journal of Language Culture and Communication",
+   "url": "https://doi.org/10.54337/ojs.globe.v17i.8204",
+   "doi": "10.54337/ojs.globe.v17i.8204",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W4372329828",
+   "title": "Italian davvero (‘really’) as a trigger of implicit contents in persuasive discourse",
+   "year": 2023,
+   "type": "article",
+   "authors": [
+    "Doriana Cimmino",
+    "Federica Cominetti"
+   ],
+   "venue": "Journal of Pragmatics",
+   "url": "https://doi.org/10.1016/j.pragma.2023.04.006",
+   "doi": "10.1016/j.pragma.2023.04.006",
+   "relations": [
+    "cites",
+    "mention"
+   ]
+  },
+  {
+   "id": "W4382023468",
+   "title": "LANGUAGE TEACHER COGNITION E ANALISI DELL’INTERAZIONE: UNO STUDIO DI CASO CORPUS-BASED NELL’AMBITO DELL’EDUCAZIONE LINGUISTICA INCLUSIVA",
+   "year": 2023,
+   "type": "article",
+   "authors": [
+    "Michele Daloiso",
+    "Marta Genduso"
+   ],
+   "venue": "Italiano LinguaDue",
+   "url": "https://doi.org/10.54103/2037-3597/20427",
+   "doi": "10.54103/2037-3597/20427",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W4384484654",
+   "title": "Lexical coherence in contemporary Italian: a lectometric analysis",
+   "year": 2023,
+   "type": "article",
+   "authors": [
+    "Stefano De Pascale",
+    "Stefania Marzo"
+   ],
+   "venue": "Sociolinguistica - International Yearbook of European Sociolinguistics / Internationales Jahrbuch für europäische Soziolinguistik",
+   "url": "https://doi.org/10.1515/soci-2022-0027",
+   "doi": "10.1515/soci-2022-0027",
+   "relations": [
+    "cites"
+   ]
+  },
+  {
+   "id": "W4396879567",
+   "title": "Modal particles in Italian: Adverbs of illocutionary modification and sociolinguistic variation",
+   "year": 2023,
+   "type": "book",
+   "authors": [
+    "Marco Favaro"
+   ],
+   "venue": "",
+   "url": "https://doi.org/10.15460/repohh/sub.2024200002",
+   "doi": "10.15460/repohh/sub.2024200002",
+   "relations": [
+    "cites",
+    "mention"
+   ]
+  },
+  {
+   "id": "W4408573483",
+   "title": "Modellare il bilinguismo: Produzioni orali in svizzero-tedesco di parlanti a dominanza linguistica variabile",
+   "year": 2023,
+   "type": "book",
+   "authors": [
+    "Giulia Berchio"
+   ],
+   "venue": "FrancoAngeli srl eBooks",
+   "url": "https://doi.org/10.3280/oa-1005",
+   "doi": "10.3280/oa-1005",
+   "relations": [
+    "cites",
+    "mention"
+   ]
+  },
+  {
+   "id": "W4384564276",
+   "title": "Negative structures in neo-standard Italian: non è che (‘it is not that’) + S and mica (‘a crumb’) in comparison",
+   "year": 2023,
+   "type": "article",
+   "authors": [
+    "Federica Guerini"
+   ],
+   "venue": "Sociolinguistica - International Yearbook of European Sociolinguistics / Internationales Jahrbuch für europäische Soziolinguistik",
+   "url": "https://doi.org/10.1515/soci-2022-0028",
+   "doi": "10.1515/soci-2022-0028",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W4390934099",
+   "title": "Northern regional Italian (first draft)",
+   "year": 2023,
+   "type": "book-chapter",
+   "authors": [
+    "Diego Pescarini"
+   ],
+   "venue": "HAL",
+   "url": "https://hal.science/hal-04353969",
+   "doi": "",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W4324056772",
+   "title": "Not Only Anteriority in the Past: The Functions of the Pluperfect in Spoken Italian",
+   "year": 2023,
+   "type": "article",
+   "authors": [
+    "Eleonora Morei"
+   ],
+   "venue": "Languages",
+   "url": "https://doi.org/10.3390/languages8010082",
+   "doi": "10.3390/languages8010082",
+   "relations": [
+    "cites",
+    "mention"
+   ]
+  },
+  {
+   "id": "W4390034210",
+   "title": "O \"CLARO\" É \"CERTO\"? OS MARCADORES DISCURSIVOS \"CLARO\" (PT) E \"CERTO\" (ITA): ESTUDO CONTRASTIVO",
+   "year": 2023,
+   "type": "article",
+   "authors": [
+    "Ana Paula Loureiro",
+    "S. Brambilla"
+   ],
+   "venue": "Studia Universitatis Babeș-Bolyai Philologia",
+   "url": "https://doi.org/10.24193/subbphilo.2023.4.04",
+   "doi": "10.24193/subbphilo.2023.4.04",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W4361304704",
+   "title": "Qual è la corretta pronuncia di facocero: facocèro o facòcero?",
+   "year": 2023,
+   "type": "article",
+   "authors": [
+    "Andrea Riga"
+   ],
+   "venue": "Italiano digitale",
+   "url": "https://doi.org/10.35948/2532-9006/2023.27956",
+   "doi": "10.35948/2532-9006/2023.27956",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W4389915907",
+   "title": "Simple comme bonjour ? Les formules de salutation et d’adieu dans les langues romanes",
+   "year": 2023,
+   "type": "article",
+   "authors": [
+    "Monika Ewa Grabowska"
+   ],
+   "venue": "Romanica Wratislaviensia",
+   "url": "https://doi.org/10.19195/0557-2665.70.12",
+   "doi": "10.19195/0557-2665.70.12",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W4366086579",
+   "title": "Sociolinguistic variation in spoken Italian: An introduction",
+   "year": 2023,
+   "type": "article",
+   "authors": [
+    "Silvia Ballarè",
+    "Massimo Cerruti"
+   ],
+   "venue": "Sociolinguistica - International Yearbook of European Sociolinguistics / Internationales Jahrbuch für europäische Soziolinguistik",
+   "url": "https://doi.org/10.1515/soci-2023-0004",
+   "doi": "10.1515/soci-2023-0004",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W4366086666",
+   "title": "Sociolinguistic variation, or lack thereof, in the use of the Italian subjunctive: mood selection with factive and semi-factive governors",
+   "year": 2023,
+   "type": "article",
+   "authors": [
+    "Massimo Cerruti",
+    "Silvia Ballarè"
+   ],
+   "venue": "Sociolinguistica - International Yearbook of European Sociolinguistics / Internationales Jahrbuch für europäische Soziolinguistik",
+   "url": "https://doi.org/10.1515/soci-2022-0023",
+   "doi": "10.1515/soci-2022-0023",
+   "relations": [
+    "cites",
+    "mention"
+   ]
+  },
+  {
+   "id": "W4366086702",
+   "title": "The new ne: an incipient restandardization process in contemporary Italian",
+   "year": 2023,
+   "type": "article",
+   "authors": [
+    "Emanuele Miola"
+   ],
+   "venue": "Sociolinguistica - International Yearbook of European Sociolinguistics / Internationales Jahrbuch für europäische Soziolinguistik",
+   "url": "https://doi.org/10.1515/soci-2022-0019",
+   "doi": "10.1515/soci-2022-0019",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W4376288261",
+   "title": "The role of diminutive suffixes in the Italian Time Nouns constructions: From approximation to focus?",
+   "year": 2023,
+   "type": "article",
+   "authors": [
+    "Miriam Voghera"
+   ],
+   "venue": "Zeitschrift für Wortbildung / Journal of Word Formation",
+   "url": "https://doi.org/10.21248/zwjw.2023.1.93",
+   "doi": "10.21248/zwjw.2023.1.93",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W4313827096",
+   "title": "XXIV, 2023/1 (gennaio-marzo)",
+   "year": 2023,
+   "type": "article",
+   "authors": [
+    "Marco Biffi"
+   ],
+   "venue": "Italiano digitale",
+   "url": "https://doi.org/10.35948/2532-9006/2023.26887",
+   "doi": "10.35948/2532-9006/2023.26887",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W4285739993",
+   "title": "A survey on text classification: Practical perspectives on the Italian language",
+   "year": 2022,
+   "type": "article",
+   "authors": [
+    "Andrea Gasparetto",
+    "Alessandro Zangari",
+    "Matteo Marcuzzo",
+    "Andrea Albarelli"
+   ],
+   "venue": "PLoS ONE",
+   "url": "https://doi.org/10.1371/journal.pone.0270904",
+   "doi": "10.1371/journal.pone.0270904",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W4225597472",
+   "title": "Dando del ‘lei’, si dice vede o veda?",
+   "year": 2022,
+   "type": "article",
+   "authors": [
+    "Massimo Cerruti"
+   ],
+   "venue": "Italiano digitale",
+   "url": "https://doi.org/10.35948/2532-9006/2022.17739",
+   "doi": "10.35948/2532-9006/2022.17739",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W4365130924",
+   "title": "Discourse-pragmatic markers, fillers and filled pauses: Pragmatic, cognitive, multimodal and sociolinguistic perspectives",
+   "year": 2022,
+   "type": "article",
+   "authors": [
+    "Kate Beeching",
+    "Grant Howie",
+    "Minna Kirjavainen",
+    "Anna E Piasecki"
+   ],
+   "venue": "Pragmatics & Cognition",
+   "url": "https://doi.org/10.1075/pc.00025.bee",
+   "doi": "10.1075/pc.00025.bee",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W4313117067",
+   "title": "Introducing a Gold Standard Corpus from Young Multilinguals for the Evaluation of Automatic UD-PoS Taggers for Italian",
+   "year": 2022,
+   "type": "conference-paper",
+   "authors": [
+    "Veronica Juliana Schmalz",
+    "Jennifer-Carmen Frey",
+    "Egon Stemle"
+   ],
+   "venue": "Accademia University Press eBooks",
+   "url": "https://doi.org/10.4000/books.aaccademia.10839",
+   "doi": "10.4000/books.aaccademia.10839",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W7160232957",
+   "title": "Italian NLP for Everyone: Resources and Models from EVALITA to the European Language Grid",
+   "year": 2022,
+   "type": "conference-paper",
+   "authors": [
+    "Valerio Basile",
+    "Cristina Bosco",
+    "Michael Fell",
+    "Viviana Patti",
+    "Rossella Varvara"
+   ],
+   "venue": "Language Resources and Evaluation Conference (LREC)",
+   "url": "https://doi.org/10.63317/44xs7hxu4xr6",
+   "doi": "10.63317/44xs7hxu4xr6",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W4320067603",
+   "title": "L’uso delle costruzioni marcate nel teacher talk dell’insegnante di italiano L2 del Belgio francofono",
+   "year": 2022,
+   "type": "article",
+   "authors": [
+    "Alessandro Greco"
+   ],
+   "venue": "Incontri Rivista europea di studi italiani",
+   "url": "https://doi.org/10.18352/inc12822",
+   "doi": "10.18352/inc12822",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W4210321305",
+   "title": "L’USO DELLE SUBORDINATE GERUNDIALI NELLA SCRITTURA SCOLASTICA E UNIVERSITARIA",
+   "year": 2022,
+   "type": "article",
+   "authors": [
+    "Michela Dota"
+   ],
+   "venue": "Italiano LinguaDue",
+   "url": "https://doi.org/10.54103/2037-3597/17134",
+   "doi": "10.54103/2037-3597/17134",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W4364862238",
+   "title": "Managing turns, building common ground, planning discourse: Discursive and interpersonal functions of Italian no(?)",
+   "year": 2022,
+   "type": "article",
+   "authors": [
+    "Chiara Fedriani",
+    "Piera Molinelli"
+   ],
+   "venue": "Pragmatics & Cognition",
+   "url": "https://doi.org/10.1075/pc.21022.fed",
+   "doi": "10.1075/pc.21022.fed",
+   "relations": [
+    "cites",
+    "mention"
+   ]
+  },
+  {
+   "id": "W4316923895",
+   "title": "Marcadores Discursivos e(m) Tradução III",
+   "year": 2022,
+   "type": "book",
+   "authors": [
+    "Cornelia Plag",
+    "Conceição Carapinha",
+    "Ana Paula Loureiro"
+   ],
+   "venue": "Imprensa da Universidade de Coimbra eBooks",
+   "url": "https://doi.org/10.14195/978-989-26-2386-3",
+   "doi": "10.14195/978-989-26-2386-3",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W4283729957",
+   "title": "Mica preposing as focus fronting",
+   "year": 2022,
+   "type": "article",
+   "authors": [
+    "Giuseppe Magistro"
+   ],
+   "venue": "Glossa a journal of general linguistics",
+   "url": "https://doi.org/10.16995/glossa.8494",
+   "doi": "10.16995/glossa.8494",
+   "relations": [
+    "cites",
+    "mention"
+   ]
+  },
+  {
+   "id": "W4283813164",
+   "title": "Non-exhaustive connectives",
+   "year": 2022,
+   "type": "article",
+   "authors": [
+    "Alessandra Barotto",
+    "Caterina Mauri"
+   ],
+   "venue": "Language Typology and Universals",
+   "url": "https://doi.org/10.1515/stuf-2022-1056",
+   "doi": "10.1515/stuf-2022-1056",
+   "relations": [
+    "cites",
+    "mention"
+   ]
+  },
+  {
+   "id": "W4288068822",
+   "title": "QUANTO MONDO C’È IN UN TESTO? REFERENTI, SOTTINTESI E STRATEGIE DI COMPRENSIONE",
+   "year": 2022,
+   "type": "article",
+   "authors": [
+    "Emilia Maria Calaresu"
+   ],
+   "venue": "Italiano LinguaDue",
+   "url": "https://doi.org/10.54103/2037-3597/18304",
+   "doi": "10.54103/2037-3597/18304",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W7218287249",
+   "title": "Recensione a Silvia Ballarè, Eugenio Goria, Caterina Mauri, Italiano parlato e variazione linguistica. Teoria e prassi nella costruzione del corpus KIParla, Bologna, Pàtron Editore, 2022, pp. 128, € 15,00 [ISBN 9788855535724]",
+   "year": 2022,
+   "type": "book-review",
+   "authors": [
+    "Alessandro Flecchia"
+   ],
+   "venue": "Institutional Research Information System University of Turin (University of Turin)",
+   "url": "https://hdl.handle.net/2318/1918910",
+   "doi": "",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W4210625937",
+   "title": "Roberta Ferroni e Marilisa Birello (a cura di), LA COMPETENZA DISCORSIVA E INTERAZIONALE",
+   "year": 2022,
+   "type": "article",
+   "authors": [
+    "Maria Vittoria Ambrosini"
+   ],
+   "venue": "Italiano LinguaDue",
+   "url": "https://doi.org/10.54103/2037-3597/17173",
+   "doi": "10.54103/2037-3597/17173",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W4296880733",
+   "title": "Sources d'information et savoir en interaction en italien parlé : le cas des catégorisations incrémentales",
+   "year": 2022,
+   "type": "conference-paper",
+   "authors": [
+    "Elena Battaglia"
+   ],
+   "venue": "SHS Web of Conferences",
+   "url": "https://doi.org/10.1051/shsconf/202214605002",
+   "doi": "10.1051/shsconf/202214605002",
+   "relations": [
+    "cites",
+    "mention"
+   ]
+  },
+  {
+   "id": "W4313134583",
+   "title": "The encoding of irrelevance in discourse: tanto between concession and justification",
+   "year": 2022,
+   "type": "article",
+   "authors": [
+    "Maria Cristina Lo Baido",
+    "Caterina Mauri"
+   ],
+   "venue": "Cuadernos de Filología Italiana",
+   "url": "https://doi.org/10.5209/cfit.79601",
+   "doi": "10.5209/cfit.79601",
+   "relations": [
+    "cites",
+    "mention"
+   ]
+  },
+  {
+   "id": "W4296807540",
+   "title": "The Italian epistemic marker mi sa [to me it knows] compared to so [I know], non so [I don’t know], non so se [I don’t know whether], credo [I believe], penso [I think]",
+   "year": 2022,
+   "type": "article",
+   "authors": [
+    "Ilaria Riccioni",
+    "Andrzej Zuczkowski",
+    "Roberto Burro",
+    "Ramona Bongelli"
+   ],
+   "venue": "PLoS ONE",
+   "url": "https://doi.org/10.1371/journal.pone.0274694",
+   "doi": "10.1371/journal.pone.0274694",
+   "relations": [
+    "cites",
+    "mention"
+   ]
+  },
+  {
+   "id": "W4224925590",
+   "title": "Theticity and sentence-focus in Italian: grammatically encoded categories or categories of language use?",
+   "year": 2022,
+   "type": "article",
+   "authors": [
+    "Thomas Belligh",
+    "Claudia Crocco"
+   ],
+   "venue": "Linguistics",
+   "url": "https://doi.org/10.1515/ling-2020-0141",
+   "doi": "10.1515/ling-2020-0141",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W3214173032",
+   "title": "Ad hoc categorization in linguistic interaction",
+   "year": 2021,
+   "type": "book-chapter",
+   "authors": [
+    "Caterina Mauri"
+   ],
+   "venue": "Studies in language companion series",
+   "url": "https://doi.org/10.1075/slcs.220.02mau",
+   "doi": "10.1075/slcs.220.02mau",
+   "relations": [
+    "cites"
+   ]
+  },
+  {
+   "id": "W4206003406",
+   "title": "Andrzej Zieliński (ed.) (2021). Las fórmulas de saludo y de despedida en las lenguas románicas. Sincronía, diacronía y aplicación a la enseñanza",
+   "year": 2021,
+   "type": "book-review",
+   "authors": [
+    "Jasmina Markič"
+   ],
+   "venue": "Verba Hispanica",
+   "url": "https://doi.org/10.4312/vh.29.1.213-217",
+   "doi": "10.4312/vh.29.1.213-217",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W3209765621",
+   "title": "Between Time and Discourse A Syntactic Analysis of Italianpoi",
+   "year": 2021,
+   "type": "article",
+   "authors": [
+    "Federica Cognola",
+    "Silvio Cruschina"
+   ],
+   "venue": "Annali di Ca’ Foscari Serie occidentale",
+   "url": "https://doi.org/10.30687/annoc/2499-1562/2021/09/015",
+   "doi": "10.30687/annoc/2499-1562/2021/09/015",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W3211710695",
+   "title": "Category-building lists between grammar and interaction: A constructionist view",
+   "year": 2021,
+   "type": "book-chapter",
+   "authors": [
+    "Eugenio Goria",
+    "Francesca Masini"
+   ],
+   "venue": "Studies in language companion series",
+   "url": "https://doi.org/10.1075/slcs.220.04gor",
+   "doi": "10.1075/slcs.220.04gor",
+   "relations": [
+    "cites",
+    "mention"
+   ]
+  },
+  {
+   "id": "W3138378432",
+   "title": "Dialogic ItAlian: the creation of a corpus of Italian spontaneous speech",
+   "year": 2021,
+   "type": "article",
+   "authors": [
+    "Daniela Mereu",
+    "Alessandro Vietti"
+   ],
+   "venue": "Speech Communication",
+   "url": "https://doi.org/10.1016/j.specom.2021.03.002",
+   "doi": "10.1016/j.specom.2021.03.002",
+   "relations": [
+    "cites"
+   ]
+  },
+  {
+   "id": "W3214157089",
+   "title": "Et cetera, eccetera, etc. The development of a general extender from Latin to Italian",
+   "year": 2021,
+   "type": "book-chapter",
+   "authors": [
+    "Ilaria Fiorentini",
+    "Elisabetta Magni"
+   ],
+   "venue": "Studies in language companion series",
+   "url": "https://doi.org/10.1075/slcs.220.11fio",
+   "doi": "10.1075/slcs.220.11fio",
+   "relations": [
+    "cites",
+    "mention"
+   ]
+  },
+  {
+   "id": "W3212001800",
+   "title": "Exemplification in interaction: From reformulation to the creation of common ground",
+   "year": 2021,
+   "type": "book-chapter",
+   "authors": [
+    "Alessandra Barotto",
+    "Maria Cristina Lo Baido"
+   ],
+   "venue": "Studies in language companion series",
+   "url": "https://doi.org/10.1075/slcs.220.09bar",
+   "doi": "10.1075/slcs.220.09bar",
+   "relations": [
+    "cites"
+   ]
+  },
+  {
+   "id": "W3153018387",
+   "title": "L’ITALIANO NEO-STANDARD OGGI: STATO DELL’ARTE",
+   "year": 2021,
+   "type": "article",
+   "authors": [
+    "Silvia Ballarè"
+   ],
+   "venue": "Riviste UNIMI (Università degli studi di Milano)",
+   "url": "https://doi.org/10.13130/2037-3597/15013",
+   "doi": "10.13130/2037-3597/15013",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W3200890219",
+   "title": "Sociolinguistica e tipologia: modelli e strumenti a confronto",
+   "year": 2021,
+   "type": "conference-paper",
+   "authors": [
+    "Silvia Ballarè",
+    "Guglielmo Inglese"
+   ],
+   "venue": "Institutional Research Information System University of Turin (University of Turin)",
+   "url": "https://doi.org/10.17469/o2105sli000001",
+   "doi": "10.17469/o2105sli000001",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W3165017402",
+   "title": "The development of locative relative markers: From typology to sociolinguistics (and back)",
+   "year": 2021,
+   "type": "article",
+   "authors": [
+    "Silvia Ballarè",
+    "Guglielmo Inglese"
+   ],
+   "venue": "Studies in Language",
+   "url": "https://doi.org/10.1075/sl.20013.bal",
+   "doi": "10.1075/sl.20013.bal",
+   "relations": [
+    "cites"
+   ]
+  },
+  {
+   "id": "W3186642209",
+   "title": "The Use of Corpora in Language Education. An Overview of the Italian Language Corpora",
+   "year": 2021,
+   "type": "article",
+   "authors": [
+    "Moira de Iaco"
+   ],
+   "venue": "Studi di glottodidattica",
+   "url": "https://doi.org/10.15162/1970-1861/1254",
+   "doi": "10.15162/1970-1861/1254",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W3045467655",
+   "title": "Ad hoc categorization and languaging: the online construction of categories in discourse",
+   "year": 2020,
+   "type": "editorial",
+   "authors": [
+    "Caterina Mauri",
+    "Andrea Sansò"
+   ],
+   "venue": "Language Sciences",
+   "url": "https://doi.org/10.1016/j.langsci.2020.101312",
+   "doi": "10.1016/j.langsci.2020.101312",
+   "relations": [
+    "cites"
+   ]
+  },
+  {
+   "id": "W3158380184",
+   "title": "Da lat. et cetera a it. eccetera: la vicenda di un general extender.",
+   "year": 2020,
+   "type": "conference-paper",
+   "authors": [
+    "Ilaria Fiorentini",
+    "Elisabetta Magni"
+   ],
+   "venue": "Archivio istituzionale della ricerca (Alma Mater Studiorum Università di Bologna)",
+   "url": "https://hdl.handle.net/11585/774881",
+   "doi": "",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W3164621110",
+   "title": "Data-driven Learning: tra lingue straniere e CLIL, tra ricerca e didattica",
+   "year": 2020,
+   "type": "article",
+   "authors": [
+    "Elisa Corino"
+   ],
+   "venue": "Institutional Research Information System University of Turin (University of Turin)",
+   "url": "https://doi.org/10.30687/elle/2280-6792/2019/02/001",
+   "doi": "10.30687/elle/2280-6792/2019/02/001",
+   "relations": [
+    "cites",
+    "mention"
+   ]
+  },
+  {
+   "id": "W7239469853",
+   "title": "EVALITA 2020: Overview of the 7th Evaluation Campaign of Natural Language Processing and Sspeech Tools for Italian",
+   "year": 2020,
+   "type": "conference-paper",
+   "authors": [
+    "Valerio Basile",
+    "Danilo Croce",
+    "Maria Di Maro",
+    "Lucia Passaro"
+   ],
+   "venue": "CEUR Workshop Proceedings",
+   "url": "https://ceur-ws.org/Vol-2765/overview.pdf",
+   "doi": "",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W3191270924",
+   "title": "EVALITA4ELG: Italian Benchmark Linguistic Resources, NLP Services and Tools for the ELG Platform",
+   "year": 2020,
+   "type": "article",
+   "authors": [
+    "Viviana Patti",
+    "Valerio Basile",
+    "Cristina Bosco",
+    "Rossella Varvara",
+    "Michael Fell",
+    "Andrea Bolioli",
+    "Alessio Bosca"
+   ],
+   "venue": "Italian Journal of Computational Linguistics",
+   "url": "https://doi.org/10.4000/ijcol.754",
+   "doi": "10.4000/ijcol.754",
+   "relations": [
+    "cites",
+    "mention"
+   ]
+  },
+  {
+   "id": "W3117513901",
+   "title": "KIPoS @ EVALITA2020: Overview of the Task on KIParla Part of Speech Tagging",
+   "year": 2020,
+   "type": "book-chapter",
+   "authors": [
+    "Cristina Bosco",
+    "Silvia Ballarè",
+    "Massimo Cerruti",
+    "Eugenio Goria",
+    "Caterina Mauri"
+   ],
+   "venue": "Accademia University Press eBooks",
+   "url": "https://doi.org/10.4000/books.aaccademia.7743",
+   "doi": "10.4000/books.aaccademia.7743",
+   "relations": [
+    "cites",
+    "mention"
+   ]
+  },
+  {
+   "id": "W3114720831",
+   "title": "KLUMSy@KIPoS: Experiments on Part-of-Speech Tagging of Spoken Italian",
+   "year": 2020,
+   "type": "book-chapter",
+   "authors": [
+    "Thomas Proisl",
+    "Gabriella Lapesa"
+   ],
+   "venue": "Accademia University Press eBooks",
+   "url": "https://doi.org/10.4000/books.aaccademia.7780",
+   "doi": "10.4000/books.aaccademia.7780",
+   "relations": [
+    "cites",
+    "mention"
+   ]
+  },
+  {
+   "id": "W3191162325",
+   "title": "Lessons Learned from EVALITA 2020 and Thirteen Years of Evaluation of Italian Language Technology",
+   "year": 2020,
+   "type": "article",
+   "authors": [
+    "Lucia Passaro",
+    "Maria Di Maro",
+    "Valerio Basile",
+    "Danilo Croce"
+   ],
+   "venue": "Italian Journal of Computational Linguistics",
+   "url": "https://doi.org/10.4000/ijcol.740",
+   "doi": "10.4000/ijcol.740",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W3208820508",
+   "title": "LO SVILUPPO DELLA COMPETENZA INTERAZIONALE IN ITALIANO LS: L’ESPRESSIONE DELL’ACCORDO IN APPRENDENTI ISPANOFONI E LUSOFONI",
+   "year": 2020,
+   "type": "article",
+   "authors": [
+    "Margarita Natalia Borreguero Zuloaga",
+    "Roberta Ferroni"
+   ],
+   "venue": "Italiano LinguaDue",
+   "url": "https://doi.org/10.13130/2037-3597/13745",
+   "doi": "10.13130/2037-3597/13745",
+   "relations": [
+    "cites",
+    "mention"
+   ]
+  },
+  {
+   "id": "W4407149636",
+   "title": "«Quello che è»: nuove riflessioni su un “modismo” recente",
+   "year": 2020,
+   "type": "article",
+   "authors": [
+    "Luca Bellone"
+   ],
+   "venue": "Riviste UNIMI (Università degli studi di Milano)",
+   "url": "https://doi.org/10.13130/2282-7447/14818",
+   "doi": "10.13130/2282-7447/14818",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W3092557656",
+   "title": "What we learn about language from Spoken Corpus Linguistics?",
+   "year": 2020,
+   "type": "article",
+   "authors": [
+    "Miriam Voghera"
+   ],
+   "venue": "Caplletra Revista Internacional de Filologia",
+   "url": "https://doi.org/10.7203/caplletra.69.17267",
+   "doi": "10.7203/caplletra.69.17267",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W2992803223",
+   "title": "Chapter 4. C’era i fascisti e i tedeschi: Instances of linguistic simplification in a corpus of Italiano popolare",
+   "year": 2019,
+   "type": "book-chapter",
+   "authors": [
+    "Silvia Ballarè",
+    "Eugenio Goria"
+   ],
+   "venue": "Studies in language variation",
+   "url": "https://doi.org/10.1075/silv.22.04bal",
+   "doi": "10.1075/silv.22.04bal",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W3115016474",
+   "title": "Cosa si vede in un microcosmo? Reduplicazione e plurazionalità nei presenti omerici",
+   "year": 2019,
+   "type": "book-chapter",
+   "authors": [
+    "Elisabetta Magni"
+   ],
+   "venue": "Archivio istituzionale della ricerca (Alma Mater Studiorum Università di Bologna)",
+   "url": "http://hdl.handle.net/11585/710867",
+   "doi": "",
+   "relations": [
+    "cites"
+   ]
+  },
+  {
+   "id": "W3006261706",
+   "title": "Making reference to categories through heterogeneity: the use of iroiro and samazama ‘various’ in Japanese",
+   "year": 2019,
+   "type": "book-chapter",
+   "authors": [
+    "Alessandra Barotto"
+   ],
+   "venue": "Archivio istituzionale della ricerca (Alma Mater Studiorum Università di Bologna)",
+   "url": "https://hdl.handle.net/11585/711832",
+   "doi": "",
+   "relations": [
+    "cites"
+   ]
+  },
+  {
+   "id": "W2983834253",
+   "title": "Non-exhaustive lists in spoken language: A construction grammatical perspective",
+   "year": 2019,
+   "type": "article",
+   "authors": [
+    "Caterina Mauri",
+    "Eugenio Goria",
+    "Ilaria Fiorentini"
+   ],
+   "venue": "Constructions and Frames",
+   "url": "https://doi.org/10.1075/cf.00032.mau",
+   "doi": "10.1075/cf.00032.mau",
+   "relations": [
+    "cites"
+   ]
+  },
+  {
+   "id": "W3153535083",
+   "title": "Qual è il contributo dei dialetti per lo studio diacronico della negazione? Il caso del torinese",
+   "year": 2019,
+   "type": "book-chapter",
+   "authors": [
+    "Silvia Ballarè",
+    "Eugenio Goria"
+   ],
+   "venue": "Institutional Research Information System University of Turin (University of Turin)",
+   "url": "http://hdl.handle.net/2318/1743108",
+   "doi": "",
+   "relations": [
+    "cites"
+   ]
+  },
+  {
+   "id": "W2964890470",
+   "title": "The discursive construction of categories. Categorisation as a dynamic and co-operative process",
+   "year": 2019,
+   "type": "article",
+   "authors": [
+    "Eugenio Goria"
+   ],
+   "venue": "Language Sciences",
+   "url": "https://doi.org/10.1016/j.langsci.2019.06.003",
+   "doi": "10.1016/j.langsci.2019.06.003",
+   "relations": [
+    "cites"
+   ]
+  },
+  {
+   "id": "W3016885419",
+   "title": "Variazione diastratica nel parlato di giovani: il caso delle costruzioni relative",
+   "year": 2019,
+   "type": "book-chapter",
+   "authors": [
+    "Silvia Ballarè",
+    "Massimo Cerruti",
+    "Eugenio Goria"
+   ],
+   "venue": "Institutional Research Information System University of Turin (University of Turin)",
+   "url": "http://hdl.handle.net/2318/1689780",
+   "doi": "",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W2945080312",
+   "title": "CLUB Working Papers in Linguistics Volume 2",
+   "year": 2018,
+   "type": "article",
+   "authors": [
+    "Francesca Masini",
+    "Fabio Tamburini"
+   ],
+   "venue": "AMS Acta (University of Bologna)",
+   "url": "https://doi.org/10.6092/unibo/amsacta/6060",
+   "doi": "10.6092/unibo/amsacta/6060",
+   "relations": [
+    "cites",
+    "mention"
+   ]
+  },
+  {
+   "id": "W2910561309",
+   "title": "Constructing lists to construct categories",
+   "year": 2018,
+   "type": "article",
+   "authors": [
+    "Alessandra Barotto",
+    "Caterina Mauri"
+   ],
+   "venue": "Archivio istituzionale della ricerca (Alma Mater Studiorum Università di Bologna)",
+   "url": "https://doi.org/10.26346/1120-2726-117",
+   "doi": "10.26346/1120-2726-117",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W2909467162",
+   "title": "Usi di dove nell?italiano contemporaneo: costruzioni relative e dinamiche di ristandardizzazione",
+   "year": 2018,
+   "type": "article",
+   "authors": [
+    "Silvia Ballarè",
+    "M. Silvia Micheli"
+   ],
+   "venue": "Aisberg (University of Bergamo)",
+   "url": "https://doi.org/10.6092/lef_38_p29",
+   "doi": "10.6092/lef_38_p29",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W7216749614",
+   "title": "Pragmatic Markers in Italian Four Case Studies on Illocutive Functions of Adverbs and Sociolinguistic Variation",
+   "year": null,
+   "type": "dissertation",
+   "authors": [
+    "Marco Favaro"
+   ],
+   "venue": "Institutional Research Information System University of Turin (University of Turin)",
+   "url": "https://hdl.handle.net/2318/2016884",
+   "doi": "",
+   "relations": [
+    "mention"
+   ]
+  },
+  {
+   "id": "W7140065950",
+   "title": "The Fate of Interaction after Whisper Decoding Optimization: a Case Study on the KIParla Corpus",
+   "year": null,
+   "type": "other",
+   "authors": [
+    "Martina Simonotti"
+   ],
+   "venue": "AMS Degree Thesis (University of Bologna)",
+   "url": "https://amslaurea.unibo.it/id/eprint/38195/",
+   "doi": "",
+   "relations": [
+    "cites",
+    "mention"
+   ]
+  }
+ ]
+}

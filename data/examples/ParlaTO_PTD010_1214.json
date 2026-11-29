@@ -1,0 +1,116 @@
+{
+ "module": "ParlaTO",
+ "conversation": "PTD010",
+ "units": "1214",
+ "tag": "v3.1.0",
+ "eaf": [
+  {
+   "tu_id": "1214",
+   "speaker": "TOI065",
+   "start": 1671502,
+   "end": 1672059,
+   "values": {
+    "ref": "1214",
+    "tx": "mh gli abi~"
+   }
+  }
+ ],
+ "eaf_xml": "<TIME_ORDER>\n    <TIME_SLOT TIME_SLOT_ID=\"ts2392\" TIME_VALUE=\"1671502\"/>\n    <TIME_SLOT TIME_SLOT_ID=\"ts2393\" TIME_VALUE=\"1672059\"/>\n</TIME_ORDER>\n<TIER LINGUISTIC_TYPE_REF=\"ref-lt\" TIER_ID=\"ref@TOI065\">\n    <ANNOTATION>\n        <ALIGNABLE_ANNOTATION ANNOTATION_ID=\"a2429\" TIME_SLOT_REF1=\"ts2392\" TIME_SLOT_REF2=\"ts2393\">\n        <ANNOTATION_VALUE>1214</ANNOTATION_VALUE>\n        </ALIGNABLE_ANNOTATION>\n    </ANNOTATION>\n</TIER>\n<TIER LINGUISTIC_TYPE_REF=\"tx-sa\" TIER_ID=\"tx@TOI065\" PARENT_REF=\"ref@TOI065\">\n    <ANNOTATION>\n        <REF_ANNOTATION ANNOTATION_ID=\"a2430\" ANNOTATION_REF=\"a2429\">\n        <ANNOTATION_VALUE>mh gli abi~</ANNOTATION_VALUE>\n        </REF_ANNOTATION>\n    </ANNOTATION>\n</TIER>",
+ "tsv": [
+  [
+   "token_id",
+   "speaker",
+   "tu_id",
+   "id",
+   "span",
+   "form",
+   "lemma",
+   "upos",
+   "xpos",
+   "feats",
+   "deprel",
+   "type",
+   "meta_label",
+   "code_variation",
+   "jefferson_feats",
+   "align",
+   "prolongations",
+   "pace",
+   "guesses",
+   "overlaps"
+  ],
+  [
+   "1214-0",
+   "TOI065",
+   "1214",
+   "0",
+   "mh",
+   "mh",
+   "_",
+   "_",
+   "_",
+   "_",
+   "_",
+   "linguistic",
+   "_",
+   "_",
+   "_",
+   "Begin=1671.502",
+   "_",
+   "_",
+   "_",
+   "_"
+  ],
+  [
+   "1214-1",
+   "TOI065",
+   "1214",
+   "1",
+   "gli",
+   "gli",
+   "_",
+   "_",
+   "_",
+   "_",
+   "_",
+   "linguistic",
+   "_",
+   "_",
+   "_",
+   "_",
+   "_",
+   "_",
+   "_",
+   "_"
+  ],
+  [
+   "1214-2",
+   "TOI065",
+   "1214",
+   "2",
+   "abi~",
+   "abi~",
+   "_",
+   "_",
+   "_",
+   "_",
+   "_",
+   "linguistic",
+   "_",
+   "_",
+   "Interrupted=Yes",
+   "End=1672.059",
+   "_",
+   "_",
+   "_",
+   "_"
+  ]
+ ],
+ "enriched": [
+  "TOI065\tmh gli abi~"
+ ],
+ "orthographic": [
+  "TOI065\tmh gli abi~"
+ ],
+ "nosketch": "<conversation code=\"PTD010\" full_conversation=\"https://kiparla.github.io/KIParla-arti…\" type=\"intervista-semistrutturata\" duration=\"00:59:08\" duration_range=\"30-60 min\" participants_number=\"3\" participants=\"TOR001,TOI064,TOI065\" languages=\"italiano\" collection_point=\"TO\" year=\"2019\" unknown_participant=\"no\" linguistic_annotation=\"no\">\n<transcription_unit begin=\"1671502\" end=\"1672059\" audio_file=\"https://search.corpuskiparla.it/corpus…\" participant_code=\"TOI065\" participant_occupation=\"intell\" participant_gender=\"F\" participant_birth_region=\"piemonte\" participant_age_range=\"36-40\" participant_study_level=\"laurea\" report_url=\"https://github.com/KIParla/ParlaTO/iss…\" contains_code_variation=\"no\">\nmh\t1214-0\ngli\t1214-1\nabi~\t1214-2\n</transcription_unit>\n</conversation>"
+}

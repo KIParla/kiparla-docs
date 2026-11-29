@@ -1,0 +1,116 @@
+{
+ "module": "Stra-ParlaBO",
+ "conversation": "SBIB007",
+ "units": "535",
+ "tag": "v2.0.1",
+ "eaf": [
+  {
+   "tu_id": "535",
+   "speaker": "PSB056",
+   "start": 912830,
+   "end": 914518,
+   "values": {
+    "ref": "535",
+    "tx": "loro sempre sc(u)ola"
+   }
+  }
+ ],
+ "eaf_xml": "<TIME_ORDER>\n    <TIME_SLOT TIME_SLOT_ID=\"ts1064\" TIME_VALUE=\"912830\"/>\n    <TIME_SLOT TIME_SLOT_ID=\"ts1065\" TIME_VALUE=\"914518\"/>\n</TIME_ORDER>\n<TIER LINGUISTIC_TYPE_REF=\"ref-lt\" TIER_ID=\"ref@PSB056\">\n    <ANNOTATION>\n        <ALIGNABLE_ANNOTATION ANNOTATION_ID=\"a1071\" TIME_SLOT_REF1=\"ts1064\" TIME_SLOT_REF2=\"ts1065\">\n        <ANNOTATION_VALUE>535</ANNOTATION_VALUE>\n        </ALIGNABLE_ANNOTATION>\n    </ANNOTATION>\n</TIER>\n<TIER LINGUISTIC_TYPE_REF=\"tx-sa\" TIER_ID=\"tx@PSB056\" PARENT_REF=\"ref@PSB056\">\n    <ANNOTATION>\n        <REF_ANNOTATION ANNOTATION_ID=\"a1072\" ANNOTATION_REF=\"a1071\">\n        <ANNOTATION_VALUE>loro sempre sc(u)ola</ANNOTATION_VALUE>\n        </REF_ANNOTATION>\n    </ANNOTATION>\n</TIER>",
+ "tsv": [
+  [
+   "token_id",
+   "speaker",
+   "tu_id",
+   "id",
+   "span",
+   "form",
+   "lemma",
+   "upos",
+   "xpos",
+   "feats",
+   "deprel",
+   "type",
+   "meta_label",
+   "code_variation",
+   "jefferson_feats",
+   "align",
+   "prolongations",
+   "pace",
+   "guesses",
+   "overlaps"
+  ],
+  [
+   "535-0",
+   "PSB056",
+   "535",
+   "0",
+   "loro",
+   "loro",
+   "_",
+   "_",
+   "_",
+   "_",
+   "_",
+   "linguistic",
+   "_",
+   "_",
+   "_",
+   "Begin=912.83",
+   "_",
+   "_",
+   "_",
+   "_"
+  ],
+  [
+   "535-1",
+   "PSB056",
+   "535",
+   "1",
+   "sempre",
+   "sempre",
+   "_",
+   "_",
+   "_",
+   "_",
+   "_",
+   "linguistic",
+   "_",
+   "_",
+   "_",
+   "_",
+   "_",
+   "_",
+   "_",
+   "_"
+  ],
+  [
+   "535-2",
+   "PSB056",
+   "535",
+   "2",
+   "sc(u)ola",
+   "scuola",
+   "_",
+   "_",
+   "_",
+   "_",
+   "_",
+   "linguistic",
+   "_",
+   "_",
+   "Reduced=Yes",
+   "End=914.518",
+   "_",
+   "_",
+   "_",
+   "_"
+  ]
+ ],
+ "enriched": [
+  "PSB056\tloro sempre sc(u)ola"
+ ],
+ "orthographic": [
+  "PSB056\tloro sempre scuola"
+ ],
+ "nosketch": "<conversation code=\"SBIB007\" full_conversation=\"https://kiparla.github.io/KIParla-arti…\" type=\"intervista-semistrutturata\" duration=\"00:38:15\" duration_range=\"30-60 min\" participants_number=\"2\" participants=\"PSB005,PSB056\" languages=\"italiano,other\" collection_point=\"BO\" year=\"2025\" unknown_participant=\"sì\" community=\"bengali\" linguistic_annotation=\"no\">\n<transcription_unit begin=\"912830\" end=\"914518\" audio_file=\"https://search.corpuskiparla.it/corpus…\" participant_code=\"PSB056\" participant_occupation=\"non-qualif\" participant_gender=\"M\" participant_birth_region=\"bangladesh\" participant_age_range=\"66-70\" participant_study_level=\"dip-estero\" participant_mothertongue=\"bengalese\" participant_age_of_arrival_italy=\"31-35\" participant_years_in_italy=\"34-35\" report_url=\"https://github.com/KIParla/Stra-ParlaB…\" contains_code_variation=\"no\">\nloro\t535-0\nsempre\t535-1\nscuola\t535-2\n</transcription_unit>\n</conversation>"
+}

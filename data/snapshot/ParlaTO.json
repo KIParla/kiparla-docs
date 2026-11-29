@@ -1,0 +1,259 @@
+{
+ "name": "ParlaTO",
+ "tag": "v3.1.0",
+ "date": "2026-11-09",
+ "columns": {
+  "conversations": [
+   "code",
+   "type",
+   "duration",
+   "participants-number",
+   "participants",
+   "languages",
+   "collection-point",
+   "year",
+   "unknown-participant"
+  ],
+  "participants": [
+   "code",
+   "occupation",
+   "gender",
+   "conversations",
+   "birth-region",
+   "age-range",
+   "study-level"
+  ]
+ },
+ "conversations": 67,
+ "speakers": 99,
+ "hours": 49.5,
+ "types": {
+  "semistructured-interview": 67
+ },
+ "balance": {
+  "type": {
+   "Semi-structured interview": [
+    67,
+    178191,
+    485903
+   ]
+  },
+  "year": {
+   "Up to 2019": [
+    67,
+    178191,
+    485903
+   ]
+  },
+  "size": {
+   "3": [
+    20,
+    67721,
+    188178
+   ],
+   "5 or more": [
+    2,
+    4147,
+    12939
+   ],
+   "2": [
+    39,
+    82567,
+    215027
+   ],
+   "4": [
+    6,
+    23756,
+    69759
+   ]
+  },
+  "point": {
+   "Turin": [
+    67,
+    178191,
+    485903
+   ]
+  },
+  "languages": {
+   "With dialect": [
+    25,
+    87678,
+    232273
+   ],
+   "Italian only": [
+    42,
+    90513,
+    253630
+   ]
+  },
+  "gender": {
+   "F": [
+    54,
+    89089,
+    257705
+   ],
+   "M": [
+    44,
+    73118,
+    223971
+   ],
+   "Not available": [
+    0,
+    1610,
+    4227
+   ]
+  },
+  "age": {
+   "Up to 25": [
+    29,
+    38270,
+    112727
+   ],
+   "26–40": [
+    31,
+    64690,
+    194682
+   ],
+   "Over 60": [
+    25,
+    41350,
+    118392
+   ],
+   "41–60": [
+    12,
+    17702,
+    55350
+   ],
+   "Not available": [
+    1,
+    1806,
+    4752
+   ]
+  },
+  "occupation": {
+   "Students": [
+    27,
+    38589,
+    114575
+   ],
+   "Professionals": [
+    18,
+    40049,
+    117071
+   ],
+   "Other": [
+    17,
+    26903,
+    83725
+   ],
+   "Service workers": [
+    8,
+    11164,
+    35297
+   ],
+   "Unemployed": [
+    2,
+    2710,
+    8560
+   ],
+   "Retired": [
+    25,
+    42596,
+    121923
+   ],
+   "Not available": [
+    1,
+    1806,
+    4752
+   ]
+  },
+  "study": {
+   "University ongoing": [
+    26,
+    37545,
+    111223
+   ],
+   "Degree or PhD": [
+    19,
+    41726,
+    122025
+   ],
+   "Upper secondary diploma": [
+    37,
+    52551,
+    158484
+   ],
+   "Primary or middle school": [
+    16,
+    30386,
+    89944
+   ],
+   "Not available": [
+    0,
+    1610,
+    4227
+   ]
+  },
+  "birth-area": {
+   "North": [
+    77,
+    121703,
+    358399
+   ],
+   "South and islands": [
+    18,
+    36563,
+    108827
+   ],
+   "Centre": [
+    3,
+    3941,
+    14450
+   ],
+   "Not available": [
+    0,
+    1610,
+    4227
+   ]
+  }
+ },
+ "authors": [
+  "Massimo Cerruti",
+  "Eugenio Goria",
+  "Silvia Ballarè"
+ ],
+ "doi": "10.60760/unibo/parlato",
+ "license": "CC-BY-NC-SA-4.0",
+ "sample": "PTA001",
+ "treebank": [],
+ "tsv_files": 67,
+ "tokens": 485903,
+ "tsv_columns": [
+  "token_id",
+  "speaker",
+  "tu_id",
+  "id",
+  "span",
+  "form",
+  "lemma",
+  "upos",
+  "xpos",
+  "feats",
+  "deprel",
+  "type",
+  "meta_label",
+  "code_variation",
+  "jefferson_feats",
+  "align",
+  "prolongations",
+  "pace",
+  "guesses",
+  "overlaps"
+ ],
+ "markers": {
+  "#": 796
+ },
+ "level": 1,
+ "issues": [],
+ "changelog": "## v3.1.0 (2026-11-09)\n\n### What's Changed\n* fix(tsv): align shared TOD files with KIP; release 3.1.0 by @ellepannitto in https://github.com/KIParla/ParlaTO/pull/18\n\n\n[Full Changelog](https://github.com/KIParla/ParlaTO/compare/v3.0.0...v3.1.0)\n\n## v3.0.0 (2026-10-18)\n\n### What's changed in 3.0.0\n\nMajor release: the `code_variation` column of the `tsv/` files changes format, so files read with the previous schema need updating.\n\n* *`code_variation` column (breaking)*: `ContainsVariation=Yes` is written only for units that contain a code change; ordinary tokens have `_` (the old `ContainsVariation=No` is no longer written). `Code=`, `Language=` and `Nonce=Yes` are unchanged.\n* *Character offsets after elisions*: the position of the token features `guesses`, `pace`, `volume` and `overlaps` was shifted by one character after each elision (*l'esame*); values corrected in the `tsv/` files.\n* *Empty tokens*: tokens with an empty `form` (isolated brackets, markers attached to a space or to `=`) no longer exist; the transcription was corrected where needed. Token ids of the affected units were kept stable where possible.\n* *Stray `#`*: tokens consisting of or containing a stray `#` were corrected in the transcription.\n* Units made only of a marker (`#_`), with no content, were removed from the transcription for now; they are listed in the open issues for a decision.\n\n.eaf, linear files, validation page and `csv-metadata.json` regenerated.\n\n[Full Changelog](https://github.com/KIParla/ParlaTO/compare/v2.1.0...v3.0.0)\n\n## v2.1.0 (2026-10-15)\n\n### What's changed in 2.1.0\n\n* EAF: new layered structure. Each speaker has the tiers `ref@<speaker>` (time-aligned transcription units, value = `tu_id`) and `tx@<speaker>` (enriched transcription, the only text read back). The derived word-level tiers are no longer in the files (they are generated on request). The files are valid against the official EAFv3.0 schema.\n* Stable ids: unit and token ids no longer change when an `.eaf` is edited and synchronized back to the `tsv/` file. Annotations that the `.eaf` cannot carry (lemma, POS, `Language=` labels) are kept.\n* Unidentified speakers: placeholders made only of question marks (`??`, `???`, ...) in order of first appearance in each conversation, each with a row in `metadata/participants.tsv`; empty `form` values are written as `_`.\n* Corrected unit texts: `((P))` is now `(.)`; stray symbols (`°`, `>`, `<`) attached to the neighbouring word, glued words and punctuation inside words fixed, detached `eh`/`ah` attached, breath-like isolated `h` fixed.\n* Automatic validation of the tables against the CSVW schema on every push.\n\n[Full Changelog](https://github.com/KIParla/ParlaTO/compare/v2.0.0...v2.1.0)\n\n## v2.0.0 (2026-10-11)\n\n### What's changed in 2.0.0\n\n* Breaking: the `topic`, `participants-relationship` and `moderator` columns were removed from `metadata/conversations.tsv`\n* Breaking: the `variation` column of the `tsv/` files is now called `code_variation` and is a feature list holding all code_variation features of a token: `ContainsVariation=Yes|No` (unit level), `Code=Other|Unsure|Underspecified`, `Language=<ISO code>` and `Nonce=Yes`. It replaces the unit-level label (`none`/`some`/`unspecified`/`all`); `Language` and the `Variation=`/`Orthography=` features moved out of `jefferson_feats`\n* Breaking: the unit-initial `# ` / `#_ ` marker is now part of the `span` of the unit's first token, so the original transcription can be rebuilt from the `span` column\n* Breaking: the `unit` column was removed from the `tsv/` files (they now have 20 columns)\n* Normalization: spelling variants of interjections and discourse markers are standardized (e.g. `m` → `mh`, `mhm` and `mmh` → `mhmh`, `he` → `eh`, `va beh` → `vabbè`) and elision typos are corrected (e.g. `dell~` → `dell'`)\n* All files are UTF-8 (no BOM), LF line endings and Unicode NFC; `eaf/` is regenerated from `tsv/` (audio linked by relative path)\n* The 20 columns of the `tsv/` files are now fully documented, and `csv-metadata.json` and the enriched notation reference are updated\n\n[Full Changelog](https://github.com/KIParla/ParlaTO/compare/v1.1.1...v2.0.0)\n\n## v1.1.1 (2025-11-28)\n\n* Patch fix: intonation annotation values corrected in `jefferson_feats`\n\n## v1.1.0 (2025-11-28)\n\n* Major fix: wrong speaker attribution in linear-jefferson and linear-orthographic\n* Minor fix: empty turns in linear-orthographic were removed\n\n## v1.0.0 (2025-10-07)\n\n* First release"
+}

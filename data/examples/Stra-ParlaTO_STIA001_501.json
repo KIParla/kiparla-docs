@@ -1,0 +1,116 @@
+{
+ "module": "Stra-ParlaTO",
+ "conversation": "STIA001",
+ "units": "501",
+ "tag": "v2.0.0",
+ "eaf": [
+  {
+   "tu_id": "501",
+   "speaker": "PST200",
+   "start": 805929,
+   "end": 807266,
+   "values": {
+    "ref": "501",
+    "tx": "simile all'italiano?"
+   }
+  }
+ ],
+ "eaf_xml": "<TIME_ORDER>\n    <TIME_SLOT TIME_SLOT_ID=\"ts959\" TIME_VALUE=\"805929\"/>\n    <TIME_SLOT TIME_SLOT_ID=\"ts960\" TIME_VALUE=\"807266\"/>\n</TIME_ORDER>\n<TIER LINGUISTIC_TYPE_REF=\"ref-lt\" TIER_ID=\"ref@PST200\">\n    <ANNOTATION>\n        <ALIGNABLE_ANNOTATION ANNOTATION_ID=\"a998\" TIME_SLOT_REF1=\"ts959\" TIME_SLOT_REF2=\"ts960\">\n        <ANNOTATION_VALUE>501</ANNOTATION_VALUE>\n        </ALIGNABLE_ANNOTATION>\n    </ANNOTATION>\n</TIER>\n<TIER LINGUISTIC_TYPE_REF=\"tx-sa\" TIER_ID=\"tx@PST200\" PARENT_REF=\"ref@PST200\">\n    <ANNOTATION>\n        <REF_ANNOTATION ANNOTATION_ID=\"a999\" ANNOTATION_REF=\"a998\">\n        <ANNOTATION_VALUE>simile all'italiano?</ANNOTATION_VALUE>\n        </REF_ANNOTATION>\n    </ANNOTATION>\n</TIER>",
+ "tsv": [
+  [
+   "token_id",
+   "speaker",
+   "tu_id",
+   "id",
+   "span",
+   "form",
+   "lemma",
+   "upos",
+   "xpos",
+   "feats",
+   "deprel",
+   "type",
+   "meta_label",
+   "code_variation",
+   "jefferson_feats",
+   "align",
+   "prolongations",
+   "pace",
+   "guesses",
+   "overlaps"
+  ],
+  [
+   "501-0",
+   "PST200",
+   "501",
+   "0",
+   "simile",
+   "simile",
+   "_",
+   "_",
+   "_",
+   "_",
+   "_",
+   "linguistic",
+   "_",
+   "_",
+   "_",
+   "Begin=805.929",
+   "_",
+   "_",
+   "_",
+   "_"
+  ],
+  [
+   "501-1",
+   "PST200",
+   "501",
+   "1",
+   "all'",
+   "all'",
+   "_",
+   "_",
+   "_",
+   "_",
+   "_",
+   "linguistic",
+   "_",
+   "_",
+   "SpaceAfter=No",
+   "_",
+   "_",
+   "_",
+   "_",
+   "_"
+  ],
+  [
+   "501-2",
+   "PST200",
+   "501",
+   "2",
+   "italiano?",
+   "italiano",
+   "_",
+   "_",
+   "_",
+   "_",
+   "_",
+   "linguistic",
+   "_",
+   "_",
+   "Intonation=Rising",
+   "End=807.266",
+   "_",
+   "_",
+   "_",
+   "_"
+  ]
+ ],
+ "enriched": [
+  "PST200\tsimile all'italiano?"
+ ],
+ "orthographic": [
+  "PST200\tsimile all'italiano"
+ ],
+ "nosketch": "<conversation code=\"STIA001\" full_conversation=\"https://kiparla.github.io/KIParla-arti…\" type=\"intervista-semistrutturata\" duration=\"00:49:53\" duration_range=\"30-60 min\" participants_number=\"4\" participants=\"PST003,PST004,PST200,PST201\" languages=\"italiano,other\" collection_point=\"TO\" year=\"2025\" unknown_participant=\"sì\" community=\"moroccan\" linguistic_annotation=\"no\">\n<transcription_unit begin=\"805929\" end=\"807266\" audio_file=\"https://search.corpuskiparla.it/corpus…\" participant_code=\"PST200\" participant_occupation=\"stud\" participant_gender=\"F\" participant_birth_region=\"puglia\" participant_age_range=\"21-25\" participant_study_level=\"laurea\" participant_mothertongue=\"italiano\" participant_age_of_arrival_italy=\"N/A\" participant_years_in_italy=\"N/A\" report_url=\"https://github.com/KIParla/Stra-ParlaT…\" contains_code_variation=\"no\">\nsimile\t501-0\nall'\t501-1\n<g/>\nitaliano\t501-2\n</transcription_unit>\n</conversation>"
+}

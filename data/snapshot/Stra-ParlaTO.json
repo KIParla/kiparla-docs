@@ -1,0 +1,302 @@
+{
+ "name": "Stra-ParlaTO",
+ "tag": "v2.0.0",
+ "date": "2026-10-18",
+ "columns": {
+  "conversations": [
+   "code",
+   "type",
+   "duration",
+   "participants-number",
+   "participants",
+   "languages",
+   "collection-point",
+   "year",
+   "unknown-participant",
+   "community"
+  ],
+  "participants": [
+   "code",
+   "occupation",
+   "gender",
+   "conversations",
+   "birth-region",
+   "age-range",
+   "study-level",
+   "mothertongue",
+   "age-of-arrival-italy",
+   "years-in-italy"
+  ]
+ },
+ "conversations": 82,
+ "speakers": 139,
+ "hours": 48.5,
+ "types": {
+  "semistructured-interview": 51,
+  "free-conversation": 31
+ },
+ "balance": {
+  "type": {
+   "Semi-structured interview": [
+    51,
+    99456,
+    244535
+   ],
+   "Free conversation": [
+    31,
+    75050,
+    193440
+   ]
+  },
+  "year": {
+   "2023 onwards": [
+    82,
+    174506,
+    437975
+   ]
+  },
+  "size": {
+   "4": [
+    18,
+    46829,
+    118093
+   ],
+   "2": [
+    27,
+    47127,
+    116711
+   ],
+   "3": [
+    15,
+    29979,
+    71822
+   ],
+   "5 or more": [
+    22,
+    50571,
+    131349
+   ]
+  },
+  "point": {
+   "Turin": [
+    82,
+    174506,
+    437975
+   ]
+  },
+  "languages": {
+   "With another language": [
+    69,
+    155643,
+    389249
+   ],
+   "Italian only": [
+    13,
+    18863,
+    48726
+   ]
+  },
+  "community": {
+   "Moroccan": [
+    24,
+    56947,
+    135706
+   ],
+   "Peruvian": [
+    23,
+    60750,
+    156732
+   ],
+   "Romanian": [
+    35,
+    56809,
+    145537
+   ]
+  },
+  "gender": {
+   "F": [
+    97,
+    109242,
+    301324
+   ],
+   "M": [
+    42,
+    48347,
+    130785
+   ],
+   "Not available": [
+    0,
+    2639,
+    5819
+   ]
+  },
+  "age": {
+   "26–40": [
+    41,
+    59976,
+    162180
+   ],
+   "Up to 25": [
+    60,
+    56646,
+    160894
+   ],
+   "41–60": [
+    34,
+    37164,
+    98237
+   ],
+   "Over 60": [
+    4,
+    3803,
+    10798
+   ],
+   "Not available": [
+    0,
+    2639,
+    5819
+   ]
+  },
+  "occupation": {
+   "Unemployed": [
+    14,
+    11651,
+    28634
+   ],
+   "Service workers": [
+    23,
+    26705,
+    73164
+   ],
+   "Students": [
+    64,
+    68403,
+    193060
+   ],
+   "Technicians": [
+    13,
+    10761,
+    28263
+   ],
+   "Other": [
+    14,
+    12825,
+    33919
+   ],
+   "Professionals": [
+    10,
+    27181,
+    74907
+   ],
+   "Not available": [
+    1,
+    2701,
+    5981
+   ]
+  },
+  "study": {
+   "Foreign diploma": [
+    32,
+    29441,
+    77452
+   ],
+   "Upper secondary diploma": [
+    29,
+    29852,
+    85410
+   ],
+   "Degree or PhD": [
+    36,
+    65344,
+    178346
+   ],
+   "Primary or middle school": [
+    13,
+    10843,
+    28469
+   ],
+   "University ongoing": [
+    29,
+    22109,
+    62432
+   ],
+   "Not available": [
+    0,
+    2639,
+    5819
+   ]
+  },
+  "birth-area": {
+   "Abroad": [
+    86,
+    88804,
+    235438
+   ],
+   "North": [
+    42,
+    62748,
+    180025
+   ],
+   "Centre": [
+    3,
+    1134,
+    3631
+   ],
+   "South and islands": [
+    8,
+    4903,
+    13015
+   ],
+   "Not available": [
+    0,
+    2639,
+    5819
+   ]
+  }
+ },
+ "authors": [
+  "Beatrice Bernasconi",
+  "Eugenio Goria"
+ ],
+ "doi": "10.60760/unibo/stra-parlato",
+ "license": "CC-BY-NC-SA-4.0",
+ "sample": "STCA001",
+ "treebank": [],
+ "tsv_files": 82,
+ "tokens": 437975,
+ "tsv_columns": [
+  "token_id",
+  "speaker",
+  "tu_id",
+  "id",
+  "span",
+  "form",
+  "lemma",
+  "upos",
+  "xpos",
+  "feats",
+  "deprel",
+  "type",
+  "meta_label",
+  "code_variation",
+  "jefferson_feats",
+  "align",
+  "prolongations",
+  "pace",
+  "guesses",
+  "overlaps"
+ ],
+ "markers": {
+  "#_": 3135,
+  "#word": 7709,
+  "$word": 701,
+  "#*word": 1209,
+  "#": 4
+ },
+ "level": 2,
+ "issues": [
+  "participants: `occupation` has values outside the list: `unknown` (1)",
+  "participants: field `mothertongue` is not in the schema"
+ ],
+ "changelog": "## v2.0.0 (2026-10-18)\n\n### What's changed in 2.0.0\n\nMajor release: the `code_variation` column of the `tsv/` files changes format, so files read with the previous schema need updating.\n\n* *`code_variation` column (breaking)*: `ContainsVariation=Yes` is written only for units that contain a code change; ordinary tokens have `_` (the old `ContainsVariation=No` is no longer written). `Code=`, `Language=` and `Nonce=Yes` are unchanged.\n* *Character offsets after elisions*: the position of the token features `guesses`, `pace`, `volume` and `overlaps` was shifted by one character after each elision (*l'esame*); values corrected in the `tsv/` files.\n* *Empty tokens*: tokens with an empty `form` (isolated brackets, markers attached to a space or to `=`) no longer exist; the transcription was corrected where needed. Token ids of the affected units were kept stable where possible.\n* *Stray `#`*: tokens consisting of or containing a stray `#` were corrected in the transcription.\n* Units made only of a marker (`#_`), with no content, were removed from the transcription for now; they are listed in the open issues for a decision.\n\n.eaf, linear files, validation page and `csv-metadata.json` regenerated.\n\n[Full Changelog](https://github.com/KIParla/Stra-ParlaTO/compare/v1.1.1...v2.0.0)\n\n## v1.1.1 (2026-10-15)\n\n### What's changed in 1.1.1\n\n* Unintelligible tokens: 1 unintelligible token written `[((xxxx))]` in the original transcription (STIR019) are now `(xxx)`, with form `xxx` and type `unknown` (they were typed `nonverbalbehavior` because of the double parentheses). `.eaf` and linear files regenerated.\n\n[Full Changelog](https://github.com/KIParla/Stra-ParlaTO/compare/v1.1.0...v1.1.1)\n\n## v1.1.0 (2026-10-15)\n\n### What's changed in 1.1.0\n\n* EAF: new layered structure. Each speaker has the tiers `ref@<speaker>` (time-aligned transcription units, value = `tu_id`) and `tx@<speaker>` (enriched transcription, the only text read back), and `ft@<speaker>` (free translation). The derived word-level tiers are no longer in the files (they are generated on request). The files are valid against the official EAFv3.0 schema.\n* Stable ids: unit and token ids no longer change when an `.eaf` is edited and synchronized back to the `tsv/` file. Annotations that the `.eaf` cannot carry (lemma, POS, `Language=` labels) are kept.\n* Unidentified speakers: placeholders made only of question marks (`??`, `???`, ...) in order of first appearance in each conversation, each with a row in `metadata/participants.tsv`; empty `form` values are written as `_`.\n* Translations: the translation tier names are corrected; a translation of an untranscribed unit is tracked in an issue.\n* Corrected unit texts: stray symbols attached to the neighbouring word, glued words and punctuation inside words fixed.\n* Automatic validation of the tables against the CSVW schema on every push.\n\n[Full Changelog](https://github.com/KIParla/Stra-ParlaTO/compare/v1.0.0...v1.1.0)\n\n## v1.0.0 (2026-10-11)\n\n### First release of Stra-ParlaTO\n\nStra-ParlaTO collects conversations and semi-structured interviews recorded in Turin and its province, involving speakers of Italian as a foreign or second language. It was compiled within the \"DiverSIta – Diversity in spoken Italian\" project (PNRR, NextGenerationEU; PI: Caterina Mauri).\n\n* 82 conversations with 139 speakers, anonymized; collection year 2025\n* Conversation metadata include the `community` of the speakers (moroccan, romanian, peruvian)\n* Some conversations have a `_trad` tier with an Italian translation of the tokens produced in the speakers' other languages\n* Time-aligned ELAN files, verticalized `tsv/` files (20 columns, including the `code_variation` features), linearized `linear-enriched/` and `linear-orthographic/` texts, and CSVW metadata (`csv-metadata.json`)\n\n[Full Changelog](https://github.com/KIParla/Stra-ParlaTO/commits/v1.0.0)"
+}

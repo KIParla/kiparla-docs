@@ -1,0 +1,69 @@
+{
+ "module": "Stra-ParlaTO",
+ "conversation": "STCR015",
+ "units": "167",
+ "tag": "v2.0.0",
+ "eaf": [
+  {
+   "tu_id": "167",
+   "speaker": "environment",
+   "start": 222833,
+   "end": 227033,
+   "values": {
+    "ref": "167",
+    "tx": "((televisione))"
+   }
+  }
+ ],
+ "eaf_xml": "<TIME_ORDER>\n    <TIME_SLOT TIME_SLOT_ID=\"ts206\" TIME_VALUE=\"222833\"/>\n    <TIME_SLOT TIME_SLOT_ID=\"ts207\" TIME_VALUE=\"227033\"/>\n</TIME_ORDER>\n<TIER LINGUISTIC_TYPE_REF=\"ref-lt\" TIER_ID=\"ref@environment\">\n    <ANNOTATION>\n        <ALIGNABLE_ANNOTATION ANNOTATION_ID=\"a272\" TIME_SLOT_REF1=\"ts206\" TIME_SLOT_REF2=\"ts207\">\n        <ANNOTATION_VALUE>167</ANNOTATION_VALUE>\n        </ALIGNABLE_ANNOTATION>\n    </ANNOTATION>\n</TIER>\n<TIER LINGUISTIC_TYPE_REF=\"tx-sa\" TIER_ID=\"tx@environment\" PARENT_REF=\"ref@environment\">\n    <ANNOTATION>\n        <REF_ANNOTATION ANNOTATION_ID=\"a273\" ANNOTATION_REF=\"a272\">\n        <ANNOTATION_VALUE>((televisione))</ANNOTATION_VALUE>\n        </REF_ANNOTATION>\n    </ANNOTATION>\n</TIER>",
+ "tsv": [
+  [
+   "token_id",
+   "speaker",
+   "tu_id",
+   "id",
+   "span",
+   "form",
+   "lemma",
+   "upos",
+   "xpos",
+   "feats",
+   "deprel",
+   "type",
+   "meta_label",
+   "code_variation",
+   "jefferson_feats",
+   "align",
+   "prolongations",
+   "pace",
+   "guesses",
+   "overlaps"
+  ],
+  [
+   "167-0",
+   "environment",
+   "167",
+   "0",
+   "((televisione))",
+   "((televisione))",
+   "_",
+   "_",
+   "_",
+   "_",
+   "_",
+   "nonverbalbehavior",
+   "_",
+   "_",
+   "_",
+   "Begin=222.833|End=227.033",
+   "_",
+   "_",
+   "_",
+   "_"
+  ]
+ ],
+ "enriched": [
+  "environment\t((televisione))"
+ ],
+ "orthographic": []
+}

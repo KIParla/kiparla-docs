@@ -1,0 +1,150 @@
+{
+ "module": "KIPasti",
+ "conversation": "KPS016",
+ "units": "4-5",
+ "tag": "v3.0.1",
+ "eaf": [
+  {
+   "tu_id": "4",
+   "speaker": "PKP083",
+   "start": 6057,
+   "end": 6891,
+   "values": {
+    "ref": "4",
+    "tx": "assaggiare zio"
+   }
+  },
+  {
+   "tu_id": "5",
+   "speaker": "PKP084",
+   "start": 7061,
+   "end": 7613,
+   "values": {
+    "ref": "5",
+    "tx": "ah sì?"
+   }
+  }
+ ],
+ "eaf_xml": "<TIME_ORDER>\n    <TIME_SLOT TIME_SLOT_ID=\"ts9\" TIME_VALUE=\"6057\"/>\n    <TIME_SLOT TIME_SLOT_ID=\"ts10\" TIME_VALUE=\"6891\"/>\n    <TIME_SLOT TIME_SLOT_ID=\"ts11\" TIME_VALUE=\"7061\"/>\n    <TIME_SLOT TIME_SLOT_ID=\"ts12\" TIME_VALUE=\"7613\"/>\n</TIME_ORDER>\n<TIER LINGUISTIC_TYPE_REF=\"ref-lt\" TIER_ID=\"ref@PKP083\">\n    <ANNOTATION>\n        <ALIGNABLE_ANNOTATION ANNOTATION_ID=\"a9\" TIME_SLOT_REF1=\"ts9\" TIME_SLOT_REF2=\"ts10\">\n        <ANNOTATION_VALUE>4</ANNOTATION_VALUE>\n        </ALIGNABLE_ANNOTATION>\n    </ANNOTATION>\n</TIER>\n<TIER LINGUISTIC_TYPE_REF=\"tx-sa\" TIER_ID=\"tx@PKP083\" PARENT_REF=\"ref@PKP083\">\n    <ANNOTATION>\n        <REF_ANNOTATION ANNOTATION_ID=\"a10\" ANNOTATION_REF=\"a9\">\n        <ANNOTATION_VALUE>assaggiare zio</ANNOTATION_VALUE>\n        </REF_ANNOTATION>\n    </ANNOTATION>\n</TIER>\n<TIER LINGUISTIC_TYPE_REF=\"ref-lt\" TIER_ID=\"ref@PKP084\">\n    <ANNOTATION>\n        <ALIGNABLE_ANNOTATION ANNOTATION_ID=\"a11\" TIME_SLOT_REF1=\"ts11\" TIME_SLOT_REF2=\"ts12\">\n        <ANNOTATION_VALUE>5</ANNOTATION_VALUE>\n        </ALIGNABLE_ANNOTATION>\n    </ANNOTATION>\n</TIER>\n<TIER LINGUISTIC_TYPE_REF=\"tx-sa\" TIER_ID=\"tx@PKP084\" PARENT_REF=\"ref@PKP084\">\n    <ANNOTATION>\n        <REF_ANNOTATION ANNOTATION_ID=\"a12\" ANNOTATION_REF=\"a11\">\n        <ANNOTATION_VALUE>ah sì?</ANNOTATION_VALUE>\n        </REF_ANNOTATION>\n    </ANNOTATION>\n</TIER>",
+ "tsv": [
+  [
+   "token_id",
+   "speaker",
+   "tu_id",
+   "id",
+   "span",
+   "form",
+   "lemma",
+   "upos",
+   "xpos",
+   "feats",
+   "deprel",
+   "type",
+   "meta_label",
+   "code_variation",
+   "jefferson_feats",
+   "align",
+   "prolongations",
+   "pace",
+   "guesses",
+   "overlaps"
+  ],
+  [
+   "4-0",
+   "PKP083",
+   "4",
+   "0",
+   "assaggiare",
+   "assaggiare",
+   "_",
+   "_",
+   "_",
+   "_",
+   "_",
+   "linguistic",
+   "_",
+   "_",
+   "_",
+   "Begin=6.057",
+   "_",
+   "_",
+   "_",
+   "_"
+  ],
+  [
+   "4-1",
+   "PKP083",
+   "4",
+   "1",
+   "zio",
+   "zio",
+   "_",
+   "_",
+   "_",
+   "_",
+   "_",
+   "linguistic",
+   "_",
+   "_",
+   "_",
+   "End=6.891",
+   "_",
+   "_",
+   "_",
+   "_"
+  ],
+  [
+   "5-0",
+   "PKP084",
+   "5",
+   "0",
+   "ah",
+   "ah",
+   "_",
+   "_",
+   "_",
+   "_",
+   "_",
+   "linguistic",
+   "_",
+   "_",
+   "_",
+   "Begin=7.061",
+   "_",
+   "_",
+   "_",
+   "_"
+  ],
+  [
+   "5-1",
+   "PKP084",
+   "5",
+   "1",
+   "sì?",
+   "sì",
+   "_",
+   "_",
+   "_",
+   "_",
+   "_",
+   "linguistic",
+   "_",
+   "_",
+   "Intonation=Rising",
+   "End=7.613",
+   "_",
+   "_",
+   "_",
+   "_"
+  ]
+ ],
+ "enriched": [
+  "PKP083\tassaggiare zio",
+  "PKP084\tah sì?"
+ ],
+ "orthographic": [
+  "PKP083\tassaggiare zio",
+  "PKP084\tah sì"
+ ],
+ "nosketch": "<conversation code=\"KPS016\" full_conversation=\"https://kiparla.github.io/KIParla-arti…\" type=\"conversazione-libera:pasto\" duration=\"00:35:06\" duration_range=\"30-60 min\" participants_number=\"3\" participants=\"PKP084,PKP085,PKP083\" year=\"2022\" collection_point=\"CA\" collection_region=\"sardegna\" macro_region=\"south\" languages=\"italiano,dialetto\" unknown_participant=\"no\" linguistic_annotation=\"no\">\n<transcription_unit begin=\"6057\" end=\"6891\" audio_file=\"https://search.corpuskiparla.it/corpus…\" participant_code=\"PKP083\" participant_occupation=\"stud\" participant_gender=\"F\" participant_birth_region=\"sardegna\" participant_age_range=\"21-25\" participant_study_level=\"laurea-in-corso\" participant_L1=\"italian\" report_url=\"https://github.com/KIParla/KIPasti/iss…\" contains_code_variation=\"no\">\nassaggiare\t4-0\nzio\t4-1\n</transcription_unit>\n<transcription_unit begin=\"7061\" end=\"7613\" audio_file=\"https://search.corpuskiparla.it/corpus…\" participant_code=\"PKP084\" participant_occupation=\"tec\" participant_gender=\"M\" participant_birth_region=\"sardegna\" participant_age_range=\"51-55\" participant_study_level=\"phd\" participant_L1=\"italian\" report_url=\"https://github.com/KIParla/KIPasti/iss…\" contains_code_variation=\"no\">\nah\t5-0\nsì\t5-1\n</transcription_unit>\n</conversation>"
+}

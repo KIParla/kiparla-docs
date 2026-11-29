@@ -1,0 +1,128 @@
+{
+ "module": "KIPasti",
+ "conversation": "KPS017",
+ "units": "125-126",
+ "tag": "v3.0.1",
+ "eaf": [
+  {
+   "tu_id": "125",
+   "speaker": "PKP086",
+   "start": 114948,
+   "end": 115630,
+   "values": {
+    "ref": "125",
+    "tx": "[è ve:ro]"
+   }
+  },
+  {
+   "tu_id": "126",
+   "speaker": "PKP087",
+   "start": 115058,
+   "end": 115692,
+   "values": {
+    "ref": "126",
+    "tx": "[ce:rto]"
+   }
+  }
+ ],
+ "eaf_xml": "<TIME_ORDER>\n    <TIME_SLOT TIME_SLOT_ID=\"ts242\" TIME_VALUE=\"114948\"/>\n    <TIME_SLOT TIME_SLOT_ID=\"ts244\" TIME_VALUE=\"115058\"/>\n    <TIME_SLOT TIME_SLOT_ID=\"ts243\" TIME_VALUE=\"115630\"/>\n    <TIME_SLOT TIME_SLOT_ID=\"ts245\" TIME_VALUE=\"115692\"/>\n</TIME_ORDER>\n<TIER LINGUISTIC_TYPE_REF=\"ref-lt\" TIER_ID=\"ref@PKP086\">\n    <ANNOTATION>\n        <ALIGNABLE_ANNOTATION ANNOTATION_ID=\"a251\" TIME_SLOT_REF1=\"ts242\" TIME_SLOT_REF2=\"ts243\">\n        <ANNOTATION_VALUE>125</ANNOTATION_VALUE>\n        </ALIGNABLE_ANNOTATION>\n    </ANNOTATION>\n</TIER>\n<TIER LINGUISTIC_TYPE_REF=\"tx-sa\" TIER_ID=\"tx@PKP086\" PARENT_REF=\"ref@PKP086\">\n    <ANNOTATION>\n        <REF_ANNOTATION ANNOTATION_ID=\"a252\" ANNOTATION_REF=\"a251\">\n        <ANNOTATION_VALUE>[è ve:ro]</ANNOTATION_VALUE>\n        </REF_ANNOTATION>\n    </ANNOTATION>\n</TIER>\n<TIER LINGUISTIC_TYPE_REF=\"ref-lt\" TIER_ID=\"ref@PKP087\">\n    <ANNOTATION>\n        <ALIGNABLE_ANNOTATION ANNOTATION_ID=\"a253\" TIME_SLOT_REF1=\"ts244\" TIME_SLOT_REF2=\"ts245\">\n        <ANNOTATION_VALUE>126</ANNOTATION_VALUE>\n        </ALIGNABLE_ANNOTATION>\n    </ANNOTATION>\n</TIER>\n<TIER LINGUISTIC_TYPE_REF=\"tx-sa\" TIER_ID=\"tx@PKP087\" PARENT_REF=\"ref@PKP087\">\n    <ANNOTATION>\n        <REF_ANNOTATION ANNOTATION_ID=\"a254\" ANNOTATION_REF=\"a253\">\n        <ANNOTATION_VALUE>[ce:rto]</ANNOTATION_VALUE>\n        </REF_ANNOTATION>\n    </ANNOTATION>\n</TIER>",
+ "tsv": [
+  [
+   "token_id",
+   "speaker",
+   "tu_id",
+   "id",
+   "span",
+   "form",
+   "lemma",
+   "upos",
+   "xpos",
+   "feats",
+   "deprel",
+   "type",
+   "meta_label",
+   "code_variation",
+   "jefferson_feats",
+   "align",
+   "prolongations",
+   "pace",
+   "guesses",
+   "overlaps"
+  ],
+  [
+   "125-0",
+   "PKP086",
+   "125",
+   "0",
+   "[è",
+   "è",
+   "_",
+   "_",
+   "_",
+   "_",
+   "_",
+   "linguistic",
+   "_",
+   "_",
+   "_",
+   "Begin=114.948",
+   "_",
+   "_",
+   "_",
+   "0-1(887)"
+  ],
+  [
+   "125-1",
+   "PKP086",
+   "125",
+   "1",
+   "ve:ro]",
+   "vero",
+   "_",
+   "_",
+   "_",
+   "_",
+   "_",
+   "linguistic",
+   "_",
+   "_",
+   "_",
+   "End=115.63",
+   "1x1",
+   "_",
+   "_",
+   "0-4(887)"
+  ],
+  [
+   "126-0",
+   "PKP087",
+   "126",
+   "0",
+   "[ce:rto]",
+   "certo",
+   "_",
+   "_",
+   "_",
+   "_",
+   "_",
+   "linguistic",
+   "_",
+   "_",
+   "_",
+   "Begin=115.058|End=115.692",
+   "1x1",
+   "_",
+   "_",
+   "0-5(887)"
+  ]
+ ],
+ "enriched": [
+  "PKP086\t[è ve:ro]",
+  "PKP087\t[ce:rto]"
+ ],
+ "orthographic": [
+  "PKP086\tè vero",
+  "PKP087\tcerto"
+ ],
+ "nosketch": "<conversation code=\"KPS017\" full_conversation=\"https://kiparla.github.io/KIParla-arti…\" type=\"conversazione-libera:pasto\" duration=\"00:40:23\" duration_range=\"30-60 min\" participants_number=\"4\" participants=\"PKP085,PKP086,PKP087,PKP083\" year=\"2022\" collection_point=\"CA\" collection_region=\"sardegna\" macro_region=\"south\" languages=\"italiano,dialetto\" unknown_participant=\"no\" linguistic_annotation=\"no\">\n<transcription_unit begin=\"114948\" end=\"115630\" audio_file=\"https://search.corpuskiparla.it/corpus…\" participant_code=\"PKP086\" participant_occupation=\"pens\" participant_gender=\"M\" participant_birth_region=\"sardegna\" participant_age_range=\"81-85\" participant_study_level=\"med\" participant_L1=\"italian,dialect\" report_url=\"https://github.com/KIParla/KIPasti/iss…\" contains_code_variation=\"no\">\nè\t125-0\nvero\t125-1\n</transcription_unit>\n<transcription_unit begin=\"115058\" end=\"115692\" audio_file=\"https://search.corpuskiparla.it/corpus…\" participant_code=\"PKP087\" participant_occupation=\"pens\" participant_gender=\"F\" participant_birth_region=\"sardegna\" participant_age_range=\"81-85\" participant_study_level=\"med\" participant_L1=\"italian,dialect\" report_url=\"https://github.com/KIParla/KIPasti/iss…\" contains_code_variation=\"no\">\ncerto\t126-0\n</transcription_unit>\n</conversation>"
+}

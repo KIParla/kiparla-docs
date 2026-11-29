@@ -1,0 +1,55 @@
+# Input of scripts/sync_publications.py. Edit this file to curate the list;
+# data/publications.json is generated.
+
+# The publications that describe KIParla, as listed on kiparla.it/pubblicazioni/
+# (plus the ParlaTO module paper). They are shown first, as "how to cite" material.
+reference:
+  - authors: Ballarè, S., E. Goria & C. Mauri
+    year: 2022
+    title: Italiano parlato e variazione linguistica. Teoria e prassi nella costruzione del corpus KIParla
+    venue: Bologna, Pàtron Editore
+  - authors: Mauri, C., S. Ballarè, E. Goria & M. Cerruti
+    year: 2021
+    title: Il corpus KIParla
+    venue: Corpora e Studi Linguistici. Atti del LIV Congresso della Società di Linguistica Italiana, 109-118
+    url: https://doi.org/10.17469/O2106SLI000006
+  - authors: Ballarè, S. & C. Mauri
+    year: 2020
+    title: "La creazione del corpus KIParla: criteri metodologici e prospettive future"
+    venue: Rivista Italiana di Dialettologia 44, 53-69
+  - authors: Cerruti, M. & S. Ballarè
+    year: 2020
+    title: "ParlaTO: corpus del parlato di Torino"
+    venue: Bollettino dell'Atlante Linguistico Italiano 44, 171-196
+  - authors: Mauri, C., S. Ballarè, E. Goria, M. Cerruti & F. Suriano
+    year: 2019
+    title: "KIParla corpus: a new resource for spoken Italian"
+    venue: Proceedings of CLiC-it 2019
+  - authors: Ballarè, S., C. Mauri, M. Cerruti & E. Goria
+    year: 2019
+    title: Il corpus KIParla. Tra linguistica dei corpora e sociolinguistica dell'italiano
+    venue: Ricognizioni 6(12), 275-278
+    url: https://doi.org/10.13135/2384-8987/3989
+  - authors: Goria, E. & C. Mauri
+    year: 2018
+    title: "Il corpus KIParla: una nuova risorsa per lo studio dell'italiano parlato"
+    venue: CLUB Working Papers in Linguistics 2, 96-116
+
+# OpenAlex records of the reference publications: every work citing one of these is
+# collected. OpenAlex may hold several records for one publication.
+seeds:
+  - W2989925528   # KIParla corpus: a new resource for spoken Italian (2019)
+  - W2916970931   # Il corpus KIParla. Una nuova risorsa ... (2018)
+  - W3205615082   # La creazione del corpus KIParla (2020)
+  - W3011514689   # Il corpus KIParla. Tra linguistica dei corpora ... (2019)
+  - W3171370193   # ParlaTO: corpus del parlato di Torino (2020)
+
+# Works that also contain this word in their text are collected as "mentions".
+search: KIParla
+
+# Wrong matches: OpenAlex ids (W...) or DOIs to leave out.
+exclude: []
+
+# Publications that OpenAlex does not know or does not link. Fields: authors, year,
+# title, venue, url.
+extra: []

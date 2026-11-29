@@ -1,0 +1,191 @@
+{
+ "name": "ParlaBZ",
+ "tag": "v2.0.1",
+ "date": "2026-11-26",
+ "columns": {
+  "conversations": [
+   "code",
+   "type",
+   "duration",
+   "participants-number",
+   "participants",
+   "year",
+   "unknown-participant"
+  ],
+  "participants": [
+   "code",
+   "occupation",
+   "gender",
+   "conversations",
+   "school-region",
+   "age-range",
+   "study-level"
+  ]
+ },
+ "conversations": 10,
+ "speakers": 15,
+ "hours": 5.3,
+ "types": {
+  "semistructured-interview:linguistic-biography": 8,
+  "free-conversation:meal": 2
+ },
+ "balance": {
+  "type": {
+   "Free conversation": [
+    2,
+    4499,
+    11144
+   ],
+   "Semi-structured interview": [
+    8,
+    14426,
+    40073
+   ]
+  },
+  "year": {
+   "2020–2022": [
+    10,
+    18925,
+    51217
+   ]
+  },
+  "size": {
+   "4": [
+    1,
+    2751,
+    7613
+   ],
+   "2": [
+    9,
+    16174,
+    43604
+   ]
+  },
+  "gender": {
+   "M": [
+    6,
+    8126,
+    25211
+   ],
+   "F": [
+    9,
+    8929,
+    26006
+   ]
+  },
+  "age": {
+   "Up to 25": [
+    7,
+    8022,
+    24103
+   ],
+   "Over 60": [
+    1,
+    1131,
+    3181
+   ],
+   "26–40": [
+    6,
+    7463,
+    22583
+   ],
+   "41–60": [
+    1,
+    440,
+    1350
+   ]
+  },
+  "occupation": {
+   "Professionals": [
+    4,
+    4183,
+    13071
+   ],
+   "Students": [
+    7,
+    8901,
+    26736
+   ],
+   "Retired": [
+    1,
+    1131,
+    3181
+   ],
+   "Technicians": [
+    2,
+    2401,
+    6879
+   ],
+   "Other": [
+    1,
+    440,
+    1350
+   ]
+  },
+  "study": {
+   "Degree or PhD": [
+    12,
+    13898,
+    42075
+   ],
+   "Primary or middle school": [
+    2,
+    1570,
+    4531
+   ],
+   "University ongoing": [
+    1,
+    1587,
+    4611
+   ]
+  },
+  "school-area": {
+   "North": [
+    14,
+    16059,
+    48517
+   ],
+   "Abroad": [
+    1,
+    996,
+    2700
+   ]
+  }
+ },
+ "authors": [
+  "Daniela Veronesi",
+  "Alex Piovan"
+ ],
+ "doi": "10.5281/zenodo.20670120",
+ "license": "CC-BY-NC-SA-4.0",
+ "sample": "BXA4001",
+ "treebank": [],
+ "tsv_files": 10,
+ "tokens": 51217,
+ "tsv_columns": [
+  "token_id",
+  "speaker",
+  "tu_id",
+  "id",
+  "span",
+  "form",
+  "lemma",
+  "upos",
+  "xpos",
+  "feats",
+  "deprel",
+  "type",
+  "meta_label",
+  "code_variation",
+  "jefferson_feats",
+  "align",
+  "prolongations",
+  "pace",
+  "guesses",
+  "overlaps"
+ ],
+ "markers": {},
+ "level": 0,
+ "issues": [],
+ "changelog": "## v2.0.1 (2026-11-26)\n\n### What's Changed\n* Release 2.0.1: BZ004 study level primary-school by @ellepannitto in https://github.com/KIParla/ParlaBZ/pull/15\n\n\n[Full Changelog](https://github.com/KIParla/ParlaBZ/compare/v2.0.0...v2.0.1)\n\n## v2.0.0 (2026-10-18)\n\n### What's changed in 2.0.0\n\nMajor release: the `code_variation` column of the `tsv/` files changes format, so files read with the previous schema need updating.\n\n* *`code_variation` column (breaking)*: `ContainsVariation=Yes` is written only for units that contain a code change; ordinary tokens have `_` (the old `ContainsVariation=No` is no longer written). `Code=`, `Language=` and `Nonce=Yes` are unchanged.\n* *Character offsets after elisions*: the position of the token features `guesses`, `pace`, `volume` and `overlaps` was shifted by one character after each elision (*l'esame*); values corrected in the `tsv/` files.\n* *Empty tokens*: tokens with an empty `form` (isolated brackets, markers attached to a space or to `=`) no longer exist; the transcription was corrected where needed. Token ids of the affected units were kept stable where possible.\n* *Stray `#`*: tokens consisting of or containing a stray `#` were corrected in the transcription.\n* Units made only of a marker (`#_`), with no content, were removed from the transcription for now; they are listed in the open issues for a decision.\n\n.eaf, linear files, validation page and `csv-metadata.json` regenerated.\n\n[Full Changelog](https://github.com/KIParla/ParlaBZ/compare/v1.1.0...v2.0.0)\n\n## v1.1.0 (2026-10-15)\n\n### What's changed in 1.1.0\n\n* EAF: new layered structure. Each speaker has the tiers `ref@<speaker>` (time-aligned transcription units, value = `tu_id`) and `tx@<speaker>` (enriched transcription, the only text read back). The derived word-level tiers are no longer in the files (they are generated on request). The files are valid against the official EAFv3.0 schema.\n* Stable ids: unit and token ids no longer change when an `.eaf` is edited and synchronized back to the `tsv/` file. Annotations that the `.eaf` cannot carry (lemma, POS, `Language=` labels) are kept.\n* Unidentified speakers: placeholders made only of question marks (`??`, `???`, ...) in order of first appearance in each conversation, each with a row in `metadata/participants.tsv`; empty `form` values are written as `_`.\n* Inhalations: the isolated `h` tokens are Jefferson inhalations (`.h`). The text is restored to `.h` and the token `type` is `nonverbalbehavior` instead of `linguistic` (`nonverbal_tokens.inhalation` in the module configuration); two linguistic `h` (BZA5006 unit 506, BZA5005 unit 188) were checked individually.\n* Corrected unit texts: stray symbols attached to the neighbouring word, glued words and punctuation inside words fixed.\n* Automatic validation of the tables against the CSVW schema on every push.\n\n[Full Changelog](https://github.com/KIParla/ParlaBZ/compare/v1.0.0...v1.1.0)\n\n## v1.0.0 (2026-10-11)\n\n### First release of ParlaBZ\n\nParlaBZ collects spoken Italian from South Tyrol (Alto Adige), recorded between 2020 and 2022 in the project \"Interazioni simmetriche e asimmetriche: un corpus di italiano parlato in Alto Adige\" (PI: D. Veronesi, Free University of Bozen-Bolzano).\n\n* 10 conversations (about 5 hours): 8 semi-structured interviews and 2 free conversations (mealtime), with 15 speakers\n* Transcriptions in the KIParla enriched notation, anonymized, with time-aligned ELAN files\n* Verticalized `tsv/` files (20 columns, including the `code_variation` features), linearized `linear-enriched/` and `linear-orthographic/` texts, and CSVW metadata (`csv-metadata.json`)\n* Speaker and conversation metadata in `metadata/`\n\n[Full Changelog](https://github.com/KIParla/ParlaBZ/commits/v1.0.0)"
+}

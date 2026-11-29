@@ -1,0 +1,94 @@
+{
+ "module": "Stra-ParlaTO",
+ "conversation": "STIA016",
+ "units": "48",
+ "tag": "v2.0.0",
+ "eaf": [
+  {
+   "tu_id": "48",
+   "speaker": "PST078",
+   "start": 93580,
+   "end": 94860,
+   "values": {
+    "ref": "48",
+    "tx": "#*el contadino"
+   }
+  }
+ ],
+ "eaf_xml": "<TIME_ORDER>\n    <TIME_SLOT TIME_SLOT_ID=\"ts69\" TIME_VALUE=\"93580\"/>\n    <TIME_SLOT TIME_SLOT_ID=\"ts70\" TIME_VALUE=\"94860\"/>\n</TIME_ORDER>\n<TIER LINGUISTIC_TYPE_REF=\"ref-lt\" TIER_ID=\"ref@PST078\">\n    <ANNOTATION>\n        <ALIGNABLE_ANNOTATION ANNOTATION_ID=\"a83\" TIME_SLOT_REF1=\"ts69\" TIME_SLOT_REF2=\"ts70\">\n        <ANNOTATION_VALUE>48</ANNOTATION_VALUE>\n        </ALIGNABLE_ANNOTATION>\n    </ANNOTATION>\n</TIER>\n<TIER LINGUISTIC_TYPE_REF=\"tx-sa\" TIER_ID=\"tx@PST078\" PARENT_REF=\"ref@PST078\">\n    <ANNOTATION>\n        <REF_ANNOTATION ANNOTATION_ID=\"a84\" ANNOTATION_REF=\"a83\">\n        <ANNOTATION_VALUE>#*el contadino</ANNOTATION_VALUE>\n        </REF_ANNOTATION>\n    </ANNOTATION>\n</TIER>",
+ "tsv": [
+  [
+   "token_id",
+   "speaker",
+   "tu_id",
+   "id",
+   "span",
+   "form",
+   "lemma",
+   "upos",
+   "xpos",
+   "feats",
+   "deprel",
+   "type",
+   "meta_label",
+   "code_variation",
+   "jefferson_feats",
+   "align",
+   "prolongations",
+   "pace",
+   "guesses",
+   "overlaps"
+  ],
+  [
+   "48-0",
+   "PST078",
+   "48",
+   "0",
+   "#*el",
+   "el",
+   "_",
+   "_",
+   "_",
+   "_",
+   "_",
+   "linguistic",
+   "_",
+   "ContainsVariation=Yes|Code=Unsure|Language=NO_ISO_CODE",
+   "_",
+   "Begin=93.58",
+   "_",
+   "_",
+   "_",
+   "_"
+  ],
+  [
+   "48-1",
+   "PST078",
+   "48",
+   "1",
+   "contadino",
+   "contadino",
+   "_",
+   "_",
+   "_",
+   "_",
+   "_",
+   "linguistic",
+   "_",
+   "ContainsVariation=Yes",
+   "_",
+   "End=94.86",
+   "_",
+   "_",
+   "_",
+   "_"
+  ]
+ ],
+ "enriched": [
+  "PST078\t#*el contadino"
+ ],
+ "orthographic": [
+  "PST078\t#*el contadino"
+ ],
+ "nosketch": "<conversation code=\"STIA016\" full_conversation=\"https://kiparla.github.io/KIParla-arti…\" type=\"intervista-semistrutturata\" duration=\"00:23:15\" duration_range=\"15-30 min\" participants_number=\"2\" participants=\"PST078,PST223\" languages=\"italiano,other\" collection_point=\"TO\" year=\"2025\" unknown_participant=\"sì\" community=\"moroccan\" linguistic_annotation=\"no\">\n<transcription_unit begin=\"93580\" end=\"94860\" audio_file=\"https://search.corpuskiparla.it/corpus…\" participant_code=\"PST078\" participant_occupation=\"disocc\" participant_gender=\"F\" participant_birth_region=\"marocco\" participant_age_range=\"51-55\" participant_study_level=\"med\" participant_mothertongue=\"arabo\" participant_age_of_arrival_italy=\"41-45\" participant_years_in_italy=\"08-09\" report_url=\"https://github.com/KIParla/Stra-ParlaT…\" contains_code_variation=\"sì\">\n#*el\t48-0\t\t\tincerto\ncontadino\t48-1\n</transcription_unit>\n</conversation>"
+}

@@ -1,0 +1,56 @@
+name: Build and deploy
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+  repository_dispatch:
+    types: [module-released]
+  schedule:
+    - cron: "30 4 * * *"   # catches releases even if no dispatch arrives
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install -r requirements.txt
+      # pull requests use the committed snapshot; deploys read the latest releases
+      - if: github.event_name != 'pull_request'
+        run: python scripts/sync_modules.py --clone
+      # same releases as the snapshot above
+      - if: github.event_name != 'pull_request'
+        run: python scripts/sync_examples.py --clone
+      # if OpenAlex is unavailable, publish the committed list
+      - if: github.event_name != 'pull_request'
+        run: python scripts/sync_publications.py
+        continue-on-error: true
+      - run: python build.py --search
+      - if: github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    if: github.event_name != 'pull_request'
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
