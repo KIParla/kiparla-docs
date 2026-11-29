@@ -163,10 +163,12 @@ convenzioni attuali.
   completa, togliere le note *Work in progress* in *General principles* e in *Transcription units
   and tokens*.
 
-- [ ] **Errore su `pace`:** quando due tratti veloci sono vicini (`>…< parola >…<`), le parole in
-  mezzo risultano `Slow`, perché `<` e `>` vengono letti come un tratto lento (visto in ParlaTO
-  `PTA001`, unità 378). Una ricerca automatica, non verificata a mano, segnala circa 793 unità nei
-  sette moduli. Va corretto in `tools`.
+- [x] **Errore su `pace` e numero di span:** quando due tratti veloci sono vicini (`>…< parola >…<`), le parole in
+  mezzo risultavano `Slow`, perché `<` e `>` venivano letti come un tratto lento (visto in ParlaTO
+  `PTA001`, unità 378), e `serialize.py` appendeva un numero tra parentesi `(N)` anche a `pace`.
+  Entrambi corretti in `tools` (`normalize.extract_pace_spans`, `data.py`, `refresh_positions.py`,
+  `serialize.py`) e rigenerati nei sette moduli su `main` (nuovi tag locali `v3.0.2`/`v2.0.2`/`v3.1.1`/`v2.0.1`,
+  in attesa di push).
 - [ ] **Intervalli fuori dalla parola:** in alcune righe la fine di `overlaps`, `pace` o `guesses`
   supera la lunghezza di `form`. Da controllare. La pagina *Vertical (TSV) files* descrive inoltre
   alcune fini come incluse, mentre nei dati sono escluse: da correggere.

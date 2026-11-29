@@ -11,9 +11,9 @@ topic: pace
 
 ## Examples from the corpus {#examples}
 
-{{ example KIP TOD1005 332 }}
+{{ example KIP TOD1002 993 }}
 
-{{ example KIPasti KPN016 337 }}
+{{ example KIP TOD1005 591 }}
 
 {{ example ParlaTO PTA001 378 }}
 

@@ -169,7 +169,7 @@ def decode(token, highlight, show):
         mark_span(range(opening, closing + 1), form_too=True)
     elif "range" in highlight:
         column, (opening, closing) = highlight["column"], highlight["range"]
-        m = re.search(r"(\d+)-(\d+)\(", token[column])
+        m = re.search(r"(\d+)-(\d+)(?:\(|$|\||,)", token[column])
         if not m:
             return None
         start, end = int(m[1]), int(m[2])

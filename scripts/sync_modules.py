@@ -189,8 +189,15 @@ def snapshot(name, repo, schema, treebank):
         data["issues"].append(f"the tsv files have {len(headers)} different headers")
     # the changelog entry of a release is committed on main *after* the tag
     log = next((v for k, v in files.items() if k.endswith("changelog.adoc")), "")
+    ref = "origin/main"
     try:
-        log = git(repo, "show", "origin/main:docs/modules/ROOT/pages/changelog.adoc")
+        if subprocess.run(["git", "-C", str(repo), "merge-base", "--is-ancestor", "origin/main", "main"],
+                          capture_output=True).returncode == 0:
+            ref = "main"
+    except OSError:
+        pass
+    try:
+        log = git(repo, "show", f"{ref}:docs/modules/ROOT/pages/changelog.adoc")
     except subprocess.CalledProcessError:
         pass
     data["changelog"] = changelog_md(log)

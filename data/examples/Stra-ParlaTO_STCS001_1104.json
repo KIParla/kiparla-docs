@@ -2,7 +2,7 @@
  "module": "Stra-ParlaTO",
  "conversation": "STCS001",
  "units": "1104",
- "tag": "v2.0.0",
+ "tag": "v2.0.1",
  "eaf": [
   {
    "tu_id": "1104",

@@ -43,8 +43,8 @@ volume:
 pace:
   summary: "the characters involved, in the `pace` column"
   cards:
-    - {token: "KIP TOD1005 332-0", highlight: {range: [">", "<"], column: pace}, show: [pace=Fast=0-3(0)]}
-    - {token: "KIP TOD1005 332-3", highlight: {range: ["<", ">"], column: pace}, show: [pace=Slow=0-6(0)]}
+    - {token: "KIP TOD1002 993-2", highlight: {range: [">", "<"], column: pace}, show: [pace=Fast=6-15]}
+    - {token: "KIP TOD1005 591-6", highlight: {range: ["<", ">"], column: pace}, show: [pace=Slow=5-13]}
 overlap:
   summary: "the characters involved, in the `overlaps` column"
   cards:

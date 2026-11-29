@@ -9,7 +9,7 @@ How each convention of the [transcription](../transcription/index.md) is kept in
 
 Each card shows a real token: the `span`, the `form` and the value recorded, with matching colours.
 Positions in a value refer to the characters of `form` and count from 0; in a range `start-end` the
-end is **excluded**, and the number in brackets identifies the stretch.
+end is **excluded**, and the number in brackets (on `guesses` and `overlaps`) identifies the stretch.
 
 ## Intonation {#intonation}
 
@@ -55,10 +55,6 @@ Each token of the stretch records the characters involved, as `Fast=…` or `Slo
 Guideline: [pace](../transcription/pace.md).
 
 {{ tsv_encoding pace }}
-
-> **Known issue.** When two fast stretches are close, as in `>non è che son< particolarmente >legato a
-> torino<`, the words between them can be recorded as `Slow`, because the closing `<` and the next
-> opening `>` are read as the marks of a slow stretch.
 
 ## Interrupted tokens {#interrupted}
 
