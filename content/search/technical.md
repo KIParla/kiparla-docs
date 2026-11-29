@@ -133,7 +133,7 @@ python tools/tsv2vert.py \
 | `--issues-base-url` | GitHub org/user for the per-transcription-unit `report_url` link (`<issues-base-url>/<MODULE>/issues/new?…`). Defaults to <a href="https://github.com/KIParla" class="bare"><code>https://github.com/KIParla</code></a>. Pass `""` to omit `report_url` entirely. |
 | `--translations-dir` | Directory of `<CODE>.translations.json` files. A translated transcription unit then gets a `translation` structure attribute. Defaults to a `translations/` directory next to each input file’s `tsv/` directory, so it is picked up automatically when the module has one. See [\[translations\]](#translations). |
 
-The output carries four positional attributes per token line — `word` \<tab\> `token_id` \<tab\> `lemma` \<tab\> `upos` (`lemma`/`upos` passed through from the source TSV, empty when absent). Short pauses and non-verbal behaviour are emitted as the zero-width tags `<pause/>` / `<nvb descr="…"/>` rather than tokens, `<g/>` marks glue, and each `<conversation>` gets `linguistic_annotation="sì"`/`"no"`. See [Pauses and non-verbal behaviour](#pauses-and-nvb), [Linguistic annotation](#linguistic-annotation) and [Corpus schema](#corpus-schema) for the full format.
+The output carries **7** positional attributes per token line in individual module corpora — `word` \<tab\> `token_id` \<tab\> `span` \<tab\> `lemma` \<tab\> `upos` \<tab\> `variety` \<tab\> `nonce` — and **5** in the aggregated `KIParla` corpus (`variety` and `nonce` omitted; `span` keeps the raw transcribed token, while `lemma`/`upos` are passed through from the source TSV and currently empty). Short pauses and non-verbal behaviour are emitted as the zero-width tags `<pause/>` / `<nvb descr="…"/>` rather than tokens, `<g/>` marks glue, and each `<conversation>` gets `linguistic_annotation="sì"`/`"no"`. See [NoSketch vertical](../core/format/nosketch.md), [Pauses and non-verbal behaviour](#pauses-and-nvb), [Linguistic annotation](#linguistic-annotation) and [Corpus schema](#corpus-schema) for the full format.
 
 ### Translation table {#_translation_table}
 
@@ -169,7 +169,7 @@ A plain UTF-8 text file, one token per line, with XML-like structure tags. It li
 
 #### Structure {#_structure}
 
-`<conversation>` elements at the top level (there is no corpus-root element). Each speaker turn is a `<transcription_unit>` nested inside the conversation. Every token line has **four** tab-separated positional attributes — `word`, `token_id`, `lemma`, `upos` (`lemma`/`upos` empty when the token is not annotated — see [Linguistic annotation (lemma + PoS)](#linguistic-annotation)).
+`<conversation>` elements at the top level (there is no corpus-root element). Each speaker turn is a `<transcription_unit>` nested inside the conversation. Every token line has **7** tab-separated positional attributes in module corpora (`word`, `token_id`, `span`, `lemma`, `upos`, `variety`, `nonce`) and **5** in the `KIParla` aggregate (`word`, `token_id`, `span`, `lemma`, `upos`). `lemma` and `upos` are empty everywhere at present (see [Linguistic annotation (lemma + PoS)](#linguistic-annotation)).
 
 Three zero-width tags mark things that are **not** tokens and so do not occupy a corpus position:
 
@@ -196,15 +196,15 @@ See [Pauses and non-verbal behaviour](#pauses-and-nvb) for why pauses and NVB ar
     participant_code="BO026" participant_occupation="intell"
     participant_gender="F" participant_school_region="basilicata"
     participant_age_range="56-60">
-prenotato   20-2
+prenotato	20-2	prenotato				
 <pause/>
-in  20-4
+in	20-4	in				
 <nvb descr="ride"/>
 </transcription_unit>
 </conversation>
 ```
 
-(token line = `word` \<tab\> `token_id` \<tab\> `lemma` \<tab\> `upos`; the last two are empty here.)
+(token line = `word` \<tab\> `token_id` \<tab\> `span` \<tab\> `lemma` \<tab\> `upos` \<tab\> `variety` \<tab\> `nonce`; the last four are empty here.)
 
 #### Attributes follow the metadata {#attributes-follow-the-metadata}
 
@@ -251,8 +251,11 @@ DOCSTRUCTURE conversation
 
 ATTRIBUTE word
 ATTRIBUTE token_id { LABEL "Token ID" }
-ATTRIBUTE lemma    { LABEL "Lemma" }   # positional cols 3 and 4; empty when
-ATTRIBUTE upos     { LABEL "PoS" }     # the token is not annotated
+ATTRIBUTE span     { LABEL "Trascrizione (span)" }
+ATTRIBUTE lemma    { LABEL "Lemma" }   # cols 4 and 5; empty when unannotated
+ATTRIBUTE upos     { LABEL "PoS" }
+ATTRIBUTE variety  { LABEL "Codice (token)" }                        # module corpora only
+ATTRIBUTE nonce    { LABEL "Forma occasionale/non standard (token)" } # module corpora only
 ATTRIBUTE lc {                       # dynamic lowercase of word, for TRANSQUERY
     LABEL "word (lowercase)"
     DYNAMIC utf8lowercase
@@ -312,9 +315,12 @@ Lists the attributes offered as subcorpus filters in the UI. It must not contain
 
 | Corpus | Extra `<conversation>` attributes | `participant_*` attributes |
 |----|----|----|
-| `KIP`, `ParlaBO`, `ParlaTO` | — (base set) | `…​_occupation`, `…​_gender`, `…​_school_region`, `…​_age_range` |
+| `KIP` | — (base set) | `…​_occupation`, `…​_gender`, `…​_school_region`, `…​_age_range` |
+| `ParlaBO`, `ParlaTO` | adds `languages` (`MULTIVALUE "1"`, `MULTISEP ","`) | `…​_occupation`, `…​_gender`, `…​_birth_region`, `…​_age_range`, `…​_study_level` (+ `…​_L1` in `ParlaBO`) |
+| `ParlaBZ` | omits `collection_point` | `…​_occupation`, `…​_gender`, `…​_school_region`, `…​_age_range`, `…​_study_level` |
 | `KIParla` (aggregated) | only what every module has (see [The aggregated corpus](#aggregate-attributes)) | `…​_occupation`, `…​_gender`, `…​_age_range` |
-| `KIPasti` | adds `collection_region`, `macro_region`, `languages` (`MULTIVALUE "1"`, `MULTISEP ","`) | `birth_region`; adds `…​_study_level`, `…​_L1` |
+| `KIPasti` | adds `collection_region`, `macro_region`, `languages` (`MULTIVALUE "1"`, `MULTISEP ","`) | `…​_birth_region`, `…​_study_level`, `…​_L1` (plus shared trio) |
+| `StraParlaBO`, `StraParlaTO` | adds `languages` (`MULTIVALUE`), `community` | `…​_birth_region`, `…​_study_level`, `…​_mothertongue`, `…​_age_of_arrival_italy`, `…​_years_in_italy` (plus shared trio) |
 
 The base `<conversation>` set is `type`, `duration` (`MAXLISTSIZE "0"`), `participants_number`, `participants` (`MULTIVALUE "1"`, `MULTISEP ","`), `year`, `collection_point`, plus the generated `code` and `full_conversation`, `linguistic_annotation` and `duration_range`. The `unknown-participant` metadata column is not indexed (`NOT_INDEXED` in `tsv2vert.py`).
 
@@ -324,19 +330,17 @@ The base `<conversation>` set is `type`, `duration` (`MAXLISTSIZE "0"`), `partic
 
 #### The aggregated corpus {#aggregate-attributes}
 
-`KIParla` offers only the attributes that **every** module registry declares: a filter that exists for some modules but not for others would silently give wrong counts, so it is left out (today: `collection_point`, `participant_birth_region`, `participant_study_level`, the `translation`, the code-variation attributes `contains_code_variation`, `variety` and `nonce`, and the module-specific columns). The rule is applied by `tsv2vert.py --common-attrs-of <registry> …` to the vertical and by `registry_attrs.py prune` to the registry (including `SUBCORPATTRS`), always from the module registries, so a new module with fewer attributes narrows the aggregate by itself, which is therefore always at annotation level 0. The `word` forms still carry the `#`, `#*` and `$` markers of the transcription.
+`KIParla` offers only the attributes that **every** module registry declares: a filter that exists for some modules but not for others would silently give wrong counts, so it is left out (today: `collection_point`, `participant_birth_region`, `participant_study_level`, `translation`, the code-variation attributes `contains_code_variation`, `variety` and `nonce`, and the module-specific columns). The rule is applied by `tsv2vert.py --common-attrs-of <registry> …` to the vertical and by `registry_attrs.py prune` to the registry (including `SUBCORPATTRS`), always from the module registries, so a new module with fewer attributes narrows the aggregate by itself, which is therefore always at annotation level 0. On `word` the `#`, `#*` and `$` prefixes are stripped as well (`span` keeps what appeared in the source transcription).
 
 An attribute declared in the registry but never present in the vertical file makes `compilecorp` warn (`structure attribute … never present`); drop it from that corpus’s registry (attribute values are in Italian: `sì`/`no`, and `altro`/`incerto`/`non specificato` for `variety`).
 
 ### Linguistic annotation (lemma + PoS) {#linguistic-annotation}
 
-Some conversations are lemmatised and PoS-tagged (via the [KIParla Forest](../core/annotation/syntax.md) treebank, merged back into the module data). Coverage is **partial** — often only a sample of turns in a conversation, and none at all in some modules.
+Once conversations are lemmatised and PoS-tagged (via the [KIParla Forest](../core/annotation/syntax.md) treebank, merged back into the module data), `tsv2vert.py` passes `lemma` and `upos` through from the source `.vert.tsv` (in current releases, these columns are empty across all corpora):
 
-`tsv2vert.py` passes this through from the source `.vert.tsv`:
+- each token line gets `lemma` and `upos` as positional attributes 4 and 5 (after `word`, `token_id`, `span`; empty when `_` or missing);
 
-- each token line gets `lemma` and `upos` as positional attributes 3 and 4 (empty for un-annotated tokens);
-
-- each `<conversation>` gets `linguistic_annotation="sì"` if **any** of its tokens has a UPOS tag, otherwise `"no"`.
+- each `<conversation>` gets `linguistic_annotation="sì"` if **any** of its tokens has a non-empty `upos` tag, otherwise `"no"` (`no` everywhere in current releases).
 
 Query examples:
 
@@ -344,8 +348,6 @@ Query examples:
 [upos="VERB" & lemma="andare"]
 [lemma="casa"] within <conversation linguistic_annotation="sì" />
 ```
-
-The `lemma` column is always populated with the normalised word form and is upgraded to the true lemma only where the token is annotated; `upos` is the reliable signal for "this token was analysed".
 
 To add more layers later (`xpos`, `feats`, …), extend `LINGUISTIC_ATTRS` in `tsv2vert.py` and add the matching positional `ATTRIBUTE` lines, in the same order, to every registry.
 
@@ -375,13 +377,13 @@ The transcription marks other varieties and nonce forms with `#`, `#*`, `#_`, a 
 
 | Attribute | Meaning |
 |----|----|
-| positional `variety` | `altro` for a `#`-marked word and for every word covered by a `#_` marker (from the marker to the end of the unit; the whole unit when it is unit-initial); `incerto` for a `#*` word (a code assignable to more than one language); `non specificato` for the words of a unit that starts with `` # +` (code-switching that cannot be attributed to specific words); empty otherwise. It is the `Code` feature of the `code_variation` column of the `vert.tsv`. An explicit ` ``<span class="mark">`` `/` ``</span>**`` ` inside a `# ` unit keeps its own label. The `word` value keeps the ` ``<span class="mark">`` `/` ``</span>**`+` prefix for `altro` and `incerto`, so it is queryable both ways. |
-| positional `nonce` | `sì` for a `$` word (a nonce / non-standard form, **not** a code change); its `word` value keeps the `$` prefix. It is independent of `variety`. |
+| positional `variety` | `altro` for a `#`-marked word and for every word covered by a `#_` marker (from the marker to the end of the unit; the whole unit when it is unit-initial); `incerto` for a `#*` word (a code assignable to more than one language); `non specificato` for the words of a unit that starts with `# ` (code-switching that cannot be attributed to specific words); empty otherwise. It is the `Code` feature of the `code_variation` column of the `vert.tsv`. An explicit `#` or `#*` inside a `# ` unit keeps its own label. In level 1–2 corpora, `word` keeps the `#` and `#*` prefix for `altro` and `incerto`, so it is queryable both ways. |
+| positional `nonce` | `sì` for a `$` word (a nonce / non-standard form, **not** a code change); its `word` value keeps the `$` prefix in level 1–2 corpora. It is independent of `variety`. |
 | `transcription_unit.contains_code_variation` | `sì` if the unit has at least one word with a `variety`, `no` otherwise; a `$` word alone never makes it `sì`. |
 
-Only `contains_code_variation` is a `transcription_unit` attribute. It is written on every unit of every corpus (`sì`/`no`), including those with no variation at all (`KIP`, `ParlaBZ`), so it never shows as `===NONE===`.
+Only `contains_code_variation` is a `transcription_unit` attribute. It is omitted in corpora with no variation at all (`KIP`, `ParlaBZ`, and the `KIParla` aggregate), where it would only appear as `===NONE===`.
 
-These labels are enough to read the original markers back from the vertical: `altro`/`incerto`/`nonce` words map to `#`/`#*`/`$`, and `non specificato` words to a unit-initial `` # +`. The one thing a vertical cannot tell is the *notation* used for `other`: a `#_+ `` stretch and the same words each marked with `#` are the same data (the `vert.tsv` keeps the difference in its `span` column).
+Between `word`, `span`, `variety` and `nonce`, all original markers are preserved in the vertical: `span` directly retains `#`, `#*`, `$`, unit/span-opening `#_ `, and unit-initial `# ` from the source transcription.
 
 > **Note.**
 >
@@ -391,7 +393,7 @@ In the HTML transcripts (`KIParla-artifacts`) `#`, `#_`, `#word` and `#*word` sh
 
 ### Anonymization {#anonymization}
 
-Some modules mark anonymized material (names, places, …) with a `@` prefix on the token (`@nome`). In the source `.vert.tsv` the token’s `type` column is `anonymized` and its `jefferson_feats` carries `Anonymized=Yes`; the `form` column keeps the `@` prefix. `tsv2vert.py` strips the `@` before writing the `word` value to the vertical, so anonymized tokens are not searchable or displayed with the marker in NoSketch.
+Some modules mark anonymized material (names, places, …) with a `@` prefix on the token (`@nome`). In the source `.vert.tsv` the token’s `type` column is `anonymized` and its `jefferson_feats` carries `Anonymized=Yes`; both `span` and `form` keep the `@` prefix. `tsv2vert.py` strips the `@` before writing the `word` value to the vertical (`span` keeps the original transcribed token such as `@nome.`), so `[word="nome"]` matches without the marker in NoSketch.
 
 ### Translations {#_translations}
 

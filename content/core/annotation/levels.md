@@ -11,7 +11,7 @@ Levels are **cumulative**: a corpus at level 2 has everything of levels 0 and 1.
 
 | Level | What it adds | In NoSketch |
 |----|----|----|
-| **0** — base transcription | The orthographic transcription divided in transcription units, with speaker, time alignment and audio; short pauses and non-verbal behaviour; the metadata of the conversation and of the speakers that every module has. | Tokens (`word`, `token_id`); `<transcription_unit>` with the speaker and the audio link; `<pause/>`, `<nvb descr="…"/>`, `<g/>`; the common `conversation.*` and `transcription_unit.participant_*` attributes; the link to report an error. |
+| **0** — base transcription | The orthographic transcription divided in transcription units, with speaker, time alignment and audio, plus most of the [enriched transcription symbols](../transcription/symbols.md) (intonation `,` `?` `.`, prolongations `:`, prosodic linking `=`, short pauses `(.)`, non-verbal behaviour `((...))`, overlaps `[...]`, uncertain or reduced forms `(...)`, loudness, pace, interruptions `~`, unintelligible `xxx`, pseudonymisation `@`); and the conversation and speaker metadata shared by all modules. | Tokens (`word`, `token_id`, `span`, where `span` preserves token-level enriched symbols); `<transcription_unit>` with speaker metadata and audio link; zero-width `<pause/>`, `<nvb descr="…"/>`, `<g/>`; common `conversation.*` and `transcription_unit.participant_*` attributes; link to report an error. |
 | **1** — code variation | The transcription marks the words and units that belong to another code (`#`, `#*`, `#_`, a unit-initial `+# +`) and the nonce or non-standard forms (`$`). See the enriched notation of each module. | Positional attributes `variety` (`altro`, `incerto`, `non specificato`) and `nonce` (`sì`); unit attribute `transcription_unit.contains_code_variation` (`sì`/`no`). The words keep their `#`, `#*`, `$` prefix. |
 | **2** — translation | Each transcription unit comes with a translation. | Unit attribute `transcription_unit.translation` (display only; searchable with a regular expression). |
 
@@ -34,7 +34,7 @@ The level of a corpus is not written by hand: `registry_attrs.py level` reads it
 
 ## Why the aggregated corpus is at level 0 {#aggregate}
 
-`KIParla` merges all the modules, and a filter that exists for some of them but not for the others would give wrong counts: searching for `contains_code_variation="no"` would also return the whole of KIP, where variation is simply not marked. So the aggregate offers only the attributes shared by all the modules, hence level 0. It does not offer the code-variation labels, but the markers `#`, `#*` and `$` are still in the words. To search with the labels, or to use the translation, query the corpus of the module you are interested in.
+`KIParla` merges all the modules, and a filter that exists for some of them but not for the others would give wrong counts: searching for `contains_code_variation="no"` would also return the whole of KIP, where variation is simply not marked. So the aggregate offers only the attributes shared by all the modules, hence level 0. It does not offer the code-variation labels (`variety`, `nonce`, `contains_code_variation`), and the `#`, `#*` and `$` prefixes are stripped from `word` (though `span` keeps what was written in the original transcription). To search with the variation labels, or to use the translation, query the corpus of the module you are interested in.
 
 ## Searching by level {#_searching_by_level}
 
