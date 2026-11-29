@@ -112,7 +112,8 @@
    "url": "https://doi.org/10.63317/3kcohrckgnkz",
    "doi": "10.63317/3kcohrckgnkz",
    "cites": [
-    "Ballare_La_creazione_del_corpus_2020"
+    "Ballare_La_creazione_del_corpus_2020",
+    "Caterina_KIParla_corpus_a_2019"
    ],
    "relations": [
     "cites",
@@ -207,8 +208,11 @@
    "venue": "Corpus Linguistics and Linguistic Theory",
    "url": "https://doi.org/10.1515/cllt-2025-0008",
    "doi": "10.1515/cllt-2025-0008",
-   "cites": [],
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
+    "cites",
     "mention"
    ]
   },
@@ -412,7 +416,8 @@
    "url": "https://doi.org/10.63317/3gw6i7cbs5rc",
    "doi": "10.63317/3gw6i7cbs5rc",
    "cites": [
-    "Ballare_La_creazione_del_corpus_2020"
+    "Ballare_La_creazione_del_corpus_2020",
+    "Caterina_KIParla_corpus_a_2019"
    ],
    "relations": [
     "cites",
@@ -524,8 +529,11 @@
    "venue": "Linguistic Typology at the Crossroads",
    "url": "https://doi.org/10.60923/issn.2785-0943/21768",
    "doi": "10.60923/issn.2785-0943/21768",
-   "cites": [],
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
+    "cites",
     "mention"
    ]
   },
@@ -573,8 +581,11 @@
    "venue": "Scritture migranti",
    "url": "https://doi.org/10.6092/issn.2035-7141/23796",
    "doi": "10.6092/issn.2035-7141/23796",
-   "cites": [],
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
+    "cites",
     "mention"
    ]
   },
@@ -752,8 +763,11 @@
    "venue": "Language Resources and Evaluation Conference (LREC)",
    "url": "https://doi.org/10.63317/2so5y449gb4w",
    "doi": "10.63317/2so5y449gb4w",
-   "cites": [],
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
+    "cites",
     "mention"
    ]
   },
@@ -969,8 +983,11 @@
    "venue": "De Gruyter eBooks",
    "url": "https://doi.org/10.1515/9783112208212-014",
    "doi": "10.1515/9783112208212-014",
-   "cites": [],
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
+    "cites",
     "mention"
    ]
   },
@@ -1006,6 +1023,24 @@
    "venue": "Oxford University Press eBooks",
    "url": "https://doi.org/10.1093/9780198940661.003.0002",
    "doi": "10.1093/9780198940661.003.0002",
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
+   "relations": [
+    "cites"
+   ]
+  },
+  {
+   "id": "W7168283950",
+   "title": "Additivity, concessivity, and illocutionary modification: The functions of Italian pure ‘also’ and the post-modal domain",
+   "year": 2025,
+   "type": "article",
+   "authors": [
+    "Marco Favaro"
+   ],
+   "venue": "The Canadian Journal of Linguistics / La revue canadienne de linguistique",
+   "url": "https://doi.org/10.1017/cnj.2026.10018",
+   "doi": "10.1017/cnj.2026.10018",
    "cites": [
     "Caterina_KIParla_corpus_a_2019"
    ],
@@ -1371,8 +1406,11 @@
    "venue": "Zeitschrift für romanische Philologie (ZrP)",
    "url": "https://doi.org/10.1515/zrp-2025-0024",
    "doi": "10.1515/zrp-2025-0024",
-   "cites": [],
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
+    "cites",
     "mention"
    ]
   },
@@ -1386,7 +1424,8 @@
    "url": "https://aclanthology.org/volumes/2025.depling-1/",
    "doi": "",
    "cites": [
-    "Ballare_La_creazione_del_corpus_2020"
+    "Ballare_La_creazione_del_corpus_2020",
+    "Caterina_KIParla_corpus_a_2019"
    ],
    "relations": [
     "cites",
@@ -1564,6 +1603,24 @@
    "cites": [],
    "relations": [
     "mention"
+   ]
+  },
+  {
+   "id": "W7112422364",
+   "title": "InTens – A dataset of Italian intensified derivatives. Description and application in a productivity study",
+   "year": 2025,
+   "type": "conference-paper",
+   "authors": [
+    "Ivan Lacic"
+   ],
+   "venue": "Archivio istituzionale della ricerca (Alma Mater Studiorum Università di Bologna)",
+   "url": "https://events.unifr.ch/derimo2025/en/proceed/",
+   "doi": "",
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
+   "relations": [
+    "cites"
    ]
   },
   {
@@ -1810,8 +1867,11 @@
    "venue": "Research in Language",
    "url": "https://doi.org/10.18778/1731-7533.23.11",
    "doi": "10.18778/1731-7533.23.11",
-   "cites": [],
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
+    "cites",
     "mention"
    ]
   },
@@ -2321,8 +2381,11 @@
    "venue": "Isogloss Open Journal of Romance Linguistics",
    "url": "https://doi.org/10.5565/rev/isogloss.617",
    "doi": "10.5565/rev/isogloss.617",
-   "cites": [],
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
+    "cites",
     "mention"
    ]
   },
@@ -2649,8 +2712,11 @@
    "venue": "Isogloss Open Journal of Romance Linguistics",
    "url": "https://doi.org/10.5565/rev/isogloss.418",
    "doi": "10.5565/rev/isogloss.418",
-   "cites": [],
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
+    "cites",
     "mention"
    ]
   },
@@ -2945,6 +3011,7 @@
    "url": "https://doi.org/10.1515/soci-2022-0027",
    "doi": "10.1515/soci-2022-0027",
    "cites": [
+    "Caterina_KIParla_corpus_a_2019",
     "Cerruti_ParlaTO_corpus_del_2020"
    ],
    "relations": [
@@ -2963,6 +3030,7 @@
    "url": "https://doi.org/10.15460/repohh/sub.2024200002",
    "doi": "10.15460/repohh/sub.2024200002",
    "cites": [
+    "Caterina_KIParla_corpus_a_2019",
     "Cerruti_ParlaTO_corpus_del_2020"
    ],
    "relations": [
@@ -3000,8 +3068,11 @@
    "venue": "Sociolinguistica - International Yearbook of European Sociolinguistics / Internationales Jahrbuch für europäische Soziolinguistik",
    "url": "https://doi.org/10.1515/soci-2022-0028",
    "doi": "10.1515/soci-2022-0028",
-   "cites": [],
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
+    "cites",
     "mention"
    ]
   },
@@ -3102,8 +3173,11 @@
    "venue": "Sociolinguistica - International Yearbook of European Sociolinguistics / Internationales Jahrbuch für europäische Soziolinguistik",
    "url": "https://doi.org/10.1515/soci-2023-0004",
    "doi": "10.1515/soci-2023-0004",
-   "cites": [],
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
+    "cites",
     "mention"
    ]
   },
@@ -3128,6 +3202,28 @@
    ]
   },
   {
+   "id": "W4386625167",
+   "title": "Spremljevalni korpus Trendi in avtomatska kategorizacija",
+   "year": 2023,
+   "type": "article",
+   "authors": [
+    "Iztok Kosem",
+    "Jaka Čibej",
+    "Kaja Dobrovoljc",
+    "Taja Kuzman",
+    "Nikola Ljubešić"
+   ],
+   "venue": "Slovenščina 2 0 empirične aplikativne in interdisciplinarne raziskave",
+   "url": "https://doi.org/10.4312/slo2.0.2023.1.161-188",
+   "doi": "10.4312/slo2.0.2023.1.161-188",
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
+   "relations": [
+    "cites"
+   ]
+  },
+  {
    "id": "W4366086702",
    "title": "The new ne: an incipient restandardization process in contemporary Italian",
    "year": 2023,
@@ -3138,8 +3234,11 @@
    "venue": "Sociolinguistica - International Yearbook of European Sociolinguistics / Internationales Jahrbuch für europäische Soziolinguistik",
    "url": "https://doi.org/10.1515/soci-2022-0019",
    "doi": "10.1515/soci-2022-0019",
-   "cites": [],
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
+    "cites",
     "mention"
    ]
   },
@@ -3504,6 +3603,24 @@
    ]
   },
   {
+   "id": "W4224106755",
+   "title": "Verbs of motion and intermediate source domains of modality: the understudied case of Italian occorrere ‘to be necessary, to be needed’",
+   "year": 2022,
+   "type": "article",
+   "authors": [
+    "Francesca Dell’Oro"
+   ],
+   "venue": "Folia Linguistica",
+   "url": "https://doi.org/10.1515/flin-2022-2017",
+   "doi": "10.1515/flin-2022-2017",
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
+   "relations": [
+    "cites"
+   ]
+  },
+  {
    "id": "W3214173032",
    "title": "Ad hoc categorization in linguistic interaction",
    "year": 2021,
@@ -3661,8 +3778,11 @@
    "venue": "Institutional Research Information System University of Turin (University of Turin)",
    "url": "https://doi.org/10.17469/o2105sli000001",
    "doi": "10.17469/o2105sli000001",
-   "cites": [],
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
+    "cites",
     "mention"
    ]
   },
@@ -3757,6 +3877,24 @@
    ]
   },
   {
+   "id": "W3089321821",
+   "title": "DP-internal Inversion and Negative Polarity: Latin aliquis and its Romance Descendants",
+   "year": 2020,
+   "type": "article",
+   "authors": [
+    "Chiara Gianollo"
+   ],
+   "venue": "Probus",
+   "url": "https://doi.org/10.1515/probus-2020-0005",
+   "doi": "10.1515/probus-2020-0005",
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
+   "relations": [
+    "cites"
+   ]
+  },
+  {
    "id": "W7239469853",
    "title": "EVALITA 2020: Overview of the 7th Evaluation Campaign of Natural Language Processing and Sspeech Tools for Italian",
    "year": 2020,
@@ -3798,6 +3936,29 @@
    "relations": [
     "cites",
     "mention"
+   ]
+  },
+  {
+   "id": "W3119248529",
+   "title": "Ghigliottin-AI @ EVALITA2020: Evaluating Artificial Players for the Language Game “La Ghigliottina”",
+   "year": 2020,
+   "type": "book-chapter",
+   "authors": [
+    "Pierpaolo Basile",
+    "Marco Lovetere",
+    "Johanna Monti",
+    "Antonio Pascucci",
+    "Federico Sangati",
+    "Lucia Siciliani"
+   ],
+   "venue": "Accademia University Press eBooks",
+   "url": "https://doi.org/10.4000/books.aaccademia.7488",
+   "doi": "10.4000/books.aaccademia.7488",
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
+   "relations": [
+    "cites"
    ]
   },
   {
@@ -3899,6 +4060,25 @@
    ]
   },
   {
+   "id": "W7112778328",
+   "title": "The Spanish and the interplay between lexical and grammatical aspect",
+   "year": 2020,
+   "type": "article",
+   "authors": [
+    "Diaz Lammertyn, Pedro",
+    "Sansiñena, María Sol"
+   ],
+   "venue": "Lirias",
+   "url": "https://lirias.kuleuven.be/handle/123456789/659765",
+   "doi": "",
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
+   "relations": [
+    "cites"
+   ]
+  },
+  {
    "id": "W3092557656",
    "title": "What we learn about language from Spoken Corpus Linguistics?",
    "year": 2020,
@@ -3943,6 +4123,7 @@
    "url": "http://hdl.handle.net/11585/710867",
    "doi": "",
    "cites": [
+    "Caterina_KIParla_corpus_a_2019",
     "Goria_Il_corpus_KIParla_2018"
    ],
    "relations": [
@@ -3961,6 +4142,7 @@
    "url": "https://hdl.handle.net/11585/711832",
    "doi": "",
    "cites": [
+    "Caterina_KIParla_corpus_a_2019",
     "Goria_Il_corpus_KIParla_2018"
    ],
    "relations": [
@@ -4000,6 +4182,7 @@
    "url": "http://hdl.handle.net/2318/1743108",
    "doi": "",
    "cites": [
+    "Caterina_KIParla_corpus_a_2019",
     "Goria_Il_corpus_KIParla_2018"
    ],
    "relations": [
@@ -4125,6 +4308,7 @@
    "doi": "",
    "cites": [
     "Ballare_La_creazione_del_corpus_2020",
+    "Caterina_KIParla_corpus_a_2019",
     "Cerruti_ParlaTO_corpus_del_2020",
     "Goria_Il_corpus_KIParla_2018"
    ],
