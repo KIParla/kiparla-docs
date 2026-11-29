@@ -1090,12 +1090,8 @@
    "venue": "CEUR Workshop Proceedings",
    "url": "https://ceur-ws.org/Vol-4112/106_main_long.pdf",
    "doi": "",
-   "cites": [
-    "Pannitto_Mauri_Forest_design_choices_2024",
-    "Pannitto_Towards_UD_treebank_2024"
-   ],
+   "cites": [],
    "relations": [
-    "cites",
     "mention"
    ]
   },
