@@ -37,7 +37,7 @@ def _bar_chart(title, kind, items, doc_url):
         pct = 100.0 * occ / top if top else 0.0
         rows.append(
             f'<button type="button" class="issue-bar {kind}" data-filter-rule="{escape(rule)}" '
-            f'aria-pressed="false" title="Filter conversations by {escape(rule)}">'
+            f'aria-pressed="false" title="Filter by {escape(rule)}">'
             f'<span class="issue-bar-head"><code>{escape(rule)}</code>'
             f'<span class="issue-bar-num">{occ:,} <small>({n_conv} conv.)</small></span></span>'
             f'<span class="issue-track"><i style="width:{pct:.1f}%"></i></span>'
@@ -58,8 +58,8 @@ def _tags(items, cls):
     )
 
 
-def render(module_name, entry, fallback_tag, updated, doc_url):
-    """Render graphical rule charts + filterable conversation list (no blank lines)."""
+def render(module_name, entry, fallback_tag, updated, doc_url, detail_url=""):
+    """Render graphical rule charts, per-conversation table, and lazy-loaded detail tabs."""
     if not entry:
         return "No processing summary available for this module."
     convs = entry.get("conversations") or []
@@ -68,6 +68,7 @@ def render(module_name, entry, fallback_tag, updated, doc_url):
 
     n_total = len(convs)
     n_err = sum(1 for c in convs if c.get("errors") or c.get("token_errors"))
+    n_err_occ = sum(n for _, n, _ in errs)
     n_audio = sum(1 for c in convs if c.get("audio"))
     n_warn = sum(1 for c in convs if c.get("warnings"))
     n_clean = sum(1 for c in convs if not (c.get("errors") or c.get("token_errors") or c.get("audio") or c.get("warnings")))
@@ -84,7 +85,6 @@ def render(module_name, entry, fallback_tag, updated, doc_url):
     all_rules = sorted({r for r, _, _ in errs} | {r for r, _, _ in warns})
     rule_opts = "".join(f'<option value="{escape(r)}">{escape(r)}</option>' for r in all_rules)
 
-    # Sort errors first, then audio warnings, then warnings, then clean; code alphabetically inside.
     def _rank(c):
         if c.get("errors") or c.get("token_errors"):
             return (0, c["code"])
@@ -129,15 +129,24 @@ def render(module_name, entry, fallback_tag, updated, doc_url):
             f'data-rules="{" ".join(escape(r) for r in rules)}" '
             f'data-err-rules="{" ".join(escape(r) for r in err_rules)}" '
             f'data-warn-rules="{" ".join(escape(r) for r in warn_rules)}">'
-            f'<td class="conv-cell"><code>{escape(code)}</code><span class="conv-links">{links}</span></td>'
+            f'<td class="conv-cell"><button type="button" class="conv-btn" data-conv="{escape(code)}"><code>{escape(code)}</code></button>'
+            f'<span class="conv-links">{links}</span></td>'
             f'<td><div class="issue-badges">{badge_html}</div></td>'
             f'</tr>'
         )
 
+    tab_bar = (
+        '<div class="issue-tabs" hidden>'
+        '<button type="button" class="issue-tab" data-tab="summary" aria-selected="true">By conversation</button>'
+        f'<button type="button" class="issue-tab" data-tab="errors" aria-selected="false">Errors list ({n_err_occ:,})</button>'
+        '<button type="button" class="issue-tab" data-tab="norms" aria-selected="false">Normalizations</button>'
+        '</div>'
+    ) if detail_url else ""
+
     parts = [
-        '<div class="issues">',
+        f'<div class="issues" data-detail-url="{escape(detail_url)}" data-repo-url="{escape(repo)}">',
         f'<p>Processing errors and automatic normalizations recorded per conversation. '
-        f'Click any bar below or use the filters to inspect affected files. '
+        f'Click any bar below or switch tabs to inspect the explicit list of errors and text normalizations. '
         f'See <a href="{escape(doc_url)}">Processing warnings and errors</a> for what each rule means.</p>',
         f'<div class="figures">{figures}</div>',
         f'<p class="crumb">Source: processing summary ({escape(updated)}, release {escape(tag)}).</p>',
@@ -145,9 +154,10 @@ def render(module_name, entry, fallback_tag, updated, doc_url):
         _bar_chart("Errors (not auto-fixed)", "err", errs, f"{doc_url}#errors"),
         _bar_chart("Warnings (normalizations and audio)", "warn", warns, f"{doc_url}#warnings"),
         '</div>',
-        '<h2 id="conversations">By conversation</h2>',
+        '<h2 id="inspect">Inspect issues</h2>',
+        tab_bar,
         '<div class="filters" hidden>',
-        '<input type="search" id="issue-text" placeholder="Filter by conversation or rule (e.g. BOA1001, ACCENTS)" aria-label="Filter conversations">',
+        '<input type="search" id="issue-text" placeholder="Filter by conversation, speaker, rule or text" aria-label="Filter issues">',
         '<select id="issue-status" aria-label="Issue status">'
         '<option value="">All conversations</option>'
         '<option value="error">With errors</option>'
@@ -158,9 +168,13 @@ def render(module_name, entry, fallback_tag, updated, doc_url):
         f'<select id="issue-rule" aria-label="Filter by rule"><option value="">All rules</option>{rule_opts}</select>',
         '<span id="issue-count" aria-live="polite"></span>',
         '</div>',
+        '<div class="issue-panel" data-panel="summary">',
         '<div class="table"><table class="issues-table"><thead><tr><th>Conversation</th><th>Issues</th></tr></thead><tbody>',
         *rows,
         '</tbody></table></div>',
+        '</div>',
+        '<div class="issue-panel" data-panel="errors" data-pagefind-ignore hidden></div>',
+        '<div class="issue-panel" data-panel="norms" data-pagefind-ignore hidden></div>',
         '</div>',
     ]
     return "\n".join(line for line in parts if line.strip())

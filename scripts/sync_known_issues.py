@@ -1,21 +1,34 @@
 #!/usr/bin/env python3
-"""Collect per-conversation processing errors and warnings into data/known-issues.json.
+"""Collect per-conversation processing issues into data/known-issues.json
+and per-module occurrence details into data/known-issues/<module>.json.
 
     python scripts/sync_known_issues.py [--modules-dir ../moduli]
 
-Reads each module's `tmp/process/json/summary.json` (produced by `tools/cli.py process`)
-and writes a compact summary per conversation to `data/known-issues.json`. Empty fields
-are omitted so the committed file stays small and readable.
+Reads each module's `tmp/process/json/summary.json` and `tmp/process/csv/*.csv`
+(produced by `tools/cli.py process`).
 """
 import argparse
+import csv
 import datetime
 import json
+import re
 from pathlib import Path
 
 import yaml
 
 SITE = Path(__file__).resolve().parent.parent
 DATA = SITE / "data"
+DETAILS_DIR = DATA / "known-issues"
+
+_CSV_TEXT_W_MAP = {
+    "W:normalized_spaces": "UNEVEN_SPACES",
+    "W:numbers": "NUMBERS",
+    "W:accents": "ACCENTS",
+    "W:non_jefferson": "SYMBOL_NOT_ALLOWED",
+    "W:pauses_trim": "TRIM_PAUSES",
+    "W:prosodic_trim": "TRIM_PROSODICLINKS",
+    "W:switches": "SWITCHES",
+}
 
 
 def compact_entry(entry: dict) -> dict:
@@ -38,7 +51,49 @@ def compact_entry(entry: dict) -> dict:
     return item
 
 
-def collect_module(name: str, modules_dir: Path) -> dict | None:
+def _infer_extra_rules(orig: str, norm: str, existing: list[str]) -> list[str]:
+    rules = list(existing)
+    if "((" in orig and re.search(r"\(\([^)]* [^)]*\)\)", orig) and not re.search(r"\(\([^)]* [^)]*\)\)", norm):
+        rules.append("META_TAGS")
+    if "#_" in orig and (re.search(r"\[#_ ?", orig) or re.search(r"(?<!\S)#_(?=\S)|(?<=\S)#_(?=\s|$)", orig)):
+        if "#_ " in norm:
+            rules.append("HASH_UNIT_SPACE")
+    if ("  " in orig or "\t" in orig) and "  " not in norm:
+        rules.append("MULTIPLE_SPACES")
+    if not rules:
+        rules.append("WORD_CORRECTIONS")
+    return sorted(set(rules))
+
+
+def collect_details(name: str, modules_dir: Path, raw_summary: list[dict]) -> dict:
+    errs = []
+    for d in sorted(raw_summary, key=lambda x: x["transcript"]):
+        tr = d["transcript"]
+        for occ in d.get("ERROR_DETAILS") or []:
+            errs.append([tr, occ["tu_id"], occ["speaker"], occ["rule"], occ["text"]])
+        for occ in d.get("ERROR_TOKENS") or []:
+            errs.append([tr, occ["tu_id"], occ["speaker"], "TOKEN_ERROR", occ.get("context") or "", occ.get("span") or ""])
+
+    norms = []
+    csv_dir = modules_dir / name / "tmp" / "process" / "csv"
+    if csv_dir.is_dir():
+        for csv_path in sorted(csv_dir.glob("*.csv")):
+            tr = csv_path.stem
+            with csv_path.open(encoding="utf-8", newline="") as f:
+                for row in csv.DictReader(f, delimiter="\t"):
+                    orig, text = row.get("original", ""), row.get("text", "")
+                    if orig == text:
+                        continue
+                    rules = [
+                        canon for col, canon in _CSV_TEXT_W_MAP.items()
+                        if row.get(col, "0") not in ("0", "False", "_", "")
+                    ]
+                    rules = _infer_extra_rules(orig, text, rules)
+                    norms.append([tr, int(row["tu_id"]), row["speaker"], rules, orig, text])
+    return {"errors": errs, "normalizations": norms}
+
+
+def collect_module(name: str, modules_dir: Path) -> tuple[dict, dict] | None:
     summary_path = modules_dir / name / "tmp" / "process" / "json" / "summary.json"
     if not summary_path.is_file():
         return None
@@ -48,7 +103,8 @@ def collect_module(name: str, modules_dir: Path) -> dict | None:
     if snapshot_path.is_file():
         tag = json.loads(snapshot_path.read_text(encoding="utf-8")).get("tag")
     conversations = sorted((compact_entry(e) for e in raw), key=lambda c: c["code"])
-    return {"tag": tag, "conversations": conversations}
+    details = collect_details(name, modules_dir, raw)
+    return {"tag": tag, "conversations": conversations}, details
 
 
 def main():
@@ -59,18 +115,22 @@ def main():
     registry = yaml.safe_load((DATA / "modules.yml").read_text(encoding="utf-8"))["modules"]
     target = DATA / "known-issues.json"
     existing = json.loads(target.read_text(encoding="utf-8")) if target.exists() else {}
+    DETAILS_DIR.mkdir(parents=True, exist_ok=True)
 
     modules_out = {}
     for mod in registry:
         name = mod["name"]
-        collected = collect_module(name, args.modules_dir)
-        if collected is not None:
+        res = collect_module(name, args.modules_dir)
+        if res is not None:
+            collected, details = res
             modules_out[name] = collected
+            detail_path = DETAILS_DIR / f"{name}.json"
+            detail_path.write_text(json.dumps(details, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
         elif name in (existing.get("modules") or {}):
             modules_out[name] = existing["modules"][name]
 
     if existing.get("modules") == modules_out:
-        print("known-issues.json: no change")
+        print("known-issues: updated detail files (summary unchanged)")
         return
 
     payload = {"updated": datetime.date.today().isoformat(), "modules": modules_out}
@@ -90,7 +150,7 @@ def main():
         lines.append(f'  }}{comma}')
     lines.extend([' }', '}'])
     target.write_text("\n".join(lines) + "\n", encoding="utf-8")
-    print(f"wrote {target.relative_to(SITE)} ({len(modules_out)} modules)")
+    print(f"wrote {target.relative_to(SITE)} and {DETAILS_DIR.relative_to(SITE)}/ ({len(modules_out)} modules)")
 
 
 if __name__ == "__main__":

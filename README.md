@@ -36,8 +36,9 @@ Search needs a web server; everything else also works opening `_site/index.html`
 | `data/publications.json` | **generated** list of citing and mentioning works, committed |
 | `scripts/sync_publications.py` | OpenAlex -> publication list |
 | `data/snapshot/` | **generated** from the module releases, committed |
-| `data/known-issues.json` | **generated** per-conversation processing errors and warnings summary, committed |
-| `scripts/sync_known_issues.py` | module `tmp/process/json/summary.json` -> `data/known-issues.json` |
+| `data/known-issues.json` | **generated** per-conversation processing issues summary, committed |
+| `data/known-issues/` | **generated** per-module explicit error and normalization lists, committed |
+| `scripts/sync_known_issues.py` | module `tmp/process/` logs -> `data/known-issues.json` and `data/known-issues/*.json` |
 | `build.py`, `templates/`, `assets/`, `site.yml` | the generator |
 | `scripts/sync_modules.py` | releases -> snapshot |
 

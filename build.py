@@ -227,12 +227,15 @@ def sc_all_checks(page, pages):
 
 def sc_module_known_issues(page, pages):
     entry = (known_issues.get("modules") or {}).get(page.module)
+    detail_path = SITE / "data/known-issues" / f"{page.module}.json"
+    detail_url = link(page.url, f"assets/known-issues/{page.module}.json") if detail_path.is_file() else ""
     return issues.render(
         page.module,
         entry,
         modules[page.module].get("tag"),
         known_issues.get("updated") or "",
         link(page.url, "core/format/validation.md"),
+        detail_url,
     )
 
 
@@ -539,6 +542,8 @@ def build(search=False):
     OUT.mkdir()
     shutil.copytree(SITE / "assets", OUT / "assets")
     shutil.copy(SITE / "data/kiparla.bib", OUT / "assets/kiparla.bib")
+    if (SITE / "data/known-issues").is_dir():
+        shutil.copytree(SITE / "data/known-issues", OUT / "assets/known-issues")
     (OUT / ".nojekyll").touch()
     for page in pages.values():
         banner, extensions = related(page, pages)
