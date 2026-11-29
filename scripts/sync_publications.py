@@ -69,11 +69,34 @@ def title_key(title):
 
 
 def seed_mapping(config):
-    """Map OpenAlex seed work IDs to reference bibtex keys."""
+    """Map OpenAlex seed work IDs (resolving any DOI keys) to target keys."""
     raw = config.get("seeds") or {}
     if isinstance(raw, dict):
-        return {str(k): str(v) for k, v in raw.items()}
-    return {str(k): str(k) for k in raw}
+        items = [(str(k).strip(), str(v).strip()) for k, v in raw.items()]
+    else:
+        items = [(str(k).strip(), str(k).strip()) for k in raw]
+
+    seed_map = {}
+    doi_targets = {}
+    for key, target in items:
+        clean_key = key.removeprefix("https://doi.org/").removeprefix("http://doi.org/")
+        if clean_key.startswith("10."):
+            doi_targets[clean_key.lower()] = target
+        else:
+            seed_map[key.rsplit("/", 1)[-1]] = target
+
+    if doi_targets:
+        # Resolve DOIs in batches; OpenAlex simply omits DOIs it does not index yet.
+        dois = list(doi_targets)
+        for i in range(0, len(dois), 25):
+            batch = "|".join(dois[i:i + 25])
+            page = get({"filter": f"doi:{batch}", "select": "id,doi", "per-page": 200})
+            for work in page.get("results") or []:
+                wid = work["id"].rsplit("/", 1)[-1]
+                doi = (work.get("doi") or "").removeprefix("https://doi.org/").lower()
+                if doi in doi_targets:
+                    seed_map.setdefault(wid, doi_targets[doi])
+    return seed_map
 
 
 def record(work, seed_map):

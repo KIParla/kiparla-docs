@@ -100,10 +100,11 @@ reference:
     bibtex: Pannitto_Introducing_KIParla_Forest_2025
     topic: treebank
 
-# OpenAlex records of the reference publications: maps each OpenAlex ID (`W...`) to the
-# `bibtex` key of the entry in `reference` above. Every work citing one of these is
-# collected, and the cited key(s) are recorded in `cites` in `data/publications.json`.
-# OpenAlex may hold several records for one publication.
+# OpenAlex records (or DOIs) of the reference publications and modules: maps each
+# OpenAlex ID (`W...`) or DOI (`10....`) to the `bibtex` key of the entry in `reference`
+# or `kiparla.bib`. Every work citing one of these is collected, and the cited key(s)
+# are recorded in `cites` in `data/publications.json`.
+# OpenAlex may hold several records for one publication; unindexed DOIs are skipped.
 # (Pannitto_Introducing_KIParla_Forest_2025 is not yet indexed individually in OpenAlex.)
 seeds:
   W2989925528: Caterina_KIParla_corpus_a_2019             # KIParla corpus: a new resource for spoken Italian (2019)
@@ -117,6 +118,17 @@ seeds:
   W7239797900: Mauri_KIPasti_kitchen_table_2026            # KIPasti: a corpus of kitchen-table conversations in Italian (2026)
   W7140112171: Veronesi_ParlaBZ_working_paper_2026         # Il modulo ParlaBZ all'interno del corpus KIParla (2026)
   W7203566477: Pannitto_KIParla_Forest_treebank_2026       # KIParla Forest: treebank of spoken Italian (2026)
+  W7115290699: Goria_Il_corpus_KIParla_2018                # KIParla - KIP transcripts (OpenAlex dataset record)
+  W7115424982: Mauri_Modulo_KIPasti_2024                   # KIParla - KIPasti transcripts (OpenAlex dataset record)
+  W7115214001: Mauri_Modulo_ParlaBO_2024                   # KIParla - ParlaBO transcripts (OpenAlex dataset record)
+  W7115248019: Cerruti_ParlaTO_corpus_del_2020             # KIParla - ParlaTO transcripts (OpenAlex dataset record)
+  10.60760/unibo/kip: Goria_Il_corpus_KIParla_2018         # KIP module DOI
+  10.60760/unibo/kipasti: Mauri_Modulo_KIPasti_2024        # KIPasti module DOI
+  10.60760/unibo/parlabo: Mauri_Modulo_ParlaBO_2024        # ParlaBO module DOI
+  10.60760/unibo/parlato: Cerruti_ParlaTO_corpus_del_2020  # ParlaTO module DOI
+  10.5281/zenodo.20670120: Veronesi_Modulo_ParlaBZ_2026    # ParlaBZ module DOI
+  10.60760/unibo/stra-parlabo: Mauri_Stra_ParlaBO_2026     # Stra-ParlaBO module DOI
+  10.60760/unibo/stra-parlato: Bernasconi_Stra_ParlaTO_2026  # Stra-ParlaTO module DOI
 
 # Works that also contain this word in their text are collected as "mentions".
 search: KIParla
