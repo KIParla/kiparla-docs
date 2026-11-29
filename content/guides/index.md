@@ -12,3 +12,4 @@ Per la specifica di riferimento sui principi linguistici e sul formato dei dati,
 
 * [Lemmatizzazione e PoS: guida pratica](lemmatization.md) — istruzioni passo per passo sul file di lavoro (Excel/CSV), token ID, criteri morfosintattici, casi particolari dell'italiano parlato e uso di GREW.
 * [Dubbi frequenti su lemmatizzazione e PoS Tagging](lemmatization-faq.md) — raccolta di casi ricorrenti (dialetto, sigle, connettivi, clitici, parole troncate, nomi di lettere).
+* [Sintassi (KIParla Forest): guida pratica](syntax.md) — strumenti di revisione (ArboratorGrew, Grewmatch), segmentazione delle frasi, relazioni specifiche del parlato e riferimenti inter-turno.
