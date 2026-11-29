@@ -2,7 +2,7 @@ title: KIParla
 core_version: "1.0"
 # while true: a notice on every page, and search engines are asked not to index the site
 draft: true
-repository: https://github.com/KIParla/kiparla-site
+repository: https://github.com/KIParla/kiparla-docs
 # folders of content/core/, in sidebar order
 core_sections: [".", metadata, transcription, annotation, format]
 menu:

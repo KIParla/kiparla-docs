@@ -21,6 +21,6 @@ citation is recorded: the work may use the corpus, or only name it.
 
 The list is automatic and not checked by hand. It is not complete: OpenAlex does not index every
 publication, nor the full text of all of them. To add a missing work or report a wrong one,
-[open an issue](https://github.com/KIParla/kiparla-site/issues/new) or edit `data/publications.yml`.
+[open an issue](https://github.com/KIParla/kiparla-docs/issues/new) or edit `data/publications.yml`.
 
 {{ publication_list }}

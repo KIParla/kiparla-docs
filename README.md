@@ -1,6 +1,6 @@
 # KIParla documentation site
 
-**Draft under review:** <https://kiparla.github.io/kiparla-site/> · reading order for reviewers: [RILETTURA.md](RILETTURA.md)
+**Draft under review:** <https://kiparla.github.io/kiparla-docs/> · reading order for reviewers: [RILETTURA.md](RILETTURA.md)
 
 A small static site modelled on the [Universal Dependencies](https://universaldependencies.org/)
 documentation: a **core** shared by all modules, and **module pages** that extend it.

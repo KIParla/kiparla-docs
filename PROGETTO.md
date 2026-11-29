@@ -1,6 +1,6 @@
 # Nuovo sito di documentazione KIParla
 
-Stato: **bozza in revisione**, pubblicata su <https://kiparla.github.io/kiparla-site/> con un avviso
+Stato: **bozza in revisione**, pubblicata su <https://kiparla.github.io/kiparla-docs/> con un avviso
 su ogni pagina e senza indicizzazione (`draft` in `site.yml`). Il sito pubblico resta quello
 attuale e gli altri repository non sono stati modificati. Per rileggere: [RILETTURA.md](RILETTURA.md).
 
@@ -164,6 +164,6 @@ convenzioni attuali.
 | Documentazione dei moduli nel sito o nei loro repository? | Nel sito |
 | Lingua | Inglese; la guida di lemmatizzazione resta in italiano |
 | Guide per i manutentori nel sito pubblico? | Solo release e collection, sotto *Contribute* |
-| Nome del repository | `KIParla/kiparla-site` (provvisorio, usato nei link *Edit this page*) |
+| Nome del repository | `KIParla/kiparla-docs` (deciso) |
 | Discrepanze nei metadati | Correggere i dati o lo schema, caso per caso |
 | Differenze nei dati bloccano il build? | No: sono solo mostrate. I link rotti invece lo bloccano |
