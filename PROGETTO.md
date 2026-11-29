@@ -118,6 +118,12 @@ Al 29 novembre 2026, sulle ultime release presenti nelle copie locali:
 * **Valori fuori lista:** `unknown` in `occupation` (entrambi gli Stra) e `none` in `study-level`
   (Stra-ParlaBO).
 * **`CITATION.cff` di KIP:** per Silvia Ballarè nome e cognome sono invertiti.
+* **File `linear` incompleti (in quasi tutti i moduli con nomi anonimizzati):** `tsv2formats.py`
+  non gestisce i tipi `anonymized` e `warning`, quindi quei token, con la notazione che portano
+  (per esempio un `°` di chiusura), mancano in `linear-enriched/` e `linear-orthographic/`. TSV ed
+  EAF li conservano. Da correggere in `tools`, rigenerando i file.
+* **Tipi di token:** nelle release ci sono `anonymized` e `warning`, che la documentazione del
+  formato non elencava.
 * **`_` al posto di `N/A`:** in alcune righe di `participants.tsv`.
 * **Documentazione superata:** le pagine di KIP, KIPasti, ParlaBO e ParlaTO descrivono TSV di
   12 o 13 colonne; la descrizione a 20 colonne è nel README di `KIParla-module`.
@@ -130,6 +136,41 @@ scritti nelle vecchie pagine: vanno controllati prima di pubblicare.
 La matrice dei marcatori calcolata dai dati coincide con quella scritta a mano nelle
 convenzioni attuali.
 
+## Modifiche decise per i dati e per `tools`
+
+- [ ] **Eliminare il tipo `anonymized`** (decisione del 29/11/2026): gli elementi pseudonimizzati
+  sono token `linguistic`, riconoscibili da `Anonymized=Yes`. Il sito li conta già così; le release
+  hanno ancora il tipo separato. In `tools`: `tokens.py` (classificazione), `dataflags.py`,
+  `serialize.py` (oggi scrive `Anonymized=Yes` in base al tipo: serve un'altra informazione),
+  `summarize.py`, `tsv2tei.py`, `tsv2chat_bak.py`, `csvw/vert-schema.json`, test e documentazione.
+  `tsv2vert.py` riconosce già `Anonymized=Yes`. Poi rigenerare i `tsv/` dei moduli. Dovrebbe
+  risolvere anche i nomi mancanti nei file `linear` (resta il caso `warning`).
+
+- [ ] **Riorganizzare la colonna `jefferson_feats`** (deciso il 29/11/2026). Oggi mescola informazioni di natura diversa.
+  - `transcription_feats` (nuovo nome): solo ciò che marca chi trascrive: `Intonation`,
+    `ProsodicLink`, `Volume`, `Interrupted`, `Truncated`, `Reduced`. Non `feats`, che è già una
+    colonna riservata.
+  - Una seconda colonna, **`token_flags`**, per `SpaceAfter=No` e
+    `Anonymized=Yes`. Si potrebbe riusare `meta_label`, vuota in tutte le righe delle release,
+    dopo aver verificato che non sia riservata ad altro. `SpaceAfter` serve a ricostruire il testo.
+  - Eliminare `PauseAfter` e `Syllables`, ricavabili dalle righe di pausa e dal numero di `x`; gli
+    export li calcolano quando servono.
+  - Da controllare: 3 occorrenze di `Lang` nella colonna (di norma la lingua sta in `code_variation`).
+  - È una modifica incompatibile: in `tools` (esclusi test e `docs/`) citano `jefferson_feats` 18
+    file, compresi script della lemmatizzazione. Farla in **un'unica major release** insieme
+    all'eliminazione di `anonymized`, tenendo conto della lemmatizzazione in corso.
+- [ ] **Marcatura `@` degli elementi pseudonimizzati:** in corso in alcuni moduli. Quando è
+  completa, togliere le note *Work in progress* in *General principles* e in *Transcription units
+  and tokens*.
+
+- [ ] **Errore su `pace`:** quando due tratti veloci sono vicini (`>…< parola >…<`), le parole in
+  mezzo risultano `Slow`, perché `<` e `>` vengono letti come un tratto lento (visto in ParlaTO
+  `PTA001`, unità 378). Una ricerca automatica, non verificata a mano, segnala circa 793 unità nei
+  sette moduli. Va corretto in `tools`.
+- [ ] **Intervalli fuori dalla parola:** in alcune righe la fine di `overlaps`, `pace` o `guesses`
+  supera la lunghezza di `form`. Da controllare. La pagina *Vertical (TSV) files* descrive inoltre
+  alcune fini come incluse, mentre nei dati sono escluse: da correggere.
+
 ## Da fare prima di pubblicare
 
 1. **Rileggere i contenuti migrati.** La conversione è automatica. Alcune tabelle restano in
@@ -138,8 +179,10 @@ convenzioni attuali.
    riscritti a partire dagli originali: vanno confrontati con questi.
 2. **Allineare i testi**: rimandi a "module documentation" e *Transcription conventions* di
    modulo, riferimenti ad Antora in `contribute/` (release guide, collection automation).
-3. **Citazioni** mancanti per ParlaBZ e i due Stra (ora rimandano a `CITATION.cff`); BibTeX
-   non riportati nelle nuove pagine.
+3. **Citazioni:** i BibTeX sono in `data/kiparla.bib`. Vanno controllate le voci compilate a mano
+   (indicate nei commenti). Da verificare: volume di *Rivista Italiana di Dialettologia* (44 su
+   kiparla.it, 4 nei `CITATION.cff`); anno de *Il corpus KIParla* (2021 su kiparla.it, 2022 in
+   Crossref); nei README di KIPasti e ParlaBO il campo `doi` è malformato.
 4. **Traduzioni dei metadati:** decidere se spostarle in `data/metadata.yml`, per generare sia
    la pagina sia il `translations.tsv` di NoSketch.
 5. A revisione conclusa, mettere `draft: false` in `site.yml`.

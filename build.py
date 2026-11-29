@@ -149,6 +149,22 @@ def sc_example(page, pages, module, conversation, units):
     return components.example(data, page.examples, to_page(page), page.meta.get("open_examples", False))
 
 
+TOKEN_TYPES = ["linguistic", "shortpause", "nonverbalbehavior", "unknown", "error", "warning",
+               "syntactic"]
+
+
+def sc_token_types(page, pages):
+    """Rows per token type in each release; a type missing from TOKEN_TYPES stops the build."""
+    found = {t for m in modules.values() for t in m["token_types"]}
+    for extra in sorted(found - set(TOKEN_TYPES)):
+        errors.append(f"{page.path}: token type {extra} is in the releases but not documented")
+    rows = [[f"`{t}`", *(f"{m['token_types'].get(t, 0):,}" if m["token_types"].get(t) else "—"
+                         for m in modules.values())] for t in TOKEN_TYPES if t in found or t == "syntactic"]
+    rows.insert(1, ["— of which `Anonymized=Yes`",
+                    *(f"{m['pseudonymised']:,}" if m["pseudonymised"] else "—" for m in modules.values())])
+    return table(["Type", *modules], rows)
+
+
 def sc_marker_matrix(page, pages):
     labels = ["#word", "#*word", "$word", "#", "#_"]
     return table(["Marker", *modules],
@@ -206,18 +222,117 @@ def sc_all_checks(page, pages):
 
 # ---- publications (records come from an external source: escape everything) ----
 
-def entry(title, authors, venue, year, url="", tag="", attrs=""):
+def load_bibtex():
+    """data/kiparla.bib as {key: entry}, without the comments between entries."""
+    text = (SITE / "data/kiparla.bib").read_text(encoding="utf-8")
+    return {m[2]: m[1] for m in re.finditer(r"^(@\w+\{([^,\s]+),.*?\n\})", text, re.M | re.S)}
+
+
+bib_entries = load_bibtex()
+encodings = yaml.safe_load((SITE / "data/encoding.yml").read_text(encoding="utf-8"))
+
+
+def bib_entry(page, key):
+    if key not in bib_entries:
+        errors.append(f"{page.path}: no BibTeX entry {key} in data/kiparla.bib")
+    return bib_entries.get(key, "")
+
+
+def sc_bibtex(page, pages, key):
+    return components.bibtex(bib_entry(page, key))
+
+
+def topic_tokens(pages, topic):
+    """{"Module CONVERSATION token_id": row} for the examples of a transcription page."""
+    page = pages.get(f"core/transcription/{topic}.md")
+    found = {}
+    pattern = r"\{\{\s*example\s+([\w-]+)\s+(\w+)\s+([\d-]+)\s*\}\}"
+    for module, conversation, units in re.findall(pattern, page.body if page else ""):
+        path = SITE / f"data/examples/{module}_{conversation}_{units}.json"
+        if path.exists():
+            header, *rows = json.loads(path.read_text(encoding="utf-8"))["tsv"]
+            for row in rows:
+                token = dict(zip(header, row))
+                found[f"{module} {conversation} {token['token_id']}"] = token
+    return found
+
+
+def sc_tsv_encoding(page, pages, topic):
+    """The cards of a topic, as declared in data/encoding.yml."""
+    if topic not in encodings:
+        errors.append(f"{page.path}: no topic {topic} in data/encoding.yml")
+        return ""
+    tokens, cards = topic_tokens(pages, topic), []
+    for card in encodings[topic]["cards"]:
+        token = tokens.get(card["token"])
+        decoded = components.decode(token, card["highlight"], card["show"]) if token else None
+        if decoded is None:
+            problem = "is not in the examples of the topic page" if token is None else "does not match the data"
+            errors.append(f"data/encoding.yml, {topic}: token {card['token']} {problem}")
+            continue
+        module, conversation, _ = card["token"].split()
+        cards.append((decoded, f"{escape(module)}, <code>{escape(conversation)}</code>"))
+    return components.encoding(cards)
+
+
+def sc_tsv_link(page, pages, topic):
+    """The one line that a phenomenon page keeps about the vertical files."""
+    if topic not in encodings:
+        errors.append(f"{page.path}: no topic {topic} in data/encoding.yml")
+        return ""
+    summary = re.sub(r"`([^`]+)`", r"<code>\1</code>", escape(encodings[topic]["summary"], quote=False))
+    url = link(page.path, "core/format/tsv-encoding.md") + f"#{topic}"
+    return (f'<p class="tsv-link"><b>In the TSV:</b> {summary}. '
+            f'<a href="{url}">How it is encoded</a></p>')
+
+
+def sc_module_citation(page, pages):
+    items = modules[page.module]["cite"]
+    return components.citations(items, {i["bibtex"]: bib_entry(page, i["bibtex"]) for i in items})
+
+
+def sc_bibtex_download(page, pages):
+    return f'<p><a href="{link(page.url, "assets/kiparla.bib")}" download>Download all entries (kiparla.bib)</a></p>'
+
+
+def entry(title, authors, venue, year, url="", tag="", attrs="", extra=""):
     name = escape(title)
     if url.startswith(("https://", "http://")):
         name = f'<a href="{escape(url)}" rel="noopener">{name}</a>'
     details = " · ".join(escape(str(x)) for x in (authors, venue, year) if x)
-    return f'<li{attrs}>{name} {tag}<span class="meta">{details}</span></li>'
+    return f'<li{attrs}>{name} {tag}<span class="meta">{details}</span>{extra}</li>'
+
+
+def reference_list(page, records):
+    items = [entry(r["title"], r.get("authors"), r.get("venue"), r.get("year"), r.get("url", ""),
+                   extra=components.bibtex(bib_entry(page, r["bibtex"])))
+             for r in records]
+    return '<div class="pubs"><ul>\n' + "\n".join(items) + "\n</ul></div>"
+
+
+def sc_main_publication(page, pages):
+    main = [r for r in publications_config["reference"] if r.get("featured")]
+    if len(main) != 1:
+        errors.append("data/publications.yml: exactly one reference publication must be `featured`")
+    return '<div class="featured">\n' + reference_list(page, main) + "\n</div>"
 
 
 def sc_reference_publications(page, pages):
-    items = [entry(r["title"], r.get("authors"), r.get("venue"), r.get("year"), r.get("url", ""))
-             for r in publications_config["reference"]]
-    return '<div class="pubs"><ul>\n' + "\n".join(items) + "\n</ul></div>"
+    """The other reference publications, by topic."""
+    others = [r for r in publications_config["reference"] if not r.get("featured")]
+    topics = publications_config["topics"]
+    known = {t["id"] for t in topics}
+    for r in others:
+        if r.get("topic") not in known:
+            errors.append(f"data/publications.yml: no valid topic for {r['title']}")
+    parts = []
+    for topic in topics:
+        if mine := [r for r in others if r.get("topic") == topic["id"]]:
+            parts.append(f'<details class="topic" id="topic-{topic["id"]}"><summary>{escape(topic["title"])}'
+                         f'<span class="count">{len(mine)}</span></summary>')
+            parts.append(reference_list(page, mine))
+            parts.append("</details>")
+    return "\n".join(parts)
 
 
 def all_works():
@@ -267,9 +382,10 @@ def sc_publication_list(page, pages):
 
 
 SHORTCODES = {f.__name__[3:]: f for f in (
-    sc_reference_publications, sc_publication_figures, sc_publication_list,
+    sc_main_publication, sc_reference_publications, sc_publication_figures, sc_publication_list,
+    sc_bibtex, sc_module_citation, sc_bibtex_download, sc_tsv_encoding, sc_tsv_link,
     sc_field_table, sc_module_list, sc_module_summary, sc_module_balance, sc_corpus_balance, sc_example,
-    sc_marker_matrix, sc_deviation_matrix, sc_module_metadata, sc_module_checks, sc_all_checks)}
+    sc_marker_matrix, sc_token_types, sc_deviation_matrix, sc_module_metadata, sc_module_checks, sc_all_checks)}
 
 
 def expand(page, pages):
@@ -324,7 +440,7 @@ def render(page, pages):
 def resolve_links(page, pages):
     def repl(m):
         href = m[1]
-        if re.match(r"[a-z]+:|//", href):
+        if re.match(r"[a-z]+:|//", href) or href.endswith("assets/kiparla.bib"):
             return m[0]
         path, _, anchor = href.partition("#")
         target = posixpath.normpath(posixpath.join(page.section, unquote(path))) if path else page.path
@@ -405,6 +521,7 @@ def build(search=False):
     shutil.rmtree(OUT, ignore_errors=True)
     OUT.mkdir()
     shutil.copytree(SITE / "assets", OUT / "assets")
+    shutil.copy(SITE / "data/kiparla.bib", OUT / "assets/kiparla.bib")
     (OUT / ".nojekyll").touch()
     for page in pages.values():
         banner, extensions = related(page, pages)

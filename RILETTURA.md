@@ -41,13 +41,13 @@ Un errore qui si ripete in più pagine, quindi conviene leggerli presto.
 - [ ] [data/metadata.yml](data/metadata.yml) — campi, descrizioni, elenchi di valori. Confronta con `../docs/docs/modules/ROOT/pages/metadata.adoc`
 - [ ] [data/modules.yml](data/modules.yml) — **riepiloghi dei moduli scritti da me**, luogo e tipo di interazione
 - [ ] [scripts/balance.py](scripts/balance.py) — fasce di età e anni, gruppi di occupazione e studio, aree geografiche, etichette dei grafici
+- [ ] [data/kiparla.bib](data/kiparla.bib) — BibTeX: controlla le voci con commento *compiled from*
 - [ ] [data/publications.yml](data/publications.yml) — elenco di riferimento (anno di ParlaTO compreso)
 
 ## 3. Trascrizione (core)
 
 È il cuore delle linee guida. Il testo è `A`; gli esempi sono `G`.
-In ogni pagina controlla che l'esempio illustri ancora la regola e che le note
-*How it is encoded in the TSV* corrispondano alle colonne mostrate ora.
+In ogni pagina controlla che l'esempio illustri ancora la regola. Le spiegazioni sul TSV sono raccolte in *From transcription to TSV*.
 
 - [ ] [Transcription](content/core/transcription/index.md) ([preview](https://kiparla.github.io/kiparla-docs/core/transcription/index.html)) `R`
 - [ ] [General principles](content/core/transcription/principles.md) ([preview](https://kiparla.github.io/kiparla-docs/core/transcription/principles.html)) `A G`
@@ -91,6 +91,7 @@ Parti dalla panoramica. Dove descrivo un formato (`R`), controllalo su un file v
 - [ ] [Data format](content/core/format/index.md) ([preview](https://kiparla.github.io/kiparla-docs/core/format/index.html)) `R` — la tabella di tutti i formati: ne manca qualcuno?
 - [ ] [One excerpt in every format](content/core/format/excerpts.md) ([preview](https://kiparla.github.io/kiparla-docs/core/format/excerpts.html)) `R G`
 - [ ] [Vertical (TSV) files](content/core/format/tsv.md) ([preview](https://kiparla.github.io/kiparla-docs/core/format/tsv.html)) `R` — copiato dal README di `KIParla-module`: verifica le 20 colonne e il link agli strumenti
+- [ ] [From transcription to TSV](content/core/format/tsv-encoding.md) ([preview](https://kiparla.github.io/kiparla-docs/core/format/tsv-encoding.html)) `R G` — testo raccolto dalle pagine dei fenomeni; schede in `data/encoding.yml`
 - [ ] [ELAN files](content/core/format/eaf.md) ([preview](https://kiparla.github.io/kiparla-docs/core/format/eaf.html)) `A` — contiene dettagli da manutentori (configurazioni, comandi)
 - [ ] [Linear files](content/core/format/linear.md) ([preview](https://kiparla.github.io/kiparla-docs/core/format/linear.html)) `R G`
 - [ ] [Metadata tables](content/core/format/metadata-files.md) ([preview](https://kiparla.github.io/kiparla-docs/core/format/metadata-files.html)) `R`
@@ -99,6 +100,7 @@ Parti dalla panoramica. Dove descrivo un formato (`R`), controllalo su un file v
 - [ ] [NoSketch vertical](content/core/format/nosketch.md) ([preview](https://kiparla.github.io/kiparla-docs/core/format/nosketch.html)) `R`
 - [ ] [CoNLL-U (KIParla Forest)](content/core/format/conllu.md) ([preview](https://kiparla.github.io/kiparla-docs/core/format/conllu.html)) `R G`
 - [ ] [What is kept in the aggregated resources](content/core/format/aggregated.md) ([preview](https://kiparla.github.io/kiparla-docs/core/format/aggregated.html)) `A` — cosa resta nella collection e nei corpora di ricerca
+- [ ] [Automatic normalization](content/core/format/normalization.md) ([preview](https://kiparla.github.io/kiparla-docs/core/format/normalization.html)) `R` — tre regole verificate sul codice di `tools`
 
 ## 6. Moduli
 
@@ -108,13 +110,13 @@ riepilogo numerico, link, grafici e controlli sono `G`. Confronta con
 Alcuni numeri differiscono di un'unità da quelli delle vecchie pagine.
 
 - [ ] [Modules](content/modules/index.md) ([preview](https://kiparla.github.io/kiparla-docs/modules/index.html)) `G`
-- [ ] [KIP](content/modules/KIP/index.md) ([preview](https://kiparla.github.io/kiparla-docs/modules/KIP/index.html)) `R G` — autore con nome e cognome invertiti (da `CITATION.cff`); manca il BibTeX; dice che il titolo di studio è derivato dall’occupazione, ma nella release la colonna `study-level` manca
-- [ ] [KIPasti](content/modules/KIPasti/index.md) ([preview](https://kiparla.github.io/kiparla-docs/modules/KIPasti/index.html)) `R G` — manca il BibTeX; `nord` in `macro-region`
-- [ ] [ParlaBO](content/modules/ParlaBO/index.md) ([preview](https://kiparla.github.io/kiparla-docs/modules/ParlaBO/index.html)) `R G` — manca il BibTeX
-- [ ] [ParlaTO](content/modules/ParlaTO/index.md) ([preview](https://kiparla.github.io/kiparla-docs/modules/ParlaTO/index.html)) `R G` — manca il BibTeX
-- [ ] [ParlaBZ](content/modules/ParlaBZ/index.md) ([preview](https://kiparla.github.io/kiparla-docs/modules/ParlaBZ/index.html)) `R G` — manca la citazione testuale
-- [ ] [Stra-ParlaBO](content/modules/Stra-ParlaBO/index.md) ([preview](https://kiparla.github.io/kiparla-docs/modules/Stra-ParlaBO/index.html)) `R G` — manca la citazione testuale; `mothertongue` invece di `L1`
-- [ ] [Stra-ParlaTO](content/modules/Stra-ParlaTO/index.md) ([preview](https://kiparla.github.io/kiparla-docs/modules/Stra-ParlaTO/index.html)) `R G` — manca la citazione testuale; `mothertongue` invece di `L1`
+- [ ] [KIP](content/modules/KIP/index.md) ([preview](https://kiparla.github.io/kiparla-docs/modules/KIP/index.html)) `R G` — autore con nome e cognome invertiti (da `CITATION.cff`); dice che il titolo di studio è derivato dall’occupazione, ma nella release la colonna `study-level` manca
+- [ ] [KIPasti](content/modules/KIPasti/index.md) ([preview](https://kiparla.github.io/kiparla-docs/modules/KIPasti/index.html)) `R G` — `nord` in `macro-region`
+- [ ] [ParlaBO](content/modules/ParlaBO/index.md) ([preview](https://kiparla.github.io/kiparla-docs/modules/ParlaBO/index.html)) `R G`
+- [ ] [ParlaTO](content/modules/ParlaTO/index.md) ([preview](https://kiparla.github.io/kiparla-docs/modules/ParlaTO/index.html)) `R G`
+- [ ] [ParlaBZ](content/modules/ParlaBZ/index.md) ([preview](https://kiparla.github.io/kiparla-docs/modules/ParlaBZ/index.html)) `R G`
+- [ ] [Stra-ParlaBO](content/modules/Stra-ParlaBO/index.md) ([preview](https://kiparla.github.io/kiparla-docs/modules/Stra-ParlaBO/index.html)) `R G` — `mothertongue` invece di `L1`
+- [ ] [Stra-ParlaTO](content/modules/Stra-ParlaTO/index.md) ([preview](https://kiparla.github.io/kiparla-docs/modules/Stra-ParlaTO/index.html)) `R G` — `mothertongue` invece di `L1`
 
 I changelog (`/modules/<modulo>/changelog.html`) sono `G`: basta scorrerli per controllare l'impaginazione.
 

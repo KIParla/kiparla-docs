@@ -90,6 +90,163 @@ def module_summary(m, to):
         module_links(m, to), "</div>")
 
 
+# ---- citations ---------------------------------------------------------------
+
+def bibtex(entry):
+    """A BibTeX entry, folded; assets/site.js adds the copy button."""
+    return block(f'<details class="bibtex" data-pagefind-ignore><summary>BibTeX</summary>{pre(entry)}</details>')
+
+
+def citations(items, entries):
+    parts = []
+    for item in items:
+        label = f"<p><strong>{escape(item['label'])}:</strong></p>" if item.get("label") else ""
+        text = re.sub(r"(https://doi\.org/\S+)", r'<a href="\1">\1</a>', escape(item["text"]))
+        parts.append(f'{label}<blockquote><p>{text}</p></blockquote>')
+        parts.append(bibtex(entries.get(item["bibtex"], "")))
+    return block(*parts)
+
+
+# ---- how a convention is kept in the vertical files ----------------------------
+
+def align(span, form):
+    """For each character of `span`, the index of the `form` character it is, or None."""
+    result, j = [], 0
+    for char in span:
+        if j < len(form) and char.lower() == form[j].lower():
+            result.append(j)
+            j += 1
+        else:
+            result.append(None)
+    return result
+
+
+def runs(text, groups):
+    """[(piece, group)] joining neighbouring characters with the same highlight."""
+    out = []
+    for char, group in zip(text, groups):
+        if out and out[-1][1] == group:
+            out[-1] = (out[-1][0] + char, group)
+        else:
+            out.append((char, group))
+    return out
+
+
+def decode(token, highlight, show):
+    """Prepare one card; return None if the highlight disagrees with the data.
+    `token` is a row of the TSV as a dict."""
+    span, form = token["span"], token["form"]
+    in_span, in_form = [None] * len(span), [None] * len(form)
+    where = align(span, form)
+    index, notes, ghost, values = False, [], "", []
+
+    def mark_span(positions, group=0, form_too=False):
+        for p in positions:
+            in_span[p] = group
+            if form_too and where[p] is not None:
+                in_form[where[p]] = group
+
+    if "mark" in highlight:
+        hits = [i for i in range(len(span)) if span.startswith(highlight["mark"], i)]
+        if not hits:
+            return None
+        mark_span(hits, form_too=highlight.get("form", False))
+    elif highlight.get("upper"):
+        mark_span([i for i, c in enumerate(span) if c.isupper()], form_too=True)
+    elif highlight.get("all"):
+        in_span, in_form = [0] * len(span), [0] * len(form)
+    elif "prefix" in highlight:
+        if not span.startswith(highlight["prefix"]):
+            return None
+        mark_span(range(len(highlight["prefix"].rstrip())))
+    elif "ghost" in highlight:
+        ghost = highlight["ghost"]
+        notes.append(f"<code>{escape(ghost)}</code> follows the token: it is not part of <code>span</code>")
+    elif highlight.get("reduced"):
+        opening, closing = span.find("("), span.find(")")
+        if not 0 <= opening < closing:
+            return None
+        mark_span(range(opening, closing + 1), form_too=True)
+    elif "range" in highlight:
+        column, (opening, closing) = highlight["column"], highlight["range"]
+        m = re.search(r"(\d+)-(\d+)\(", token[column])
+        if not m:
+            return None
+        start, end = int(m[1]), int(m[2])
+        # the same stretch, worked out from the symbols in the span
+        first = span.find(opening)
+        last = span.find(closing, first + 1)
+        from_span = (sum(w is not None for w in where[:first]) if first >= 0 else 0,
+                     sum(w is not None for w in where[:last]) if last >= 0 else len(form))
+        if from_span != (start, end):
+            return None
+        index = True
+        mark_span([i for i, c in enumerate(span) if c in (opening, closing)])
+        mark_span([i for i, w in enumerate(where) if w is not None and start <= w < end], form_too=True)
+        shown = form[start:end]
+        notes.append(f"characters {start} to {end - 1} of <code>form</code> (<b>{escape(shown)}</b>)"
+                     if end - start > 1 else f"character {start} of <code>form</code> (<b>{escape(shown)}</b>)")
+    elif highlight.get("prolongations"):
+        entries = [tuple(map(int, e.split("x"))) for e in token["prolongations"].split(",")]
+        group = {position: i for i, (position, _) in enumerate(entries)}
+        seen, owner = {}, None
+        for i, char in enumerate(span):
+            if char == ":" and owner is not None:
+                seen[owner] = seen.get(owner, 0) + 1
+                in_span[i] = group.get(owner)
+            elif where[i] is not None:
+                owner = where[i]
+        if seen != dict(entries):  # the colons in the span must agree with the column
+            return None
+        index = True
+        in_form = [group.get(i) for i in range(len(form))]
+        notes += [f"character {p} of <code>form</code> (<b>{escape(form[p])}</b>), "
+                  f"{n} colon{'s' if n > 1 else ''}" for p, n in entries]
+
+    for item in show:
+        column, _, part = item.partition("=")
+        value = token.get(column, "")
+        if column == "prolongations":
+            values.append((column, [(e, i) for i, e in enumerate(value.split(","))], ","))
+            continue
+        separator = "|" if column in ("jefferson_feats", "code_variation") else ""
+        parts = value.split("|") if separator else [value]
+        if part and part not in parts:
+            return None
+        values.append((column, [(p, 0 if p == part or not part else None) for p in parts], separator))
+
+    return {"span": runs(span, in_span), "ghost": ghost, "form": list(zip(form, in_form)),
+            "index": index, "values": values, "notes": notes}
+
+
+def highlighted(text, group):
+    return escape(text) if group is None else f'<mark class="g{group % 3}">{escape(text)}</mark>'
+
+
+def encoding(cards):
+    """`cards`: [(decoded, source)], see `decode`."""
+    out = []
+    for d, source in cards:
+        shown = "".join(highlighted(t, g) for t, g in d["span"])
+        if d["ghost"]:
+            shown += f'<mark class="ghost">{escape(d["ghost"])}</mark>'
+        chars = "".join(
+            f'<span class="char">{highlighted(c, g)}'
+            + (f"<small>{i}</small>" if d["index"] else "") + "</span>"
+            for i, (c, g) in enumerate(d["form"]))
+        rows = []
+        for column, parts, separator in d["values"]:
+            value = f"<i>{separator}</i>".join(
+                highlighted(t, g) if g is not None else f'<span class="other">{escape(t)}</span>'
+                for t, g in parts)
+            rows.append(f'<dt>{escape(column)}</dt><dd class="value">{value}</dd>')
+        notes = "".join(f"<p>{n}</p>" for n in d["notes"])
+        out.append(f'<figure class="token"><dl><dt>span</dt><dd class="big">{shown}</dd>'
+                   f'<dt>form</dt><dd class="chars">{chars}</dd>{"".join(rows)}</dl>{notes}'
+                   f"<figcaption>{source}</figcaption></figure>")
+    return block('<div class="encoding">', *out, "</div>")
+
+
 # ---- balance donuts ----------------------------------------------------------
 
 # KIParla palette: the brand red first, then colours chosen to sit with it. The order is
@@ -294,18 +451,35 @@ def tsv_view(rows):
     return f'<div class="table tsv"><table><thead><tr>{head}</tr></thead><tbody>{lines}</tbody></table></div>{note}'
 
 
+def audio_url(data):
+    """The player of the search interface (same address as `audio_file` in the NoSketch
+    corpora): from the start of the first unit to the end of the last one, in ms."""
+    begin = min(u["start"] for u in data["eaf"])
+    end = max(u["end"] for u in data["eaf"])
+    return f"{AUDIO_PLAYER}?code={data['conversation']}&begin={begin}&end={end}"
+
+
+AUDIO_PLAYER = "https://search.corpuskiparla.it/corpus/player/player.cgi"
+CREDENTIALS = "https://kiparla.it/search/"  # registration form
+
+
 def example(data, number, to, opened=False):
     module, conversation, units = data["module"], data["conversation"], data["units"]
     first, _, last = units.partition("-")
     label = f"units {first}–{last}" if last else f"unit {first}"
     repo = f"https://github.com/KIParla/{module}/blob/{data['tag']}"
     file = lambda path, text: f'<p class="crumb">From {a(f"{repo}/{path}", escape(path))} · {text}</p>'
+    missing = ""
+    if data.get("omitted_in_linear"):
+        listed = ", ".join(f"<code>{escape(x)}</code>" for x in data["omitted_in_linear"])
+        missing = (f'<p class="crumb"><strong>Known issue:</strong> the released linear files leave out '
+                   f"pseudonymised items (and <code>warning</code> tokens). Missing here: {listed}.</p>")
     panes = [
         ("TSV", file(f"tsv/{conversation}.vert.tsv", "one row per token") + tsv_view(data["tsv"])),
         ("Linear enriched", file(f"linear-enriched/{conversation}.txt", "speaker, tab, transcription")
-         + pre("\n".join(data["enriched"]))),
+         + missing + pre("\n".join(data["enriched"]))),
         ("Linear orthographic", file(f"linear-orthographic/{conversation}.txt", "speaker, tab, words only")
-         + (pre("\n".join(data["orthographic"])) if data["orthographic"]
+         + missing + (pre("\n".join(data["orthographic"])) if data["orthographic"]
             else "<p>The excerpt has no words, so it has no line in this file.</p>")),
         ("EAF (XML)", file(f"eaf/{conversation}.eaf", "only the annotations of these units")
          + pre(data["eaf_xml"])),
@@ -332,6 +506,9 @@ def example(data, number, to, opened=False):
         f'<div class="example" id="ex-{number}">',
         f'<p class="source"><strong>{escape(module)}</strong> · <code>{escape(conversation)}</code> · {label} · '
         f'release {escape(data["tag"])} · {page}</p>',
+        f'<p class="listen"><a href="{escape(audio_url(data))}" target="_blank" rel="noopener">'
+        f'<span aria-hidden="true">▶</span> Listen to excerpt</a>'
+        f'<small>audio credentials required: {a(CREDENTIALS, "register to get them")}</small></p>',
         eaf_view(data["eaf"]),
         f'<details class="formats"{" open" if opened else ""}><summary>In the other formats '
         f'<small>{names}</small></summary><div class="tabs" data-pagefind-ignore>{tabs}</div></details>',

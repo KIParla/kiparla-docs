@@ -31,6 +31,7 @@ Search needs a web server; everything else also works opening `_site/index.html`
 | `scripts/sync_examples.py` | releases -> excerpts requested by the pages |
 | `scripts/balance.py` | categories and counting rules of the balance charts |
 | `components.py` | module rows and summaries, donuts, examples |
+| `data/kiparla.bib` | BibTeX of KIParla publications and modules: shown with a copy button, and downloadable |
 | `data/publications.yml` | reference publications, seeds, manual additions and exclusions |
 | `data/publications.json` | **generated** list of citing and mentioning works, committed |
 | `scripts/sync_publications.py` | OpenAlex -> publication list |
@@ -64,12 +65,22 @@ Never copy data into a page. Ask for it, by module, conversation and unit (`tu_i
 
 then run `scripts/sync_examples.py`. The page shows the units as an ELAN-like timeline, with tabs for
 TSV, linear files, EAF XML and, where they exist, translations, NoSketch vertical and CoNLL-U.
-A page with `open_examples: true` shows the tabs open.
+A page with `open_examples: true` shows the tabs open. *Listen to excerpt* is built from the
+conversation code and the times of the units (`audio_url` in `components.py`); the player needs
+credentials, so CI and the build cannot check that it plays.
 
 After a release, run it again and **read the diff of `data/examples/`**: the script fails if a unit
 no longer exists, but cannot tell whether its new text still illustrates the same thing. CI does not
 check this either. The NoSketch tab comes from the local `../KIParla-NoSketch-Data`; where that is
 missing (as in CI) the committed text is kept, so refresh it locally.
+
+## From transcription to TSV
+
+All explanations are on one page, `content/core/format/tsv-encoding.md`: its text is Markdown, and
+`{{ tsv_encoding <topic> }}` draws the cards declared in `data/encoding.yml` (the comments there list
+the kinds of highlight). Each phenomenon page keeps one line, `{{ tsv_link <topic> }}`, whose text is
+the `summary` of the topic. A card must use a token from an example on the topic page; the build
+fails if the token is missing or the highlight disagrees with its columns.
 
 ## Balance charts
 
@@ -107,6 +118,9 @@ publications themselves and duplicates (same title and first author). It refuses
 a list more than 20% shorter than the previous one (`--force` to override). CI runs it at
 every deploy; if OpenAlex fails, the committed list is published. CI does not commit the
 result, so commit `data/publications.json` now and then to keep the fallback recent.
+
+In `reference`, one entry is `featured` (the citation for the whole corpus) and the others
+have a `topic`.
 
 Curate in `data/publications.yml`: `exclude` for wrong matches, `extra` for missing works.
 When a new reference publication appears, add it to `reference` and its OpenAlex id to `seeds`.
