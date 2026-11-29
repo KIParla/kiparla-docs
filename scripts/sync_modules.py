@@ -153,7 +153,8 @@ def snapshot(name, repo, schema, treebank):
             # of their own, `anonymized`
             kind = "linguistic" if row.get("type") == "anonymized" else row.get("type")
             types[kind] += 1
-            if "Anonymized=Yes" in (row.get("jefferson_feats") or ""):
+            feats = row.get("transcription_feats") or row.get("jefferson_feats") or ""
+            if "Anonymized=Yes" in feats:
                 pseudonymised += 1
             if kind == "linguistic":
                 tokens += 1
