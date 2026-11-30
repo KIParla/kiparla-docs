@@ -28,7 +28,7 @@ Prima di toccare i file su `dev`, genera il report di controllo in `--dry-run` (
 ``` highlight
 ../tools/.venv/bin/python ../tools/apply_patch.py \
   --batch wip/KIP ../moduli --dry-run \
-  --report patches/KIP/check-recap.md \
+  --report patches/KIP/check-recap.md --per-file \
   --report-tsv patches/KIP/check-items.tsv \
   --applied-report patches/KIP/applied-recap.md
 ```
@@ -38,10 +38,10 @@ Per una sola conversazione (e opzionalmente il vecchio foglio `.review.csv`):
 ``` highlight
 ../tools/.venv/bin/python ../tools/apply_patch.py \
   wip/KIP/BOA1002.csv ../moduli/KIP/tsv/BOA1002.vert.tsv \
-  --dry-run --report patches/KIP/BOA1002-check.md --review patches/KIP/BOA1002.review.csv
+  --dry-run --report patches/KIP/BOA1002.md --review patches/KIP/BOA1002.review.csv
 ```
 
-Il report elenca i file puliti (`0` controlli), raggruppa per categoria solo le voci da verificare indicando se intervenire prima in `wip/*.csv` (`[wip_csv]`) oppure nel TSV dopo l’applicazione (`[tsv_after_apply]`), con il link alla riga esatta (`#L…`), e include in fondo un **campione stratificato** delle modifiche automatiche (`--sample N`) più il link a `applied-recap.md` per il controllo a campione completo.
+Il report usa link relativi a `wip/`, elenca i file puliti (`0` controlli), genera un recap dedicato `<CODICE>.md` per ogni conversazione (con `--per-file`, così puoi lavorare un file alla volta), raggruppa le voci da verificare indicando `[wip_csv]` o `[tsv_after_apply]`, e include in fondo il **campione stratificato** delle modifiche automatiche (`--sample N`) più il link a `applied-recap.md`.
 
 ## 2. Correggere in `wip/` fino ad avere solo modifiche automatiche {#_2_rivedere}
 

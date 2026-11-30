@@ -65,24 +65,26 @@ Lo script `apply_patch.py` si trova nella cartella `tools/` del progetto KIParla
 Il ciclo standard consiste nel generare prima un **report di controllo in `--dry-run`**, correggere le anomalie nei file `wip/*.csv`, e ripetere finché restano **solo modifiche applicabili automaticamente** (`0` voci da verificare):
 
 ``` highlight
-# Su tutto un modulo (es. KIPasti), con log completo per controllo a campione
+# Su tutto un modulo (es. KIPasti), con recap per singolo file e log completo
 ../tools/.venv/bin/python ../tools/apply_patch.py \
   --batch wip/KIPasti ../moduli --dry-run \
-  --report patches/KIPasti/check-recap.md \
+  --report patches/KIPasti/check-recap.md --per-file \
   --report-tsv patches/KIPasti/check-items.tsv \
   --applied-report patches/KIPasti/applied-recap.md
 
 # Oppure su una singola conversazione
 ../tools/.venv/bin/python ../tools/apply_patch.py \
   wip/KIP/BOA1007.csv ../moduli/KIP/tsv/BOA1007.vert.tsv \
-  --dry-run --report patches/KIP/BOA1007-check.md
+  --dry-run --report patches/KIP/BOA1007.md
 ```
 
-Il report raggruppa in cima **solo ciò che richiede controllo** per tipo di azione (`Errors`, `Positional & Jefferson syntax warnings`, `Timestamp conflicts`, `Deleted token features`, `Form not derivable from span` — ignorando automaticamente le anonimizzazioni `@nome*` → `[TOWN_NAME]`/`[PLACE_NAME]`), con il contesto prima/dopo dell’unità e il link diretto alla riga `[<CODICE>.csv#L…]` da modificare:
+Tutti i link nei report sono relativi (es. `../../wip/<modulo>/<CODICE>.csv#L…`):
 
+- il report raggruppa in cima **solo ciò che richiede controllo** per tipo di azione (`Errors`, `Positional & Jefferson syntax warnings`, `Timestamp conflicts`, `Deleted token features`, `Form not derivable from span` — ignorando automaticamente le anonimizzazioni `@nome*` → `[TOWN_NAME]`/`[PLACE_NAME]`), con il contesto prima/dopo dell’unità e il link diretto alla riga `[<CODICE>.csv#L…]` da modificare;
+- con `--per-file` (o `--per-file-dir`) viene creato anche un file `<CODICE>.md` dedicato a ciascuna conversazione (con i suoi eventuali controlli e tutte le modifiche automatiche di quel file), utile per rivedere e applicare **un file alla volta**;
 - le voci marcate `[wip_csv]` (`form` non derivabile dallo `span`, parentesi `<>` o `[]` non bilanciate nello `span`, errori di `token_id`/unità) si correggono **in `wip/<modulo>/<codice>.csv`**, poi si rilancia `--dry-run --report` finché scompaiono;
 - eventuali voci marcate `[tsv_after_apply]` (es. rari conflitti `❌ Begin/End` o indici `overlaps` tra turni) si controllano nel `.vert.tsv` **dopo** l’applicazione su `dev`;
-- in fondo al report compare la sezione **Spot-check sample of auto-applied edits** (`--sample N`, default `5` esempi stratificati per categoria, più i pattern più frequenti) e, con `--applied-report`, il riepilogo completo per file (`<details>`) delle modifiche applicate automaticamente (`added`, `deleted/merged`, `span/form`, `feature`, `pos_refresh`) per il controllo a campione.
+- in fondo a `check-recap.md` compare la sezione **Spot-check sample of auto-applied edits** (`--sample N`, default `5` esempi stratificati per categoria, più i pattern più frequenti) e, con `--applied-report`, il riepilogo completo (`applied-recap.md`).
 
 *(Restano disponibili anche `--recap` e `--review` / `--pull-review` per generare il vecchio riepilogo per singolo file e il foglio `.review.csv`.)*
 
