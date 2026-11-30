@@ -2,7 +2,7 @@
 title: "Searching KIParla: what NoSketch is and why we use it"
 ---
 
-KIParla data can be searched through **NoSketch Engine**, both separately (each module) and in a conjoined version (KIParla), at <a href="https://search.corpuskiparla.it/" class="bare">https://search.corpuskiparla.it/</a>.
+KIParla data can be searched through **NoSketch Engine**, both separately (each module) and in a conjoined version (KIParla), at <a href="https://search.corpuskiparla.it/corpus/crystal/#open" class="bare">https://search.corpuskiparla.it/corpus/crystal/#open</a>.
 
 If you’re new to searching the corpus itself — typing a query, reading a concordance, filtering by speaker — see [How to search the corpus](how-to-search.md).
 

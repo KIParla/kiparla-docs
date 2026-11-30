@@ -93,8 +93,8 @@ def check(table, rows, schema):
 
 
 def changelog_md(text):
-    """The module changelogs use only headings and link: macros."""
-    text = re.sub(r"^= .*$", "", text, count=1, flags=re.M)
+    """Strip the page title and convert legacy AsciiDoc changelogs to Markdown."""
+    text = re.sub(r"^(?:=|#) .*$", "", text, count=1, flags=re.M)
     text = re.sub(r"^(=+) ", lambda m: "#" * len(m[1]) + " ", text, flags=re.M)
     text = re.sub(r"link:(\S+?)\[([^\]]*)\]", r"[\2](\1)", text)
     return text.strip()
@@ -112,7 +112,7 @@ def snapshot(name, repo, schema, treebank):
     with tarfile.open(fileobj=io.BytesIO(archive)) as tar:
         for member in tar:
             if member.isfile() and re.match(
-                    r"(metadata/.*\.tsv|tsv/.*\.vert\.tsv|translations/.*|docs/.*changelog\.adoc|CITATION\.cff)$",
+                    r"(metadata/.*\.tsv|tsv/.*\.vert\.tsv|translations/.*|CHANGELOG\.md|docs/.*changelog\.adoc|CITATION\.cff)$",
                     member.name):
                 files[member.name] = tar.extractfile(member).read().decode("utf-8", "replace")
 
@@ -189,7 +189,8 @@ def snapshot(name, repo, schema, treebank):
     elif len(headers) > 1:
         data["issues"].append(f"the tsv files have {len(headers)} different headers")
     # the changelog entry of a release is committed on main *after* the tag
-    log = next((v for k, v in files.items() if k.endswith("changelog.adoc")), "")
+    log = files.get("CHANGELOG.md") or next(
+        (v for k, v in files.items() if k.endswith("changelog.adoc")), "")
     ref = "origin/main"
     try:
         if subprocess.run(["git", "-C", str(repo), "merge-base", "--is-ancestor", "origin/main", "main"],
@@ -197,10 +198,12 @@ def snapshot(name, repo, schema, treebank):
             ref = "main"
     except OSError:
         pass
-    try:
-        log = git(repo, "show", f"{ref}:docs/modules/ROOT/pages/changelog.adoc")
-    except subprocess.CalledProcessError:
-        pass
+    for candidate in ("CHANGELOG.md", "docs/modules/ROOT/pages/changelog.adoc"):
+        try:
+            log = git(repo, "show", f"{ref}:{candidate}")
+            break
+        except subprocess.CalledProcessError:
+            pass
     data["changelog"] = changelog_md(log)
     return data
 

@@ -214,9 +214,9 @@ Le fasi vanno eseguite in quest'ordine.
 
 ### 3. Pulizia dei repository
 
-- [ ] Spostare i changelog dei moduli in `CHANGELOG.md`, aggiornando prima il workflow di
+- [x] Spostare i changelog dei moduli in `CHANGELOG.md`, aggiornando prima il workflow di
   release (oggi scrive in `docs/`), `sync_modules.py` e il modello `KIParla-module`.
-- [ ] Rimuovere `docs/` e `notify-docs-site.yml` dai repository, dopo aver controllato che ciò
+- [x] Rimuovere `docs/` e `notify-docs-site.yml` dai repository, dopo aver controllato che ciò
   che serve sia stato migrato. La documentazione tecnica di `tools` **non** è stata migrata e
   resta dov'è. Le modifiche ai moduli si fanno partendo da `main` (i branch `dev` servono alla
   lemmatizzazione).
