@@ -21,43 +21,36 @@ CSV e TSV sono accoppiati **solo** tramite `token_id`. Se un CSV usa una numeraz
 
 Riscrive solo la colonna `token_id`, abbinando le parole di ogni unità per contenuto.
 
-## 1. Anteprima, recap e file di review {#_1_generare_la_patch_e_il_file_di_review}
+## 1. Generare il report di controllo in `--dry-run` {#_1_generare_la_patch_e_il_file_di_review}
 
-Per verificare cosa cambierebbe senza scrivere il TSV e produrre (opzionalmente) recap e foglio di revisione:
+Prima di toccare i file su `dev`, genera il report di controllo in `--dry-run` (su tutto il modulo o su un singolo file):
+
+``` highlight
+../tools/.venv/bin/python ../tools/apply_patch.py \
+  --batch wip/KIP ../moduli --dry-run \
+  --report patches/KIP/check-recap.md --report-tsv patches/KIP/check-items.tsv
+```
+
+Per una sola conversazione (e opzionalmente il vecchio foglio `.review.csv`):
 
 ``` highlight
 ../tools/.venv/bin/python ../tools/apply_patch.py \
   wip/KIP/BOA1002.csv ../moduli/KIP/tsv/BOA1002.vert.tsv \
-  --dry-run --recap patches/KIP/BOA1002.vert.tsv.recap.md --review patches/KIP/BOA1002.review.csv
+  --dry-run --report patches/KIP/BOA1002-check.md --review patches/KIP/BOA1002.review.csv
 ```
 
-Il percorso del TSV va passato esplicitamente: in alternativa si può usare `--batch wip/<modulo> ../moduli` per verificare o applicare un’intera cartella.
+Il report elenca i file puliti (`0` controlli) e raggruppa per categoria solo le voci da verificare, indicando se intervenire prima in `wip/*.csv` (`[wip_csv]`) oppure nel TSV dopo l’applicazione (`[tsv_after_apply]`), con il link alla riga esatta (`#L…`).
 
-Con `--recap` e `--review` (o con `make_patch.py`), lo script scrive in `patches/KIP/`:
+## 2. Correggere in `wip/` fino ad avere solo modifiche automatiche {#_2_rivedere}
 
-- `BOA1002.vert.tsv.recap.md`: elenco delle modifiche (`mod`/`del`/`agg`) e delle voci da verificare;
+Apri `patches/<modulo>/check-recap.md` (o `check-items.tsv`):
 
-- `BOA1002.review.csv`: copia del CSV con due colonne in più, `merge` (`OK`, `WARN`, `FAIL`) e `note`, su cui fare l’eventuale revisione;
+- **`[wip_csv]` (`form != span`, parentesi `<>` o `[]` non bilanciate nello `span`, errori di `token_id`/unità):** clicca il link `[<codice>.csv#L…]` e correggi direttamente in **`wip/<modulo>/<codice>.csv`** (le anonimizzazioni `@nome*` → `[TOWN_NAME]` / `[PLACE_NAME]` sono già escluse automaticamente).
+- **`[tsv_after_apply]` (`Begin`/`End` conflict o indici `overlaps` residui):** annotali per verificarli sul TSV su `dev` dopo l’applicazione.
 
-- `.review-base/BOA1002.csv`: istantanea del CSV al momento della generazione, usata con `--pull-review` per riportare le modifiche nel `wip/` (non toccarla).
+Ripeti il `--dry-run --report` del passo 1 dopo le correzioni in `wip/`, finché nel report restano **solo modifiche applicabili automaticamente** (`0` voci `[wip_csv]`). Solo a quel punto passa al passo 3.
 
-## 2. Rivedere {#_2_rivedere}
-
-Apri `BOA1002.review.csv` e controlla le righe con `WARN` o `FAIL` e le voci `[ ]` del recap. Tipicamente: forma non derivabile dallo span (`WARN`), token duplicati, `overlaps`/`prolongations` da sistemare.
-
-Il review è l’unico posto in cui si lavora: si possono correggere celle (`span`, `form`, `lemma`, `upos`, …​) e anche aggiungere, togliere o spostare righe, unire token (`elle` + `due` → `elledue`) e creare righe `a`/`b` per i token multiparola. Con `--pull-review` (o rilanciando `make_patch.py`), lo script riporta tutto nel `wip/` (stampa `Riportate in <codice>.csv le modifiche …`) e rigenera recap e review.
-
-> **Warning.**
->
-> Non modificare lo stesso file contemporaneamente in `wip/` e nel review. Se il `wip/` è cambiato dopo la generazione del review **e** nel review hai cambiato le righe, le due versioni non si possono unire: lo script stampa `ERRORE … NON riportate` e non tocca né il review né il `wip/` (nessun lavoro va perso). In questo caso porta a mano le modifiche in un solo dei due file e rigenera il review. Se hai cambiato solo celle, le due versioni si uniscono cella per cella (se la stessa cella è cambiata in entrambi vince il `wip/` e viene segnalato un `CONFLITTO`).
-
-Le righe con `FAIL` o `WARN` e le voci `[ ]` del recap indicano cosa guardare:
-
-- `WARN`: forma non derivabile dallo span; `overlaps`/`prolongations` di un token eliminato da riassegnare a mano nel TSV dopo l’applicazione;
-
-- `FAIL`: token_id duplicato nel CSV (da correggere); oppure conflitto di timestamp su un token eliminato (avviso, non blocca la patch: i timestamp del token eliminato si perdono).
-
-Dopo ogni correzione rilancia il controllo in `--dry-run --recap … --review …` (o con `--pull-review` se hai editato il review) finché il recap indica **0 da verificare**. Se il recap segnala cose strane nei dati (es. un token duplicato dopo un’aggiunta, `rispetto a quel quel programma`), correggi il `wip/` e ricontrolla.
+*(Se usi anche `.review.csv`, ricordati di non editare lo stesso file contemporaneamente in `wip/` e nel review: per riportare modifiche dal `.review.csv` al `wip/` passa `--pull-review --review …`.)*
 
 ## 3. Applicare le correzioni alla trascrizione su `dev` {#_3_applicare_la_patch_su_dev}
 
@@ -134,9 +127,9 @@ git push origin dev
 | Passo | Comando | Dove |
 |----|----|----|
 | 0 | `realign_token_ids.py wip/… ../moduli/KIP/tsv/… --write` | lemmatization-project |
-| 1 | `apply_patch.py wip/… ../moduli/KIP/tsv/… --dry-run` (opz. `--recap` / `--review`) | lemmatization-project |
-| 2 | revisione di `*.review.csv`, riporto con `--pull-review` se usato | lemmatization-project |
-| 3 | `apply_patch.py … --mode transcription` + commit | lemmatization-project → moduli/KIP (`dev`) |
+| 1 | `apply_patch.py … --dry-run --report patches/…/check-recap.md` | lemmatization-project |
+| 2 | correggere in `wip/*.csv` le voci `[wip_csv]` e rilanciare il passo 1 finché restano 0 errori | lemmatization-project |
+| 3 | `apply_patch.py … --mode transcription` + commit *(e sistemare eventuali `[tsv_after_apply]`)* | lemmatization-project → moduli/KIP (`dev`) |
 | 4 | `apply_patch.py … --mode pos` + commit *(oppure passo 3+4 insieme con `--mode both`)* | lemmatization-project → moduli/KIP (`dev`) |
 | 5 | `sync.py --from-vert … --audio-ext mp3` + commit + push | tools → moduli/KIP |
-| 6 | commit di `wip/` (ed eventuali recap/review), aggiornare `TODO.md` | lemmatization-project |
+| 6 | commit di `wip/` (ed eventuali report), aggiornare `TODO.md` | lemmatization-project |

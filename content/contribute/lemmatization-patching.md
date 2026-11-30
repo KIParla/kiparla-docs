@@ -58,30 +58,30 @@ Se durante la lemmatizzazione si stabilisce che due token vanno uniti (es. `elle
 >
 > Passando `--recap <file.recap.md>`, lo script produce un riepilogo dettagliato con eventuali avvisi `⚠️` su `overlaps` o `prolongations` dei token rimossi da verificare manualmente.
 
-## Anteprima e controllo (`--dry-run` e `--recap`) {#_generare_la_patch}
+## Anteprima e report di controllo (`--dry-run` e `--report`) {#_generare_la_patch}
 
 Lo script `apply_patch.py` si trova nella cartella `tools/` del progetto KIParla (usa l’ambiente virtuale `tools/.venv`).
 
-Dalla cartella `lemmatization-project/`, per verificare senza modificare il TSV cosa cambierebbe in `BOA1007`:
+Il ciclo standard consiste nel generare prima un **report di controllo in `--dry-run`**, correggere le anomalie nei file `wip/*.csv`, e ripetere finché restano **solo modifiche applicabili automaticamente** (`0` voci da verificare):
 
 ``` highlight
+# Su tutto un modulo (es. KIPasti)
 ../tools/.venv/bin/python ../tools/apply_patch.py \
-  wip/KIP/BOA1007.csv ../moduli/KIP/tsv/BOA1007.vert.tsv --dry-run
-```
+  --batch wip/KIPasti ../moduli \
+  --dry-run --report patches/KIPasti/check-recap.md --report-tsv patches/KIPasti/check-items.tsv
 
-Per salvare anche il riepilogo Markdown e il foglio di revisione (`merge` / `note`):
-
-``` highlight
+# Oppure su una singola conversazione
 ../tools/.venv/bin/python ../tools/apply_patch.py \
   wip/KIP/BOA1007.csv ../moduli/KIP/tsv/BOA1007.vert.tsv \
-  --dry-run --recap patches/KIP/BOA1007.vert.tsv.recap.md --review patches/KIP/BOA1007.review.csv
+  --dry-run --report patches/KIP/BOA1007-check.md
 ```
 
-Per applicare in blocco un’intera cartella di CSV su un albero di moduli:
+Il report raggruppa **solo ciò che richiede controllo** per tipo di azione (`Errors`, `Positional & Jefferson syntax warnings`, `Timestamp conflicts`, `Deleted token features`, `Form not derivable from span` — ignorando automaticamente le anonimizzazioni `@nome*` → `[TOWN_NAME]`/`[PLACE_NAME]`), con il contesto prima/dopo dell’unità e il link diretto alla riga `[<CODICE>.csv#L…]` da modificare:
 
-``` highlight
-../tools/.venv/bin/python ../tools/apply_patch.py --batch wip/KIPasti ../moduli --dry-run
-```
+- le voci marcate `[wip_csv]` (`form` non derivabile dallo `span`, parentesi `<>` o `[]` non bilanciate nello `span`, errori di `token_id`/unità) si correggono **in `wip/<modulo>/<codice>.csv`**, poi si rilancia `--dry-run --report` finché scompaiono;
+- eventuali voci marcate `[tsv_after_apply]` (es. rari conflitti `❌ Begin/End` o indici `overlaps` tra turni) si controllano nel `.vert.tsv` **dopo** l’applicazione su `dev`.
+
+*(Restano disponibili anche `--recap` e `--review` / `--pull-review` per generare il vecchio riepilogo per singolo file e il foglio `.review.csv`.)*
 
 ## Modalità di applicazione: `both`, `transcription`, `pos` {#lemma-upos}
 
