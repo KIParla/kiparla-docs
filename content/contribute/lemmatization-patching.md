@@ -78,7 +78,7 @@ Il ciclo standard consiste nel generare prima un **report di controllo in `--dry
   --dry-run --report patches/KIP/BOA1007.md
 ```
 
-Tutti i link nei report sono relativi (es. `../../wip/<modulo>/<CODICE>.csv#L…`):
+I link interni a `lemmatization-project` sono relativi (es. `../../wip/<modulo>/<CODICE>.csv#L…`), mentre quelli ai `.vert.tsv` esterni puntano al permalink GitHub del commit corrente su `moduli/<modulo>`:
 
 - il report raggruppa in cima **solo ciò che richiede controllo** per tipo di azione (`Errors`, `Positional & Jefferson syntax warnings`, `Timestamp conflicts`, `Deleted token features`, `Form not derivable from span` — ignorando automaticamente le anonimizzazioni `@nome*` → `[TOWN_NAME]`/`[PLACE_NAME]`), con il contesto prima/dopo dell’unità e il link diretto alla riga `[<CODICE>.csv#L…]` da modificare;
 - con `--per-file` (o `--per-file-dir`) viene creato anche un file `<CODICE>.md` dedicato a ciascuna conversazione (con i suoi eventuali controlli e tutte le modifiche automatiche di quel file), utile per rivedere e applicare **un file alla volta**;
