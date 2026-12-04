@@ -2,7 +2,7 @@
  "module": "KIP",
  "conversation": "BOA3017",
  "units": "1153",
- "tag": "v4.0.0",
+ "tag": "v4.1.0",
  "eaf": [
   {
    "tu_id": "1153",
@@ -15,7 +15,7 @@
    }
   }
  ],
- "eaf_xml": "<TIME_ORDER>\n    <TIME_SLOT TIME_SLOT_ID=\"ts2233\" TIME_VALUE=\"1797044\"/>\n    <TIME_SLOT TIME_SLOT_ID=\"ts2234\" TIME_VALUE=\"1798208\"/>\n</TIME_ORDER>\n<TIER LINGUISTIC_TYPE_REF=\"ref-lt\" TIER_ID=\"ref@BO145\">\n    <ANNOTATION>\n        <ALIGNABLE_ANNOTATION ANNOTATION_ID=\"a2307\" TIME_SLOT_REF1=\"ts2233\" TIME_SLOT_REF2=\"ts2234\">\n        <ANNOTATION_VALUE>1153</ANNOTATION_VALUE>\n        </ALIGNABLE_ANNOTATION>\n    </ANNOTATION>\n</TIER>\n<TIER LINGUISTIC_TYPE_REF=\"tx-sa\" TIER_ID=\"tx@BO145\" PARENT_REF=\"ref@BO145\">\n    <ANNOTATION>\n        <REF_ANNOTATION ANNOTATION_ID=\"a2308\" ANNOTATION_REF=\"a2307\">\n        <ANNOTATION_VALUE>b(u)oni a me piace (u)n bel po'</ANNOTATION_VALUE>\n        </REF_ANNOTATION>\n    </ANNOTATION>\n</TIER>",
+ "eaf_xml": "<TIME_ORDER>\n    <TIME_SLOT TIME_SLOT_ID=\"ts2231\" TIME_VALUE=\"1797044\"/>\n    <TIME_SLOT TIME_SLOT_ID=\"ts2232\" TIME_VALUE=\"1798208\"/>\n</TIME_ORDER>\n<TIER LINGUISTIC_TYPE_REF=\"ref-lt\" TIER_ID=\"ref@BO145\">\n    <ANNOTATION>\n        <ALIGNABLE_ANNOTATION ANNOTATION_ID=\"a2305\" TIME_SLOT_REF1=\"ts2231\" TIME_SLOT_REF2=\"ts2232\">\n        <ANNOTATION_VALUE>1153</ANNOTATION_VALUE>\n        </ALIGNABLE_ANNOTATION>\n    </ANNOTATION>\n</TIER>\n<TIER LINGUISTIC_TYPE_REF=\"tx-sa\" TIER_ID=\"tx@BO145\" PARENT_REF=\"ref@BO145\">\n    <ANNOTATION>\n        <REF_ANNOTATION ANNOTATION_ID=\"a2306\" ANNOTATION_REF=\"a2305\">\n        <ANNOTATION_VALUE>b(u)oni a me piace (u)n bel po'</ANNOTATION_VALUE>\n        </REF_ANNOTATION>\n    </ANNOTATION>\n</TIER>",
  "tsv": [
   [
    "token_id",
@@ -50,8 +50,8 @@
    "0",
    "b(u)oni",
    "buoni",
-   "_",
-   "_",
+   "buono",
+   "ADJ",
    "_",
    "_",
    "_",
@@ -74,8 +74,8 @@
    "1",
    "a",
    "a",
-   "_",
-   "_",
+   "a",
+   "ADP",
    "_",
    "_",
    "_",
@@ -98,8 +98,8 @@
    "2",
    "me",
    "me",
-   "_",
-   "_",
+   "me",
+   "PRON",
    "_",
    "_",
    "_",
@@ -122,8 +122,8 @@
    "3",
    "piace",
    "piace",
-   "_",
-   "_",
+   "piacere",
+   "VERB",
    "_",
    "_",
    "_",
@@ -146,8 +146,8 @@
    "4",
    "(u)n",
    "un",
-   "_",
-   "_",
+   "uno",
+   "DET",
    "_",
    "_",
    "_",
@@ -170,8 +170,8 @@
    "5",
    "bel",
    "bel",
-   "_",
-   "_",
+   "bello",
+   "ADJ",
    "_",
    "_",
    "_",
@@ -194,8 +194,8 @@
    "6",
    "po'",
    "po'",
-   "_",
-   "_",
+   "poco",
+   "NOUN",
    "_",
    "_",
    "_",
@@ -217,5 +217,5 @@
   "BO145\tbuoni a me piace un bel po'"
  ],
  "conllu": "# sent_id = BOA3017_1153\n# text = buoni a me piace un bel po'\n# text_conversationanalysis = b(u)oni a me piace (u)n bel po'\n# speaker_id = BO145\n# conversation_id = BOA3017\n1\tbuoni\tbuono\tADJ\t_\tGender=Masc|Number=Plur\t0\troot\t_\tBegin=1797.044|KID=1153-0\n2\ta\ta\tADP\t_\t_\t3\tcase\t_\tKID=1153-1\n3\tme\tme\tPRON\t_\tClitic=Yes|Number=Sing|Person=1|PronType=Prs\t4\tobl\t_\tKID=1153-2\n4\tpiace\tpiacere\tVERB\t_\tMood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin\t1\tconj:reform\t_\tKID=1153-3\n5\tun\tuno\tDET\t_\tDefinite=Ind|Gender=Masc|Number=Sing|PronType=Art\t7\tdet\t_\tKID=1153-4\n6\tbel\tbello\tADJ\t_\tGender=Masc|Number=Sing\t7\tamod\t_\tKID=1153-5\n7\tpo'\tpoco\tNOUN\t_\tGender=Masc|Number=Sing\t4\tobl\t_\tEnd=1798.208|KID=1153-6",
- "nosketch": "<conversation code=\"BOA3017\" full_conversation=\"https://kiparla.github.io/KIParla-arti…\" type=\"conversazione-libera\" duration=\"00:30:22\" duration_range=\"30-60 min\" participants_number=\"4\" participants=\"BO139,BO145,BO146,BO147\" year=\"2019\" collection_point=\"BO\" linguistic_annotation=\"no\">\n<transcription_unit begin=\"1797044\" end=\"1798208\" audio_file=\"https://search.corpuskiparla.it/corpus…\" participant_code=\"BO145\" participant_occupation=\"studenti\" participant_gender=\"F\" participant_school_region=\"emilia-romagna\" participant_age_range=\"21-25\" participant_study_level=\"laurea-in-corso\" report_url=\"https://github.com/KIParla/KIP/issues/…\">\nbuoni\t1153-0\tb(u)oni\na\t1153-1\ta\nme\t1153-2\tme\npiace\t1153-3\tpiace\nun\t1153-4\t(u)n\nbel\t1153-5\tbel\npo'\t1153-6\tpo'\n</transcription_unit>\n</conversation>"
+ "nosketch": "<conversation code=\"BOA3017\" full_conversation=\"https://kiparla.github.io/KIParla-arti…\" type=\"conversazione-libera\" duration=\"00:30:22\" duration_range=\"30-60 min\" participants_number=\"4\" participants=\"BO139,BO145,BO146,BO147\" year=\"2019\" collection_point=\"BO\" linguistic_annotation=\"sì\">\n<transcription_unit begin=\"1797044\" end=\"1798208\" audio_file=\"https://search.corpuskiparla.it/corpus…\" participant_code=\"BO145\" participant_occupation=\"studenti\" participant_gender=\"F\" participant_school_region=\"emilia-romagna\" participant_age_range=\"21-25\" participant_study_level=\"laurea-in-corso\" report_url=\"https://github.com/KIParla/KIP/issues/…\">\nbuoni\t1153-0\tb(u)oni\tbuono\tADJ\na\t1153-1\ta\ta\tADP\nme\t1153-2\tme\tme\tPRON\npiace\t1153-3\tpiace\tpiacere\tVERB\nun\t1153-4\t(u)n\tuno\tDET\nbel\t1153-5\tbel\tbello\tADJ\npo'\t1153-6\tpo'\tpoco\tNOUN\n</transcription_unit>\n</conversation>"
 }
