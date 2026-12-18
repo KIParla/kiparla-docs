@@ -29,7 +29,13 @@ guideline: [pauses](../transcription/pauses.md).
 
 ## `WORD_CORRECTIONS` {#word-corrections}
 
-Known variant spellings of interjections and discourse markers are replaced with the canonical one,
-for example `mha` → `mah`. Only whole words or expressions are replaced.
-[Code](https://github.com/KIParla/tools/blob/5ddf0a9c32d747dbb6609c227358a0f0c21c3ff8/normalize.py#L323) ·
+Known variant spellings of interjections, discourse markers, and apheretic forms are replaced with the
+canonical spelling:
+
+- interjections and discourse markers (e.g. `mha` → `mah`, `va beh` → `vabbè`);
+- apheretic demonstrative forms without leading apostrophe: `'sto`, `'sta`, `'sti`, `'ste`, `'stu` →
+  `sto`, `sta`, `sti`, `ste`, `stu`, and elided `'st'anno` → `st'anno` (`replace_sto`);
+- apheretic variants of *dove*: `'ndo`, `ndò`, `ndo'`, `n'do'`, `n' do'` → `ndo` (`replace_ndo`).
+
+[Code](https://github.com/KIParla/tools/blob/main/normalize.py) ·
 guideline: [interjections](../transcription/interjections.md).
