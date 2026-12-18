@@ -17,7 +17,7 @@ interjections:
   cards:
     - {token: "KIPasti KPN031 395-1", highlight: {}, show: [type=linguistic]}
 interrupted:
-  summary: "`~` stays in `form`; `Interrupted=Yes` in `transcription_feats`"
+  summary: "`~` stays in `form` with `Interrupted=Yes`; split words (`word~ … ~word`) join into `form` on the head, with `form=_` and `Continues=<token_id>` on the continuation"
   cards:
     - {token: "KIPasti KPS005 448-4", highlight: {mark: "~", form: true}, show: [transcription_feats=Interrupted=Yes]}
 intonation:

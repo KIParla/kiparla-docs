@@ -15,7 +15,7 @@ The enriched transcription of KIParla includes a number of symbols that mark int
 | `=` | Prosodically linked tokens | No gap or pause between the two tokens it joins (latching). | [Prosodic linking](linking.md) |
 | `(.)` | Short pause | A brief interval, usually between 0.08 and 0.2 seconds. | [Pauses](pauses.md) |
 | `TEXT` | Higher volume | Words in uppercase are pronounced louder than the surrounding speech. | [Volume](volume.md) |
-| `tex~` | Interrupted token | A trailing `~` marks a cut-off token, usually a false start. | [Interrupted tokens](interrupted.md) |
+| `tex~`, `~xt` | Interrupted / continued token | A trailing `~` marks a cut-off token (usually a false start); a leading `~` marks the resumption of an interrupted word (`abi~ (.) ~tuato`). | [Interrupted tokens](interrupted.md) |
 | `°text°` | Lower volume | Text between degree signs is pronounced more quietly than surrounding speech. | [Volume](volume.md) |
 | `>text<` | Faster pace | Text between inward-pointing arrows is spoken more quickly. | [Pace](pace.md) |
 | `<text>` | Slower pace | Text between outward-pointing arrows is spoken more slowly. | [Pace](pace.md) |

@@ -52,7 +52,9 @@ layers can expand this set if needed.
    precedes it (`#`, `#*`, `$`, a unit-initial `# ` or `#_ `, or a `#_ ` later in the unit), so the original text can be
    rebuilt from this column (`_` on `syntactic` rows)
 8. `form`: orthographic form of the token. It differs from `span` as the special symbols are removed and recorded as
-   features in other columns. Short pauses keep the form `(.)`, and unintelligible tokens keep their sequence of `x`
+   features in other columns. Short pauses keep the form `(.)`, and unintelligible tokens keep their sequence of `x`.
+   For a same-speaker split word (`word~ … ~word`), the first token holds the complete joined word and the continuation
+   token has `form = _`; for a cross-speaker co-completion (`CoCompletes=<token_id>`), both tokens hold the complete word
 9. `lemma`: citation form of the token (`_` when not yet lemmatized)
 10. `upos`: Universal POS tag (`_` when not yet tagged)
 11. `feats`: reserved for UD morphological features (`_` for now)
@@ -79,7 +81,13 @@ layers can expand this set if needed.
     - `ProsodicLink=Yes`: a prosodic link (`=`) to the following token
     - `PauseAfter=Yes`: followed immediately by an intra-unit short pause `(.)`
     - `Intonation`: `Falling`, `Rising`, or `WeaklyRising` corresponding to word-final `.`, `?`, or `,`
-    - `Interrupted=Yes`: interrupted token marked with final `~` or `-`
+    - `Interrupted=Yes`: interrupted token marked with `~` or `-` (kept on the head token of a split word)
+    - `Continues=<token_id>`: continuation of an interrupted word (`~word` following a same-speaker `word~`, immediately,
+      after pauses/non-verbal tokens/closed-list interjections, or in the immediately following TU of the same speaker),
+      pointing to the `token_id` of the head token; `form` is `_` and `Interrupted=Yes` is omitted
+    - `CoCompletes=<token_id>`: cross-speaker echo or collaborative completion of another speaker’s word (manually
+      verified in the TSV, e.g. `rotta[mata]` / `[~mata]`), pointing to the `token_id` of the other speaker’s token;
+      `form` carries the complete word and `Interrupted=Yes` is omitted
     - `Truncated=Yes`: truncated form (e.g., `anda'` for `andare`)
     - `Reduced=Yes`: phonetically reduced form resolved from internal round brackets (e.g., `c(io)è`)
     - `Volume`: `High` (uppercase) or `Low` (`°…°`)

@@ -58,7 +58,21 @@ Guideline: [pace](../transcription/pace.md).
 
 ## Interrupted tokens {#interrupted}
 
-The `~` remains in `form`, and the token is marked as interrupted.
+For a standalone cut-off token, the `~` remains in `form`, and the token is marked `Interrupted=Yes` in
+`transcription_feats`.
+
+When a speaker resumes the interrupted word — immediately (`alco~ ~ol`), after a short pause, non-verbal
+behaviour, or a closed-list interjection (`abi~ (.) ~tuato`, `paradossal~ eh ~mente`), or in the immediately
+following transcription unit of the same speaker (`mol~` … `~to`) — the two tokens are linked:
+
+- the **first token** keeps `Interrupted=Yes` and receives the complete joined word in `form` (e.g. `abituato`);
+- the **continuation token** (`~tuato`) receives `form = _` and `Continues=<token_id>` in `transcription_feats`,
+  pointing to the `token_id` of the first token (without `Interrupted=Yes`).
+
+When a **different** speaker echoes or co-completes the end of another speaker’s word (`rotta[mata]` / `[~mata]`),
+both tokens keep the complete word in `form`, and the second speaker’s token carries `CoCompletes=<token_id>`
+(without `Interrupted=Yes`), verified manually in the TSV.
+
 Guideline: [interrupted tokens](../transcription/interrupted.md).
 
 {{ tsv_encoding interrupted }}
