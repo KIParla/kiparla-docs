@@ -1,7 +1,7 @@
 {
  "name": "Stra-ParlaTO",
- "tag": "v3.0.0",
- "date": "2026-11-29",
+ "tag": "v3.1.0",
+ "date": "2026-12-20",
  "columns": {
   "conversations": [
    "code",
@@ -40,19 +40,19 @@
    "Semi-structured interview": [
     51,
     99456,
-    244984
+    244983
    ],
    "Free conversation": [
     31,
     75050,
-    195652
+    195651
    ]
   },
   "year": {
    "2023 onwards": [
     82,
     174506,
-    440636
+    440634
    ]
   },
   "size": {
@@ -64,7 +64,7 @@
    "2": [
     27,
     47127,
-    116830
+    116829
    ],
    "3": [
     15,
@@ -74,21 +74,21 @@
    "5 or more": [
     22,
     50571,
-    133095
+    133094
    ]
   },
   "point": {
    "Turin": [
     82,
     174506,
-    440636
+    440634
    ]
   },
   "languages": {
    "With another language": [
     69,
     155643,
-    391818
+    391816
    ],
    "Italian only": [
     13,
@@ -100,12 +100,12 @@
    "Moroccan": [
     24,
     56947,
-    136158
+    136157
    ],
    "Peruvian": [
     23,
     60750,
-    157686
+    157685
    ],
    "Romanian": [
     35,
@@ -117,12 +117,12 @@
    "F": [
     97,
     109242,
-    303238
+    303237
    ],
    "M": [
     42,
     48347,
-    131489
+    131488
    ],
    "Not available": [
     0,
@@ -134,7 +134,7 @@
    "26–40": [
     41,
     59976,
-    163053
+    163052
    ],
    "Up to 25": [
     60,
@@ -144,7 +144,7 @@
    "41–60": [
     34,
     37164,
-    98560
+    98559
    ],
    "Over 60": [
     4,
@@ -171,7 +171,7 @@
    "Students": [
     64,
     68403,
-    194424
+    194423
    ],
    "Technicians": [
     13,
@@ -186,7 +186,7 @@
    "Professionals": [
     10,
     27181,
-    75412
+    75411
    ],
    "Not available": [
     1,
@@ -208,7 +208,7 @@
    "Degree or PhD": [
     36,
     65344,
-    179131
+    179129
    ],
    "Primary or middle school": [
     13,
@@ -230,12 +230,12 @@
    "Abroad": [
     86,
     88804,
-    236324
+    236323
    ],
    "North": [
     42,
     62748,
-    181647
+    181646
    ],
    "Centre": [
     3,
@@ -263,13 +263,13 @@
  "sample": "STCA001",
  "treebank": [],
  "tsv_files": 82,
- "tokens": 440636,
+ "tokens": 440634,
  "token_types": {
-  "linguistic": 440636,
+  "linguistic": 440634,
   "shortpause": 11316,
   "nonverbalbehavior": 5652,
   "unknown": 3496,
-  "error": 175,
+  "error": 176,
   "warning": 58
  },
  "pseudonymised": 2661,
@@ -300,7 +300,7 @@
  "markers": {
   "#_": 3135,
   "#word": 7709,
-  "$word": 701,
+  "$word": 702,
   "#*word": 1209,
   "#": 4
  },
@@ -309,5 +309,5 @@
   "participants: `occupation` has values outside the list: `unknown` (1)",
   "participants: field `mothertongue` is not in the schema"
  ],
- "changelog": "## v3.0.0 (2026-11-29)\n\n### Breaking schema change (v2 `.vert.tsv`, 22 columns)\n\n- Renamed `jefferson_feats` to `transcription_feats`\n- Moved `SpaceAfter=No` into its own `space_after` column (`SpaceAfter=No` or `_`)\n- Added `sent_id`, `iu_id`, and `head` columns (`_` placeholders)\n- Removed deprecated `xpos` and `meta_label` columns\n- Unified pseudonymized `@` tokens under `type = linguistic` with `Anonymized=Yes` in `transcription_feats`\n- Regenerated `tsv/`, `linear-enriched/`, `linear-orthographic/` (now including `@` pseudonymized tokens), and `csv-metadata.json`\n\n[Full Changelog](https://github.com/KIParla/Stra-ParlaTO/compare/v2.0.2...v3.0.0)\n\n## v3.0.0 (2026-11-29)\n\n### What's Changed\n\n* **Breaking schema change (v2 `.vert.tsv`, 22 columns)**: renamed `jefferson_feats` to `transcription_feats`, moved `SpaceAfter=No` to the dedicated `space_after` column, added `sent_id`, `iu_id`, and `head` columns (`_` placeholders), removed deprecated `xpos` and `meta_label` columns, and unified pseudonymized `@` tokens under `type = linguistic` with `Anonymized=Yes` in `transcription_feats`.\n* Regenerated `tsv/`, `linear-enriched/`, `linear-orthographic/` (now including `@` pseudonymized tokens), and `csv-metadata.json`.\n\n[Full Changelog](https://github.com/KIParla/Stra-ParlaTO/compare/v2.0.2...v3.0.0)\n\n## v2.0.2 (2026-11-29)\n\n### What's Changed\n\n* Normalized all `cioé`, `cioe'`, and unaccented `cioe` variants (including reduced forms like `c(io)é`) to standard `cioè` across `tsv/`, `eaf/`, `linear-enriched/`, and `linear-orthographic/` (9 tokens updated).\n\n[Full Changelog](https://github.com/KIParla/Stra-ParlaTO/compare/v2.0.1...v2.0.2)\n\n## v2.0.1 (2026-11-29)\n\n### What's Changed\n\n* *`pace` column in `tsv/`*: removed the bracketed span number `(N)` (aligning with the documented `Fast=<start>-<end>` / `Slow=<start>-<end>` format), fixed sequential extraction of `<...>` and `>...<` so words between two fast stretches are no longer marked `Slow` (nor words between two slow stretches marked `Fast`), and realigned character ranges to `form`.\n* `csv-metadata.json` regenerated.\n\n[Full Changelog](https://github.com/KIParla/Stra-ParlaTO/compare/v2.0.0...v2.0.1)\n\n## v2.0.0 (2026-10-18)\n\n### What's changed in 2.0.0\n\nMajor release: the `code_variation` column of the `tsv/` files changes format, so files read with the previous schema need updating.\n\n* *`code_variation` column (breaking)*: `ContainsVariation=Yes` is written only for units that contain a code change; ordinary tokens have `_` (the old `ContainsVariation=No` is no longer written). `Code=`, `Language=` and `Nonce=Yes` are unchanged.\n* *Character offsets after elisions*: the position of the token features `guesses`, `pace`, `volume` and `overlaps` was shifted by one character after each elision (*l'esame*); values corrected in the `tsv/` files.\n* *Empty tokens*: tokens with an empty `form` (isolated brackets, markers attached to a space or to `=`) no longer exist; the transcription was corrected where needed. Token ids of the affected units were kept stable where possible.\n* *Stray `#`*: tokens consisting of or containing a stray `#` were corrected in the transcription.\n* Units made only of a marker (`#_`), with no content, were removed from the transcription for now; they are listed in the open issues for a decision.\n\n.eaf, linear files, validation page and `csv-metadata.json` regenerated.\n\n[Full Changelog](https://github.com/KIParla/Stra-ParlaTO/compare/v1.1.1...v2.0.0)\n\n## v1.1.1 (2026-10-15)\n\n### What's changed in 1.1.1\n\n* Unintelligible tokens: 1 unintelligible token written `[((xxxx))]` in the original transcription (STIR019) are now `(xxx)`, with form `xxx` and type `unknown` (they were typed `nonverbalbehavior` because of the double parentheses). `.eaf` and linear files regenerated.\n\n[Full Changelog](https://github.com/KIParla/Stra-ParlaTO/compare/v1.1.0...v1.1.1)\n\n## v1.1.0 (2026-10-15)\n\n### What's changed in 1.1.0\n\n* EAF: new layered structure. Each speaker has the tiers `ref@<speaker>` (time-aligned transcription units, value = `tu_id`) and `tx@<speaker>` (enriched transcription, the only text read back), and `ft@<speaker>` (free translation). The derived word-level tiers are no longer in the files (they are generated on request). The files are valid against the official EAFv3.0 schema.\n* Stable ids: unit and token ids no longer change when an `.eaf` is edited and synchronized back to the `tsv/` file. Annotations that the `.eaf` cannot carry (lemma, POS, `Language=` labels) are kept.\n* Unidentified speakers: placeholders made only of question marks (`??`, `???`, ...) in order of first appearance in each conversation, each with a row in `metadata/participants.tsv`; empty `form` values are written as `_`.\n* Translations: the translation tier names are corrected; a translation of an untranscribed unit is tracked in an issue.\n* Corrected unit texts: stray symbols attached to the neighbouring word, glued words and punctuation inside words fixed.\n* Automatic validation of the tables against the CSVW schema on every push.\n\n[Full Changelog](https://github.com/KIParla/Stra-ParlaTO/compare/v1.0.0...v1.1.0)\n\n## v1.0.0 (2026-10-11)\n\n### First release of Stra-ParlaTO\n\nStra-ParlaTO collects conversations and semi-structured interviews recorded in Turin and its province, involving speakers of Italian as a foreign or second language. It was compiled within the \"DiverSIta – Diversity in spoken Italian\" project (PNRR, NextGenerationEU; PI: Caterina Mauri).\n\n* 82 conversations with 139 speakers, anonymized; collection year 2025\n* Conversation metadata include the `community` of the speakers (moroccan, romanian, peruvian)\n* Some conversations have a `_trad` tier with an Italian translation of the tokens produced in the speakers' other languages\n* Time-aligned ELAN files, verticalized `tsv/` files (20 columns, including the `code_variation` features), linearized `linear-enriched/` and `linear-orthographic/` texts, and CSVW metadata (`csv-metadata.json`)\n\n[Full Changelog](https://github.com/KIParla/Stra-ParlaTO/commits/v1.0.0)"
+ "changelog": "## v3.1.0 (2026-12-20)\n\n### Highlights\n- Resolved split-word continuations (`Continues=<token_id>`, 11 cases) and cross-speaker co-completions (`CoCompletes=<token_id>`, 3 cases), and updated the CSVW schema (`csv-metadata.json`).\n- Normalized `'sta` -> `sta` across 2 conversations (STIA007, STIA020).\n- Moved changelog to `CHANGELOG.md` and removed legacy Antora docs.\n- Regenerated affected layered EAF and linear files.\n\n## v3.0.0 (2026-11-29)\n\n### Breaking schema change (v2 `.vert.tsv`, 22 columns)\n\n- Renamed `jefferson_feats` to `transcription_feats`\n- Moved `SpaceAfter=No` into its own `space_after` column (`SpaceAfter=No` or `_`)\n- Added `sent_id`, `iu_id`, and `head` columns (`_` placeholders)\n- Removed deprecated `xpos` and `meta_label` columns\n- Unified pseudonymized `@` tokens under `type = linguistic` with `Anonymized=Yes` in `transcription_feats`\n- Regenerated `tsv/`, `linear-enriched/`, `linear-orthographic/` (now including `@` pseudonymized tokens), and `csv-metadata.json`\n\n[Full Changelog](https://github.com/KIParla/Stra-ParlaTO/compare/v2.0.2...v3.0.0)\n\n## v3.0.0 (2026-11-29)\n\n### What's Changed\n\n* **Breaking schema change (v2 `.vert.tsv`, 22 columns)**: renamed `jefferson_feats` to `transcription_feats`, moved `SpaceAfter=No` to the dedicated `space_after` column, added `sent_id`, `iu_id`, and `head` columns (`_` placeholders), removed deprecated `xpos` and `meta_label` columns, and unified pseudonymized `@` tokens under `type = linguistic` with `Anonymized=Yes` in `transcription_feats`.\n* Regenerated `tsv/`, `linear-enriched/`, `linear-orthographic/` (now including `@` pseudonymized tokens), and `csv-metadata.json`.\n\n[Full Changelog](https://github.com/KIParla/Stra-ParlaTO/compare/v2.0.2...v3.0.0)\n\n## v2.0.2 (2026-11-29)\n\n### What's Changed\n\n* Normalized all `cioé`, `cioe'`, and unaccented `cioe` variants (including reduced forms like `c(io)é`) to standard `cioè` across `tsv/`, `eaf/`, `linear-enriched/`, and `linear-orthographic/` (9 tokens updated).\n\n[Full Changelog](https://github.com/KIParla/Stra-ParlaTO/compare/v2.0.1...v2.0.2)\n\n## v2.0.1 (2026-11-29)\n\n### What's Changed\n\n* *`pace` column in `tsv/`*: removed the bracketed span number `(N)` (aligning with the documented `Fast=<start>-<end>` / `Slow=<start>-<end>` format), fixed sequential extraction of `<...>` and `>...<` so words between two fast stretches are no longer marked `Slow` (nor words between two slow stretches marked `Fast`), and realigned character ranges to `form`.\n* `csv-metadata.json` regenerated.\n\n[Full Changelog](https://github.com/KIParla/Stra-ParlaTO/compare/v2.0.0...v2.0.1)\n\n## v2.0.0 (2026-10-18)\n\n### What's changed in 2.0.0\n\nMajor release: the `code_variation` column of the `tsv/` files changes format, so files read with the previous schema need updating.\n\n* *`code_variation` column (breaking)*: `ContainsVariation=Yes` is written only for units that contain a code change; ordinary tokens have `_` (the old `ContainsVariation=No` is no longer written). `Code=`, `Language=` and `Nonce=Yes` are unchanged.\n* *Character offsets after elisions*: the position of the token features `guesses`, `pace`, `volume` and `overlaps` was shifted by one character after each elision (*l'esame*); values corrected in the `tsv/` files.\n* *Empty tokens*: tokens with an empty `form` (isolated brackets, markers attached to a space or to `=`) no longer exist; the transcription was corrected where needed. Token ids of the affected units were kept stable where possible.\n* *Stray `#`*: tokens consisting of or containing a stray `#` were corrected in the transcription.\n* Units made only of a marker (`#_`), with no content, were removed from the transcription for now; they are listed in the open issues for a decision.\n\n.eaf, linear files, validation page and `csv-metadata.json` regenerated.\n\n[Full Changelog](https://github.com/KIParla/Stra-ParlaTO/compare/v1.1.1...v2.0.0)\n\n## v1.1.1 (2026-10-15)\n\n### What's changed in 1.1.1\n\n* Unintelligible tokens: 1 unintelligible token written `[((xxxx))]` in the original transcription (STIR019) are now `(xxx)`, with form `xxx` and type `unknown` (they were typed `nonverbalbehavior` because of the double parentheses). `.eaf` and linear files regenerated.\n\n[Full Changelog](https://github.com/KIParla/Stra-ParlaTO/compare/v1.1.0...v1.1.1)\n\n## v1.1.0 (2026-10-15)\n\n### What's changed in 1.1.0\n\n* EAF: new layered structure. Each speaker has the tiers `ref@<speaker>` (time-aligned transcription units, value = `tu_id`) and `tx@<speaker>` (enriched transcription, the only text read back), and `ft@<speaker>` (free translation). The derived word-level tiers are no longer in the files (they are generated on request). The files are valid against the official EAFv3.0 schema.\n* Stable ids: unit and token ids no longer change when an `.eaf` is edited and synchronized back to the `tsv/` file. Annotations that the `.eaf` cannot carry (lemma, POS, `Language=` labels) are kept.\n* Unidentified speakers: placeholders made only of question marks (`??`, `???`, ...) in order of first appearance in each conversation, each with a row in `metadata/participants.tsv`; empty `form` values are written as `_`.\n* Translations: the translation tier names are corrected; a translation of an untranscribed unit is tracked in an issue.\n* Corrected unit texts: stray symbols attached to the neighbouring word, glued words and punctuation inside words fixed.\n* Automatic validation of the tables against the CSVW schema on every push.\n\n[Full Changelog](https://github.com/KIParla/Stra-ParlaTO/compare/v1.0.0...v1.1.0)\n\n## v1.0.0 (2026-10-11)\n\n### First release of Stra-ParlaTO\n\nStra-ParlaTO collects conversations and semi-structured interviews recorded in Turin and its province, involving speakers of Italian as a foreign or second language. It was compiled within the \"DiverSIta – Diversity in spoken Italian\" project (PNRR, NextGenerationEU; PI: Caterina Mauri).\n\n* 82 conversations with 139 speakers, anonymized; collection year 2025\n* Conversation metadata include the `community` of the speakers (moroccan, romanian, peruvian)\n* Some conversations have a `_trad` tier with an Italian translation of the tokens produced in the speakers' other languages\n* Time-aligned ELAN files, verticalized `tsv/` files (20 columns, including the `code_variation` features), linearized `linear-enriched/` and `linear-orthographic/` texts, and CSVW metadata (`csv-metadata.json`)\n\n[Full Changelog](https://github.com/KIParla/Stra-ParlaTO/commits/v1.0.0)"
 }
