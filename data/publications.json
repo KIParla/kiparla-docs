@@ -150,9 +150,16 @@
    "venue": "Linguistik Online",
    "url": "https://doi.org/10.13092/q5nc7y29",
    "doi": "10.13092/q5nc7y29",
-   "cites": [],
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
+    "cites",
     "mention"
+   ],
+   "curated": [
+    "cites",
+    "relations"
    ]
   },
   {
@@ -454,9 +461,16 @@
    "venue": "Institutional Research Information System University of Turin (University of Turin)",
    "url": "https://hdl.handle.net/2318/2160232",
    "doi": "",
-   "cites": [],
+   "cites": [
+    "Goria_Il_corpus_KIParla_2018"
+   ],
    "relations": [
+    "cites",
     "mention"
+   ],
+   "curated": [
+    "cites",
+    "relations"
    ]
   },
   {
@@ -471,9 +485,16 @@
    "venue": "Linguistic Typology at the Crossroads",
    "url": "https://doi.org/10.60923/issn.2785-0943/19725",
    "doi": "10.60923/issn.2785-0943/19725",
-   "cites": [],
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
+    "cites",
     "mention"
+   ],
+   "curated": [
+    "cites",
+    "relations"
    ]
   },
   {
@@ -548,9 +569,16 @@
    "venue": "elingUP Revista eletrónica de Linguística dos Estudantes da Universidade do Porto",
    "url": "https://doi.org/10.21747/1647-4058/eling14_2a1",
    "doi": "10.21747/1647-4058/eling14_2a1",
-   "cites": [],
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
+    "cites",
     "mention"
+   ],
+   "curated": [
+    "cites",
+    "relations"
    ]
   },
   {
@@ -641,9 +669,16 @@
    "venue": "Neurocomputing",
    "url": "https://doi.org/10.1016/j.neucom.2026.135778",
    "doi": "10.1016/j.neucom.2026.135778",
-   "cites": [],
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
+    "cites",
     "mention"
+   ],
+   "curated": [
+    "cites",
+    "relations"
    ]
   },
   {
@@ -693,22 +728,6 @@
    "venue": "Pimenta Cultural eBooks",
    "url": "https://doi.org/10.31560/pimentacultural/978-85-7221-745-3.9",
    "doi": "10.31560/pimentacultural/978-85-7221-745-3.9",
-   "cites": [],
-   "relations": [
-    "mention"
-   ]
-  },
-  {
-   "id": "W7154699791",
-   "title": "Recensione Maria C. Lo Baido 2024. Forms and functions of meta-discourse. The case of comment clauses in present-day Italian. De Gruyter Mouton",
-   "year": 2026,
-   "type": "article",
-   "authors": [
-    "Marco Favaro"
-   ],
-   "venue": "Studia Linguistica Romanica",
-   "url": "https://doi.org/10.25364/19.2026.15.6",
-   "doi": "10.25364/19.2026.15.6",
    "cites": [],
    "relations": [
     "mention"
@@ -821,9 +840,16 @@
    "venue": "Folia Linguistica",
    "url": "https://doi.org/10.1515/flin-2024-0053",
    "doi": "10.1515/flin-2024-0053",
-   "cites": [],
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
    "relations": [
+    "cites",
     "mention"
+   ],
+   "curated": [
+    "cites",
+    "relations"
    ]
   },
   {
@@ -2477,9 +2503,16 @@
    "venue": "Pragmatics Quarterly Publication of the International Pragmatics Association (IPrA)",
    "url": "https://doi.org/10.1075/prag.23038.nap",
    "doi": "10.1075/prag.23038.nap",
-   "cites": [],
+   "cites": [
+    "Goria_Il_corpus_KIParla_2018"
+   ],
    "relations": [
+    "cites",
     "mention"
+   ],
+   "curated": [
+    "cites",
+    "relations"
    ]
   },
   {
@@ -3130,22 +3163,6 @@
    ]
   },
   {
-   "id": "W4361304704",
-   "title": "Qual è la corretta pronuncia di facocero: facocèro o facòcero?",
-   "year": 2023,
-   "type": "article",
-   "authors": [
-    "Andrea Riga"
-   ],
-   "venue": "Italiano digitale",
-   "url": "https://doi.org/10.35948/2532-9006/2023.27956",
-   "doi": "10.35948/2532-9006/2023.27956",
-   "cites": [],
-   "relations": [
-    "mention"
-   ]
-  },
-  {
    "id": "W4389915907",
    "title": "Simple comme bonjour ? Les formules de salutation et d’adieu dans les langues romanes",
    "year": 2023,
@@ -3767,6 +3784,30 @@
    ]
   },
   {
+   "id": "W7216749614",
+   "title": "Pragmatic Markers in Italian Four Case Studies on Illocutive Functions of Adverbs and Sociolinguistic Variation",
+   "year": 2021,
+   "type": "dissertation",
+   "authors": [
+    "Marco Favaro"
+   ],
+   "venue": "Institutional Research Information System University of Turin (University of Turin)",
+   "url": "https://hdl.handle.net/2318/2016884",
+   "doi": "",
+   "cites": [
+    "Caterina_KIParla_corpus_a_2019"
+   ],
+   "relations": [
+    "cites",
+    "mention"
+   ],
+   "curated": [
+    "year",
+    "cites",
+    "relations"
+   ]
+  },
+  {
    "id": "W3200890219",
    "title": "Sociolinguistica e tipologia: modelli e strumenti a confronto",
    "year": 2021,
@@ -4096,7 +4137,7 @@
   },
   {
    "id": "W2992803223",
-   "title": "Chapter 4. C’era i fascisti e i tedeschi: Instances of linguistic simplification in a corpus of Italiano popolare",
+   "title": "C’era i fascisti e i tedeschi: Instances of linguistic simplification in a corpus of Italiano popolare",
    "year": 2019,
    "type": "book-chapter",
    "authors": [
@@ -4106,9 +4147,17 @@
    "venue": "Studies in language variation",
    "url": "https://doi.org/10.1075/silv.22.04bal",
    "doi": "10.1075/silv.22.04bal",
-   "cites": [],
+   "cites": [
+    "Goria_Il_corpus_KIParla_2018"
+   ],
    "relations": [
+    "cites",
     "mention"
+   ],
+   "curated": [
+    "title",
+    "cites",
+    "relations"
    ]
   },
   {
@@ -4220,9 +4269,16 @@
    "venue": "Institutional Research Information System University of Turin (University of Turin)",
    "url": "http://hdl.handle.net/2318/1689780",
    "doi": "",
-   "cites": [],
+   "cites": [
+    "Goria_Il_corpus_KIParla_2018"
+   ],
    "relations": [
+    "cites",
     "mention"
+   ],
+   "curated": [
+    "cites",
+    "relations"
    ]
   },
   {
@@ -4257,9 +4313,16 @@
    "venue": "Archivio istituzionale della ricerca (Alma Mater Studiorum Università di Bologna)",
    "url": "https://doi.org/10.26346/1120-2726-117",
    "doi": "10.26346/1120-2726-117",
-   "cites": [],
+   "cites": [
+    "Goria_Il_corpus_KIParla_2018"
+   ],
    "relations": [
+    "cites",
     "mention"
+   ],
+   "curated": [
+    "cites",
+    "relations"
    ]
   },
   {
@@ -4274,22 +4337,6 @@
    "venue": "Aisberg (University of Bergamo)",
    "url": "https://doi.org/10.6092/lef_38_p29",
    "doi": "10.6092/lef_38_p29",
-   "cites": [],
-   "relations": [
-    "mention"
-   ]
-  },
-  {
-   "id": "W7216749614",
-   "title": "Pragmatic Markers in Italian Four Case Studies on Illocutive Functions of Adverbs and Sociolinguistic Variation",
-   "year": null,
-   "type": "dissertation",
-   "authors": [
-    "Marco Favaro"
-   ],
-   "venue": "Institutional Research Information System University of Turin (University of Turin)",
-   "url": "https://hdl.handle.net/2318/2016884",
-   "doi": "",
    "cites": [],
    "relations": [
     "mention"

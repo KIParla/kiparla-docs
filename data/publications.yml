@@ -137,6 +137,8 @@ search: KIParla
 exclude:
   - W4404391312   # superseded arXiv preprint: The KIPARLA Forest treebank: initial design choices (2024)
   - W4403964121   # superseded arXiv preprint: Towards the first UD Treebank of Spoken Italian (2024)
+  - W7154699791   # book review: Recensione Maria C. Lo Baido 2024 (Marco Favaro, 2026)
+  - W4361304704   # false positive mention: Qual è la corretta pronuncia di facocero (Andrea Riga, 2023)
 
 # Publications that OpenAlex does not know or does not link. Fields: authors, year,
 # title, venue, url.
